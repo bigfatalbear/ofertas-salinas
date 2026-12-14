@@ -2,6 +2,18 @@
  "atualizado": "2026-12-14",
  "produtos": [
   {
+   "categoria": "seguranca",
+   "desconto": "68% OFF",
+   "emoji": "🔐",
+   "link": "https://s.shopee.com.br/115GEP16CW",
+   "loja": "Shopee",
+   "nome": "Fechadura Digital RAYKUBE com Senha e App Tuya/Smart Life",
+   "preco": "R$ 159,99",
+   "preco_antigo": "",
+   "prova": "★ 4,8 · 1 mil+ vendidos",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8kil1s7hdype1"
+  },
+  {
    "categoria": "casa-inteligente",
    "desconto": "43% OFF",
    "emoji": "💡",
@@ -228,30 +240,6 @@
    "preco_antigo": "R$ 259,90",
    "prova": "★ 4,8 · +50 mil vendidos · Loja oficial",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_747584-MLA99551683166_122025-O.webp"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "45% OFF",
-   "emoji": "📷",
-   "link": "https://meli.la/1HBSKyN",
-   "loja": "Mercado Livre",
-   "nome": "Câmera Inteligente IM7+ 3MP Intelbras",
-   "preco": "R$ 313,90",
-   "preco_antigo": "R$ 575,58",
-   "prova": "★ 4,9 · +50 mil vendidos",
-   "imagem": "https://backend.intelbras.com/sites/default/files/2026-10/IM7%2B3MP-01-Frontal-Sem-Fundo.png"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "35% OFF",
-   "emoji": "📹",
-   "link": "https://meli.la/1YtZ7Pu",
-   "loja": "Mercado Livre",
-   "nome": "Câmera Intelbras IM4 Dual 3MP Full Color Wi-Fi",
-   "preco": "R$ 389,00",
-   "preco_antigo": "R$ 599,00",
-   "prova": "★ 4,8 · +1.000 vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_632620-MLA116448243425_082026-F.webp"
   }
  ]
 }
