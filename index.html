@@ -3,134 +3,180 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas Salinas — POINT SECURITY | Salinas da Margarida BA</title>
-<meta name="description" content="Ofertas selecionadas de ferramentas, segurança e eletrônicos + serviços de câmeras, Wi-Fi e informática em Salinas da Margarida e região.">
+<title>Ofertas Salinas 🛒 POINT SECURITY | Salinas da Margarida BA</title>
+<meta name="description" content="Ofertas do Mercado Livre e da Shopee: ferramentas, câmeras, eletrônicos e casa inteligente + serviços de câmeras, Wi-Fi e informática em Salinas da Margarida, Vera Cruz e Itaparica.">
+<meta name="theme-color" content="#7c3aed">
 <style>
-:root{--navy:#0A1220;--cyan:#00AAFF;--green:#22c55e;--yellow:#facc15;--card:#111c30;--text:#eef4fb;--muted:#a9bcd4}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--navy);color:var(--text);line-height:1.5}
-header{position:sticky;top:0;background:rgba(10,18,32,.95);backdrop-filter:blur(6px);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--cyan);z-index:10}
-.logo{font-weight:900;font-size:20px;letter-spacing:.5px}.logo span{color:var(--cyan)}
-.zap{background:#25d366;color:#06281a;font-weight:800;padding:9px 14px;border-radius:999px;text-decoration:none;font-size:14px}
-.hero{padding:38px 18px 26px;text-align:center;background:radial-gradient(600px 300px at 50% -50px,rgba(0,170,255,.35),transparent)}
-.chip{display:inline-block;background:rgba(0,170,255,.15);color:var(--cyan);border:1px solid var(--cyan);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700}
-h1{font-size:32px;line-height:1.15;margin:14px 0 8px}
-.hero p{color:var(--muted);max-width:560px;margin:0 auto}
-section{padding:26px 16px;max-width:1080px;margin:0 auto}
-h2{font-size:24px;margin-bottom:14px}
-.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.filtros button{background:var(--card);color:var(--text);border:1px solid #26395c;padding:8px 14px;border-radius:999px;font-weight:700;cursor:pointer}
-.filtros button.ativo{background:var(--cyan);color:#04121f;border-color:var(--cyan)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid #1e2f4d;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.foto{height:130px;border-radius:12px;background:linear-gradient(135deg,#13263f,#0d3a5c);display:flex;align-items:center;justify-content:center;font-size:64px;position:relative}
-.badge{position:absolute;top:8px;right:8px;background:var(--yellow);color:#231a00;font-weight:900;font-size:13px;padding:3px 9px;border-radius:999px}
-.loja{font-size:12px;font-weight:800;color:var(--cyan);text-transform:uppercase;letter-spacing:.6px}
-.nome{font-weight:700;font-size:16px}
-.prova{color:var(--muted);font-size:13px}
-.preco{font-size:26px;font-weight:900;color:var(--green)}
-.antigo{color:var(--muted);text-decoration:line-through;font-size:14px;margin-left:8px}
-.cta{margin-top:auto;background:var(--cyan);color:#04121f;text-align:center;font-weight:900;padding:12px;border-radius:12px;text-decoration:none}
-.aviso{color:var(--muted);font-size:13px;margin-top:12px}
-.servicos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.servico{background:var(--card);border:1px solid #1e2f4d;border-radius:16px;padding:18px}
-.servico .preco{font-size:22px}
-details{background:var(--card);border:1px solid #1e2f4d;border-radius:12px;padding:14px 16px;margin-bottom:10px}
-summary{font-weight:800;cursor:pointer}
-details p{color:var(--muted);margin-top:8px}
-.atendimento{text-align:center;background:linear-gradient(135deg,#0d2b1d,#0A1220);border:1px solid #14532d;border-radius:18px;padding:28px 18px}
-.atendimento .zap{display:inline-block;font-size:17px;padding:14px 24px;margin-top:14px}
-footer{text-align:center;color:var(--muted);padding:28px 16px 40px;font-size:14px;border-top:1px solid #1e2f4d}
-.flutuante{position:fixed;right:16px;bottom:16px;background:#25d366;color:#06281a;font-weight:900;padding:14px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);z-index:20}
+:root{--grad:linear-gradient(120deg,#ff7a18,#ff2e7e 45%,#7c3aed);--grad2:linear-gradient(120deg,#00c2a8,#0090ff 55%,#7c3aed);--ink:#1b1533;--muted:#5b5675;--bg:#fff7fb;--green:#00a650;--hot:#ff2e7e;--ml:#ffe600;--shopee:#ee4d2d;--zap:#25d366;--shadow:0 10px 30px rgba(124,58,237,.14);--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);box-shadow:0 2px 18px rgba(27,21,51,.08)}
+.bar{max-width:1140px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;line-height:1.1;color:var(--ink)}
+.logo .mark{width:42px;height:42px;border-radius:13px;background:var(--grad);display:grid;place-items:center;font-size:22px;box-shadow:var(--shadow)}
+.logo small{display:block;font-size:11px;letter-spacing:1.6px;color:var(--muted);font-weight:800}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:none;gap:20px;font-weight:700;font-size:15px}nav a{color:var(--ink)}nav a:hover{color:var(--hot)}
+@media(min-width:760px){nav{display:flex}}
+.zapbtn{background:var(--zap);color:#05351c;font-weight:900;padding:10px 16px;border-radius:999px;font-size:14px;box-shadow:0 6px 18px rgba(37,211,102,.35);white-space:nowrap}
+.hero{background:var(--grad);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.16)}
+.hero::before{width:340px;height:340px;top:-160px;right:-80px}.hero::after{width:220px;height:220px;bottom:-130px;left:-60px}
+.hero-in{max-width:1140px;margin:0 auto;padding:52px 18px 64px;text-align:center;position:relative;z-index:1}
+.chip{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.5);padding:6px 14px;border-radius:999px;font-weight:800;font-size:13px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.08;margin:16px auto 10px;max-width:780px;font-weight:900}
+.hero p{font-size:clamp(16px,2.6vw,19px);opacity:.97;max-width:660px;margin:0 auto}
+.busca{max-width:560px;margin:26px auto 0;display:flex;background:#fff;border-radius:999px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.busca input{flex:1;border:0;outline:0;font-size:16px;padding:10px 16px;border-radius:999px;color:var(--ink);min-width:0}
+.busca button{border:0;background:var(--grad2);color:#fff;font-weight:900;padding:11px 22px;border-radius:999px;cursor:pointer;font-size:15px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px;font-weight:800;font-size:13.5px}
+.selos span{background:rgba(255,255,255,.2);padding:7px 13px;border-radius:999px}
+section{max-width:1140px;margin:0 auto;padding:44px 16px 8px}
+h2{font-size:clamp(25px,4vw,34px);font-weight:900;line-height:1.15}
+.sub{color:var(--muted);margin:6px 0 20px;max-width:660px}
+.filtro-label{font-weight:900;font-size:13px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pills button{border:2px solid #eee3f7;background:#fff;color:var(--ink);padding:10px 17px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;transition:.18s;box-shadow:0 3px 10px rgba(27,21,51,.05)}
+.pills button:hover{transform:translateY(-2px)}
+.pills button.ativo{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(255,46,126,.35)}
+.pills.lojas button.ativo-ml{background:var(--ml);color:#3a2e00;border-color:#e6cf00;box-shadow:0 8px 20px rgba(255,230,0,.45)}
+.pills.lojas button.ativo-shopee{background:var(--shopee);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(238,77,45,.4)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:18px;margin-top:20px}
+.card{background:#fff;border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:7px;box-shadow:var(--shadow);transition:.2s;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(124,58,237,.22)}
+.foto{height:148px;border-radius:15px;display:grid;place-items:center;font-size:74px;position:relative}
+.foto.c0{background:linear-gradient(135deg,#ffe3ec,#ffd1dc)}.foto.c1{background:linear-gradient(135deg,#d8f6ff,#bfe9ff)}
+.foto.c2{background:linear-gradient(135deg,#fff3c4,#ffe08a)}.foto.c3{background:linear-gradient(135deg,#e3ffe9,#b9f4cd)}
+.foto.c4{background:linear-gradient(135deg,#ece4ff,#d6c8ff)}
+.badge{position:absolute;top:10px;right:10px;background:var(--hot);color:#fff;font-weight:900;font-size:13px;padding:4px 11px;border-radius:999px;box-shadow:0 6px 14px rgba(255,46,126,.4)}
+.loja{align-self:flex-start;font-size:11.5px;font-weight:900;letter-spacing:.5px;text-transform:uppercase;padding:4px 11px;border-radius:999px;color:#3a2e00;background:var(--ml)}
+.loja.shopee{background:var(--shopee);color:#fff}
+.nome{font-weight:800;font-size:16.5px;line-height:1.3}
+.prova{color:#b8860b;font-size:13.5px;font-weight:700}
+.antigo{color:var(--muted);text-decoration:line-through;font-size:14px}
+.preco{font-size:29px;font-weight:900;color:var(--green);line-height:1.1}
+.cta{margin-top:auto;background:var(--grad);color:#fff;text-align:center;font-weight:900;padding:13px;border-radius:14px;font-size:16px;box-shadow:0 8px 20px rgba(255,46,126,.32);transition:.18s}
+.cta:hover{filter:brightness(1.07);transform:scale(1.02)}
+.vazio{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px;font-weight:700}
+.aviso{color:var(--muted);font-size:13.5px;margin-top:18px;background:#fff;border:1.5px dashed #e6d9f5;border-radius:14px;padding:13px 16px}
+.serv{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.scard{border-radius:var(--radius);padding:22px;color:#fff;box-shadow:var(--shadow);transition:.2s}
+.scard:hover{transform:translateY(-5px)}.scard .ic{font-size:38px}.scard h3{font-size:19px;margin:8px 0 4px}
+.scard p{opacity:.96;font-size:14.5px}.scard .p{font-size:26px;font-weight:900;margin-top:10px}
+.s1{background:linear-gradient(135deg,#ff7a18,#ff2e7e)}.s2{background:linear-gradient(135deg,#0090ff,#7c3aed)}
+.s3{background:linear-gradient(135deg,#00c2a8,#0090ff)}.s4{background:linear-gradient(135deg,#7c3aed,#ff2e7e)}
+.s5{background:linear-gradient(135deg,#f59e0b,#ff7a18)}.s6{background:linear-gradient(135deg,#00a650,#00c2a8)}
+.atend{background:linear-gradient(135deg,#eafff1,#e3f4ff);border-radius:26px;padding:30px 22px;box-shadow:var(--shadow)}
+.faq details{background:#fff;border-radius:15px;padding:15px 18px;margin-top:11px;box-shadow:0 4px 14px rgba(27,21,51,.06)}
+.faq summary{font-weight:800;cursor:pointer;font-size:16px}.faq p{color:var(--muted);margin-top:8px}
+.bigzap{display:inline-block;margin-top:20px;background:var(--zap);color:#05351c;font-weight:900;font-size:17px;padding:15px 28px;border-radius:999px;box-shadow:0 10px 24px rgba(37,211,102,.4)}
+footer{margin-top:52px;background:var(--ink);color:#cfc9e8;text-align:center;padding:34px 18px 96px;font-size:14.5px}
+footer b{color:#fff}
+.floatzap{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--zap);display:grid;place-items:center;font-size:30px;box-shadow:0 12px 28px rgba(37,211,102,.5);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo">POINT <span>SECURITY</span></div>
-  <a class="zap" href="https://wa.me/5571999383974?text=Ol%C3%A1!%20Vim%20pela%20lojinha%20Ofertas%20Salinas%20e%20quero%20ajuda." target="_blank" rel="noopener">WhatsApp</a>
-</header>
+<header><div class="bar">
+<a class="logo" href="#"><span class="mark">🛡️</span><span><b>Ofertas Salinas</b><small>POINT SECURITY</small></span></a>
+<nav><a href="#ofertas">Ofertas</a><a href="#servicos">Serviços</a><a href="#atendimento">Atendimento</a></nav>
+<a class="zapbtn" href="https://wa.me/5571999383974" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div></header>
 
-<div class="hero">
-  <span class="chip">📍 Salinas da Margarida · Vera Cruz · Itaparica</span>
-  <h1>Ofertas selecionadas<br>para a nossa região</h1>
-  <p>Ferramentas, segurança e eletrônicos garimpados todos os dias no Mercado Livre e na Shopee, com desconto real e boa avaliação. E se precisar instalar, eu instalo.</p>
-</div>
+<div class="hero"><div class="hero-in">
+<span class="chip">📍 Salinas da Margarida · Vera Cruz · Itaparica</span>
+<h1>Ofertas boas de verdade, escolhidas por quem é daqui 🎉</h1>
+<p>Ferramentas, câmeras, eletrônicos e casa inteligente com desconto real no <b>Mercado Livre</b> e na <b>Shopee</b>. E se precisar instalar, a POINT SECURITY resolve.</p>
+<div class="busca"><input id="busca" type="search" placeholder="🔎 Buscar oferta... ex: câmera, lanterna" aria-label="Buscar oferta"><button onclick="document.getElementById('ofertas').scrollIntoView({behavior:'smooth'})">Buscar</button></div>
+<div class="selos"><span>🟡 Mercado Livre</span><span>🟠 Shopee</span><span>✅ Preço conferido na loja</span><span>⭐ Avaliação real</span><span>🛡️ Instalação local</span><span>💳 Pix e cartão</span></div>
+</div></div>
 
 <section id="ofertas">
-  <h2>🔥 Ofertas em destaque</h2>
-  <div class="filtros">
-    <button class="ativo" data-cat="todas">Todas</button>
-    <button data-cat="ferramentas">Ferramentas</button>
-    <button data-cat="seguranca">Segurança</button>
-    <button data-cat="eletronicos">Eletrônicos</button>
-    <button data-cat="casa-inteligente">Casa inteligente</button>
-  </div>
-  <div class="grid" id="grid"></div>
-  <p class="aviso">Preços conferidos na data da publicação — confira o preço atual na página da loja. Os links são de afiliado: você não paga nada a mais e ajuda a manter as ofertas no ar.</p>
+<h2>🔥 Ofertas em destaque</h2>
+<p class="sub">Selecionadas a dedo nas duas lojas, com avaliação e vendas verificadas na página do produto. Toque em <b>Ver oferta</b> e compre direto na loja oficial.</p>
+<div class="filtro-label">Loja</div>
+<div class="pills lojas" id="pills-loja">
+<button data-loja="todas" class="ativo">🛒 Todas as lojas</button>
+<button data-loja="Mercado Livre">🟡 Mercado Livre</button>
+<button data-loja="Shopee">🟠 Shopee</button>
+</div>
+<div class="filtro-label">Categoria</div>
+<div class="pills" id="pills-cat">
+<button data-cat="todas" class="ativo">✨ Todas</button>
+<button data-cat="ferramentas">🧰 Ferramentas</button>
+<button data-cat="seguranca">📷 Segurança</button>
+<button data-cat="eletronicos">🎧 Eletrônicos</button>
+<button data-cat="casa-inteligente">🏠 Casa inteligente</button>
+</div>
+<div class="grid" id="grid"><p class="vazio">Carregando ofertas... ⏳</p></div>
+<p class="aviso">ℹ️ <b>Transparência:</b> os botões são links de afiliado do Mercado Livre/Shopee. Você paga o mesmo preço da loja e a gente recebe uma pequena comissão que ajuda a manter as ofertas. Preço e estoque podem mudar na loja — confira o valor atual ao abrir. <span id="atualizado"></span></p>
 </section>
 
 <section id="servicos">
-  <h2>🛠️ Serviços POINT SECURITY</h2>
-  <div class="servicos">
-    <div class="servico"><div class="nome">📷 Câmera solar IP</div><p class="prova">Instalação por ponto</p><div class="preco">R$ 40</div></div>
-    <div class="servico"><div class="nome">📷 Câmera IP com cabo</div><p class="prova">Instalação por ponto, com passagem de cabo até a fonte</p><div class="preco">R$ 60</div></div>
-    <div class="servico"><div class="nome">📹 Câmera convencional DVR</div><p class="prova">Instalação por ponto</p><div class="preco">R$ 80</div></div>
-    <div class="servico"><div class="nome">💻 Formatação de PC</div><p class="prova">Formatação e reparo de computadores</p><div class="preco">R$ 80</div></div>
-    <div class="servico"><div class="nome">📶 Redes e Wi-Fi</div><p class="prova">Instalação e configuração</p><div class="preco">Sob consulta</div></div>
-    <div class="servico"><div class="nome">🚗 Visita técnica</div><p class="prova">Atendimento na oficina e a domicílio</p><div class="preco">R$ 40</div></div>
-  </div>
-  <p class="aviso">Pagamento via Pix ou cartão (InfinitePay). Orçamento sem compromisso pelo WhatsApp.</p>
+<h2>🛠️ Serviços POINT SECURITY</h2>
+<p class="sub">Comprou câmera ou equipamento? A gente instala e configura na sua casa ou comércio, em Salinas e região. Orçamento sem compromisso.</p>
+<div class="serv">
+<div class="scard s1"><div class="ic">☀️</div><h3>Câmera solar IP</h3><p>Instalação e configuração no celular, por ponto.</p><div class="p">R$ 40</div></div>
+<div class="scard s2"><div class="ic">📷</div><h3>Câmera IP com cabo</h3><p>Passagem de cabo até a fonte e configuração completa.</p><div class="p">R$ 60</div></div>
+<div class="scard s3"><div class="ic">📹</div><h3>Câmera DVR</h3><p>Sistema convencional com DVR, por ponto instalado.</p><div class="p">R$ 80</div></div>
+<div class="scard s4"><div class="ic">💻</div><h3>Formatação de PC</h3><p>Windows limpo, drivers e programas essenciais.</p><div class="p">R$ 80</div></div>
+<div class="scard s5"><div class="ic">📶</div><h3>Rede e Wi-Fi</h3><p>Instalação, melhoria de sinal e automação residencial.</p><div class="p">Visita R$ 40</div></div>
+<div class="scard s6"><div class="ic">💳</div><h3>Pagamento fácil</h3><p>Pix ou cartão de crédito via InfinitePay, com link seguro.</p><div class="p">Sem complicação</div></div>
+</div>
 </section>
 
 <section id="atendimento">
-  <h2>💬 Central de atendimento</h2>
-  <div class="atendimento">
-    <p><strong>Dúvida sobre um produto ou serviço?</strong><br>Fala comigo direto no WhatsApp. Eu ajudo a escolher, explico como comprar e, se for câmera, já agendo a instalação.</p>
-    <a class="zap" href="https://wa.me/5571999383974?text=Ol%C3%A1!%20Vim%20pela%20lojinha%20Ofertas%20Salinas%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-  </div>
-  <div style="height:16px"></div>
-  <details><summary>Como compro um produto da lojinha?</summary><p>Toque em "Ver oferta" no produto. Você vai para a página oficial do Mercado Livre ou da Shopee, onde finaliza a compra com segurança, no seu nome e endereço.</p></details>
-  <details><summary>O preço pode mudar?</summary><p>Pode. As lojas mudam preço e estoque a toda hora. O valor que vale é o da página da loja no momento da compra.</p></details>
-  <details><summary>Como funciona o frete?</summary><p>O frete é calculado pela loja conforme seu endereço e aparece antes de você pagar. Em muitos produtos, compras acima de um valor têm frete grátis com carrinho — confira na página.</p></details>
-  <details><summary>E a garantia?</summary><p>A garantia é da loja e do fabricante, pelas regras do Mercado Livre ou da Shopee, incluindo devolução dentro do prazo da plataforma.</p></details>
-  <details><summary>Vocês instalam as câmeras vendidas aqui?</summary><p>Sim. Comprou câmera e quer instalar em Salinas da Margarida e região? Chama no WhatsApp: câmera solar R$ 40/ponto, IP com cabo R$ 60/ponto, DVR R$ 80/ponto.</p></details>
-  <details><summary>Quais as formas de pagamento dos serviços?</summary><p>Pix ou cartão de crédito via InfinitePay, com link de pagamento seguro.</p></details>
-  <details><summary>O que é link de afiliado?</summary><p>Quando você compra por um link daqui, a loja me paga uma pequena comissão. Para você, o preço é o mesmo.</p></details>
+<div class="atend">
+<h2>💬 Central de atendimento</h2>
+<p class="sub">Dúvida sobre uma oferta ou quer orçamento de instalação? Chama no WhatsApp que a gente responde. 👇</p>
+<div class="faq">
+<details><summary>🛒 Como compro uma oferta?</summary><p>Toque em "Ver oferta" no produto. Você vai para a página oficial no Mercado Livre ou Shopee, confere o preço atual e finaliza a compra por lá, com a segurança da loja.</p></details>
+<details><summary>💰 O preço da lojinha é o final?</summary><p>É o preço conferido no dia da postagem. Como as lojas mudam preço e estoque, confirme o valor na página do produto antes de pagar. Você não paga nada a mais por usar nosso link.</p></details>
+<details><summary>🚚 E o frete e a garantia?</summary><p>Frete, prazo e garantia são os da loja e do vendedor do produto, mostrados na página da oferta. Em caso de problema com a compra, o suporte é direto no Mercado Livre/Shopee.</p></details>
+<details><summary>📷 Vocês instalam a câmera que eu comprar?</summary><p>Sim! Instalamos câmeras solares, IP e DVR em Salinas da Margarida e região, com configuração no seu celular. Chama no WhatsApp para orçamento sem compromisso.</p></details>
+<details><summary>💳 Como pago o serviço?</summary><p>Pix ou cartão de crédito via InfinitePay, com link de pagamento seguro enviado no seu WhatsApp.</p></details>
+</div>
+<a class="bigzap" href="https://wa.me/5571999383974" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+</div>
 </section>
 
-<footer>
-  POINT SECURITY · Fábio Silva dos Anjos<br>
-  Salinas da Margarida — BA · Atendimento na oficina e a domicílio<br>
-  Instagram @fabio_s_anjos
-</footer>
-
-<a class="flutuante" href="https://wa.me/5571999383974" target="_blank" rel="noopener">💬 Atendimento</a>
+<footer><b>Ofertas Salinas · POINT SECURITY</b><br>CFTV · Informática · Automação — Salinas da Margarida, BA<br>Feito com carinho para a nossa região 💙</footer>
+<a class="floatzap" href="https://wa.me/5571999383974" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 
 <script>
-let produtos=[];
-async function carregar(){
-  try{const r=await fetch('products.json');const d=await r.json();produtos=d.produtos;}
-  catch(e){produtos=[];}
-  render('todas');
+let produtos=[],catAtiva='todas',lojaAtiva='todas',termo='';
+const grid=document.getElementById('grid');
+function render(){
+const lista=produtos.filter(p=>(catAtiva==='todas'||p.categoria===catAtiva)&&(lojaAtiva==='todas'||p.loja===lojaAtiva)&&p.nome.toLowerCase().includes(termo));
+if(!lista.length){grid.innerHTML='<p class="vazio">Nenhuma oferta encontrada 😕 Tenta outra loja, categoria ou busca.</p>';return;}
+grid.innerHTML=lista.map((p,i)=>`
+<article class="card">
+<div class="foto c${i%5}">${p.emoji||'🛒'}${p.desconto?`<span class="badge">-${p.desconto}</span>`:''}</div>
+<span class="loja ${/shopee/i.test(p.loja)?'shopee':''}">${/shopee/i.test(p.loja)?'🟠':'🟡'} ${p.loja}</span>
+<div class="nome">${p.nome}</div>
+${p.prova?`<div class="prova">${p.prova}</div>`:''}
+${p.preco_antigo?`<div class="antigo">${p.preco_antigo}</div>`:''}
+<div class="preco">${p.preco}</div>
+<a class="cta" href="${p.link}" target="_blank" rel="noopener sponsored">Ver oferta 🛒</a>
+</article>`).join('');
 }
-function render(cat){
-  const grid=document.getElementById('grid');
-  const lista=produtos.filter(p=>cat==='todas'||p.categoria===cat);
-  grid.innerHTML=lista.map(p=>`
-    <article class="card">
-      <div class="foto">${p.emoji||'🛒'}<span class="badge">-${p.desconto}</span></div>
-      <div class="loja">${p.loja}</div>
-      <div class="nome">${p.nome}</div>
-      <div class="prova">${p.prova||''}</div>
-      <div><span class="preco">${p.preco}</span><span class="antigo">${p.preco_antigo||''}</span></div>
-      <a class="cta" href="${p.link}" target="_blank" rel="noopener sponsored">Ver oferta →</a>
-    </article>`).join('')||'<p class="aviso">Nenhum produto nesta categoria agora. Chama no WhatsApp que eu garimpo para você.</p>';
-}
-document.querySelectorAll('.filtros button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.filtros button').forEach(x=>x.classList.remove('ativo'));
-  b.classList.add('ativo');render(b.dataset.cat);
-}));
-carregar();
+document.getElementById('pills-cat').addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#pills-cat button').forEach(x=>x.classList.remove('ativo'));
+b.classList.add('ativo');catAtiva=b.dataset.cat;render();});
+document.getElementById('pills-loja').addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#pills-loja button').forEach(x=>x.classList.remove('ativo','ativo-ml','ativo-shopee'));
+lojaAtiva=b.dataset.loja;
+b.classList.add(lojaAtiva==='Mercado Livre'?'ativo-ml':lojaAtiva==='Shopee'?'ativo-shopee':'ativo');
+render();});
+document.getElementById('busca').addEventListener('input',e=>{termo=e.target.value.trim().toLowerCase();render();});
+fetch('products.json').then(r=>r.json()).then(d=>{
+produtos=d.produtos||[];
+if(d.atualizado)document.getElementById('atualizado').textContent='Atualizado em '+d.atualizado.split('-').reverse().join('/')+'.';
+render();
+}).catch(()=>{grid.innerHTML='<p class="vazio">Não consegui carregar as ofertas agora 😕 Recarrega a página ou chama no WhatsApp.</p>';});
 </script>
 </body>
 </html>
