@@ -2,6 +2,18 @@
  "atualizado": "2026-12-14",
  "produtos": [
   {
+   "categoria": "ferramentas",
+   "desconto": "43% OFF",
+   "emoji": "📏",
+   "link": "https://meli.la/1SNhDum",
+   "loja": "Mercado Livre",
+   "nome": "Trena Laser 40m Recarregável Eletric Teck",
+   "preco": "R$ 96,69",
+   "preco_antigo": "R$ 169,99",
+   "prova": "★ 4,7 · +5 mil vendidos · Loja oficial",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_693251-MLA112453781702_062026-O.webp"
+  },
+  {
    "categoria": "seguranca",
    "desconto": "68% OFF",
    "emoji": "🔐",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 54,90",
    "prova": "★ 4,6 · +50 mil vendidos · 1º em Kit de Chaves",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_833861-MLA108937419615_032026-F.jpg"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "61% OFF",
-   "emoji": "🪛",
-   "link": "https://meli.la/1gxxV36",
-   "loja": "Mercado Livre",
-   "nome": "Parafusadeira Furadeira de Impacto 21V The Black Tools",
-   "preco": "R$ 99,90",
-   "preco_antigo": "R$ 259,90",
-   "prova": "★ 4,8 · +50 mil vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_747584-MLA99551683166_122025-O.webp"
   }
  ]
 }
