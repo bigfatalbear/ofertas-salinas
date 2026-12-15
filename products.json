@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "produtos": [
+  {
+   "categoria": "seguranca",
+   "desconto": "",
+   "emoji": "📷",
+   "link": "https://s.shopee.com.br/3LTCLExDX5",
+   "loja": "Shopee",
+   "nome": "Câmera Inteligente Wi-Fi Interna 360° Velds 2K",
+   "preco": "R$ 123,50",
+   "preco_antigo": "",
+   "prova": "★ 4,9 · 196 vendidos · Loja oficial",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-max6mci85x1r64"
+  },
   {
    "categoria": "ferramentas",
    "desconto": "43% OFF",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 109,99",
    "prova": "★ 4,8 · +100 mil vendidos",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_802305-MLA95679505222_102025-O.webp"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "39% OFF",
-   "emoji": "🧰",
-   "link": "https://meli.la/1eJtdme",
-   "loja": "Mercado Livre",
-   "nome": "Kit Ferramentas 46 Peças Quicko com Maleta",
-   "preco": "R$ 32,99",
-   "preco_antigo": "R$ 54,90",
-   "prova": "★ 4,6 · +50 mil vendidos · 1º em Kit de Chaves",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_833861-MLA108937419615_032026-F.jpg"
   }
  ]
 }
