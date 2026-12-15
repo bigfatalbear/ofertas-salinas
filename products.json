@@ -2,6 +2,18 @@
  "atualizado": "2026-12-15",
  "produtos": [
   {
+   "categoria": "ferramentas",
+   "desconto": "58% OFF",
+   "emoji": "🪛",
+   "link": "https://meli.la/1MhUNuh",
+   "loja": "Mercado Livre",
+   "nome": "Parafusadeira/Furadeira de Impacto Thera Brushless com 2 baterias e maleta",
+   "preco": "R$ 149,90",
+   "preco_antigo": "R$ 358,84",
+   "prova": "★ 4,8 · +1000 vendidos · Loja oficial",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_657857-MLA118756865212_102026-O.webp"
+  },
+  {
    "categoria": "seguranca",
    "desconto": "",
    "emoji": "📷",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 59,90",
    "prova": "★ 4,8 · +10 mil vendidos · Loja oficial",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_866525-MLM83928463484_042025-F.jpg"
-  },
-  {
-   "categoria": "eletronicos",
-   "desconto": "20% OFF",
-   "emoji": "🎧",
-   "link": "https://meli.la/2W3bdr5",
-   "loja": "Mercado Livre",
-   "nome": "Fone Xiaomi Redmi Buds 6 Play Preto",
-   "preco": "R$ 87,90",
-   "preco_antigo": "R$ 109,99",
-   "prova": "★ 4,8 · +100 mil vendidos",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_802305-MLA95679505222_102025-O.webp"
   }
  ]
 }
