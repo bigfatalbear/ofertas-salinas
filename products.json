@@ -2,6 +2,18 @@
  "atualizado": "2026-12-16",
  "produtos": [
   {
+   "categoria": "seguranca",
+   "desconto": "",
+   "emoji": "🚨",
+   "link": "https://s.shopee.com.br/AAJYIlk6WN",
+   "loja": "Shopee",
+   "nome": "Sensor de Fumaça Inteligente Tuya Wi-Fi 80dB",
+   "preco": "R$ 67,12",
+   "preco_antigo": "",
+   "prova": "★ 4,9 · 12 avaliações",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134301-7ra2m-mbc5j4nyw5lc16"
+  },
+  {
    "categoria": "ferramentas",
    "desconto": "50% OFF",
    "emoji": "🔧",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 137,90",
    "prova": "★ 4,6 · +10 mil vendidos · 2º em Refletores",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_978419-MLM93326147834_092025-F.jpg"
-  },
-  {
-   "categoria": "eletronicos",
-   "desconto": "54% OFF",
-   "emoji": "⌚",
-   "link": "https://s.shopee.com.br/W8zQMjUT6",
-   "loja": "Shopee",
-   "nome": "ZL02 Relógio Inteligente Smartwatch Feminino à Prova d'Água",
-   "preco": "R$ 124,00",
-   "preco_antigo": "",
-   "prova": "+2 mil vendidos",
-   "imagem": "https://down-sg.img.susercontent.com/file/sg-11134201-7rbkc-lmsenwnld36ia4"
   }
  ]
 }
