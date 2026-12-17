@@ -3,6 +3,18 @@
  "produtos": [
   {
    "categoria": "carro-moto",
+   "desconto": "8% OFF",
+   "emoji": "🏍️",
+   "link": "https://meli.la/178qyUU",
+   "loja": "Mercado Livre",
+   "nome": "Kit Relação Riffel Aço 1045 Titan Fan Start 160 — coroa, pinhão e corrente",
+   "preco": "R$ 91,97",
+   "preco_antigo": "R$ 99,99",
+   "prova": "★ 4,9 · +10 mil vendidos · 1º em Kit Transmissão · MAIS VENDIDO",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_735304-MLB115717692189_082026-O-kit-relacao-titan-fan-start-160-riffel-aco-1045-promocao.webp"
+  },
+  {
+   "categoria": "carro-moto",
    "desconto": "38% OFF",
    "emoji": "🚗",
    "link": "https://meli.la/1CrPk9m",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 78,99",
    "prova": "★ 4,6 · +10 mil vendidos",
    "imagem": "https://http2.mlstatic.com/D_Q_NP_949970-MLB54553224247_032023-C.jpg"
-  },
-  {
-   "categoria": "eletronicos",
-   "desconto": "50% OFF",
-   "emoji": "🎧",
-   "link": "https://s.shopee.com.br/AKcv8Oe46M",
-   "loja": "Shopee",
-   "nome": "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Pro4 Android & iOS",
-   "preco": "R$ 36,98",
-   "preco_antigo": "",
-   "prova": "+3 mil vendidos",
-   "imagem": "https://down-ph.img.susercontent.com/file/sg-11134301-7reo5-m229fnnhae8wb1"
   }
  ]
 }
