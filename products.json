@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "produtos": [
+  {
+   "categoria": "carro-moto",
+   "desconto": "38% OFF",
+   "emoji": "🚗",
+   "link": "https://meli.la/1CrPk9m",
+   "loja": "Mercado Livre",
+   "nome": "Aspirador Automotivo Portátil WAP CAR 12V Filtro HEPA Cabo 3,7m",
+   "preco": "R$ 92,80",
+   "preco_antigo": "R$ 150",
+   "prova": "★ 4,7 · +50 mil vendidos · MAIS VENDIDO · Loja oficial",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_736298-MLU75357969839_032024-O.webp"
+  },
   {
    "categoria": "seguranca",
    "desconto": "",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "+3 mil vendidos",
    "imagem": "https://down-ph.img.susercontent.com/file/sg-11134301-7reo5-m229fnnhae8wb1"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "54% OFF",
-   "emoji": "☀️",
-   "link": "https://meli.la/2YdX3Aa",
-   "loja": "Mercado Livre",
-   "nome": "Refletor Solar LED 3 Cabeças 50W Sensor de Movimento",
-   "preco": "R$ 63,43",
-   "preco_antigo": "R$ 137,90",
-   "prova": "★ 4,6 · +10 mil vendidos · 2º em Refletores",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_978419-MLM93326147834_092025-F.jpg"
   }
  ]
 }
