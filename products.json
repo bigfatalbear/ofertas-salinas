@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "produtos": [
+  {
+   "categoria": "carro-moto",
+   "desconto": "",
+   "emoji": "🏍️",
+   "link": "https://meli.la/2yveU5o",
+   "loja": "Mercado Livre",
+   "nome": "Par Amortecedores Traseiros CG Titan/Fan 150 e Titan/Fan/Start 160 até 2024",
+   "preco": "R$ 99,99",
+   "preco_antigo": "",
+   "prova": "★ 4,8 · +50 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_978376-MLB109476901008_042026-O.webp"
+  },
   {
    "categoria": "carro-moto",
    "desconto": "8% OFF",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "841 vendas",
    "imagem": "https://down-br.img.susercontent.com/file/dbe48c976ce47977c534881082a55658_tn"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "43% OFF",
-   "emoji": "✂️",
-   "link": "https://meli.la/25gM7sR",
-   "loja": "Mercado Livre",
-   "nome": "Alicate Corte Fio Grosso Bi-articulado Lotus",
-   "preco": "R$ 44,29",
-   "preco_antigo": "R$ 78,99",
-   "prova": "★ 4,6 · +10 mil vendidos",
-   "imagem": "https://http2.mlstatic.com/D_Q_NP_949970-MLB54553224247_032023-C.jpg"
   }
  ]
 }
