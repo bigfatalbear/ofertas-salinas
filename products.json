@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-19",
  "produtos": [
+  {
+   "categoria": "carro-moto",
+   "desconto": "19% OFF",
+   "emoji": "🏍️",
+   "link": "https://meli.la/1AuqFfJ",
+   "loja": "Mercado Livre",
+   "nome": "Kit de Embreagem Nakata Completo CG/Titan/Fan/Start/Cargo 160, Bros 160 e XRE 190",
+   "preco": "R$ 99,97",
+   "preco_antigo": "R$ 124,96",
+   "prova": "★ 5,0 · +100 vendidos · MAIS VENDIDO · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_698664-MLA122303784325_112026-O-kit-embreagem-titan160-bros160-xre190-cg-160-fan-start-cargo.webp"
+  },
   {
    "categoria": "carro-moto",
    "desconto": "",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 149,00",
    "prova": "★ 4,7 · +10 mil vendidos · Loja oficial",
    "imagem": "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grxh0rccf19c/b/achapromo-files/o/achapromo/products/mercadolivre/D_Q_NP_2X_659440-MLA106485854865_022026-E.webp"
-  },
-  {
-   "categoria": "casa-inteligente",
-   "desconto": "76% OFF",
-   "emoji": "💡",
-   "link": "https://s.shopee.com.br/3Vmazoa1tw",
-   "loja": "Shopee",
-   "nome": "Lâmpada Inteligente Wi-Fi RGB 9W 15W E27 Smart LED Alexa/Google/Tuya",
-   "preco": "R$ 29,89",
-   "preco_antigo": "",
-   "prova": "841 vendas",
-   "imagem": "https://down-br.img.susercontent.com/file/dbe48c976ce47977c534881082a55658_tn"
   }
  ]
 }
