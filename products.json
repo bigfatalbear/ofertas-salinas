@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "produtos": [
+  {
+   "categoria": "ferramentas",
+   "desconto": "47% OFF",
+   "emoji": "🔧",
+   "link": "https://meli.la/2rfsYMu",
+   "loja": "Mercado Livre",
+   "nome": "Esmerilhadeira Angular Galzer 115mm 780W 11.000 rpm",
+   "preco": "R$ 98,89",
+   "preco_antigo": "R$ 189,90",
+   "prova": "★ 4,6 · +1 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613506-MLA111077031095_042026-O.webp"
+  },
   {
    "categoria": "carro-moto",
    "desconto": "19% OFF",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "+4 mil vendidos",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnuvylzivkg7f5"
-  },
-  {
-   "categoria": "eletronicos",
-   "desconto": "37% OFF",
-   "emoji": "🔋",
-   "link": "https://meli.la/1g3tk5A",
-   "loja": "Mercado Livre",
-   "nome": "Power Bank 20000mAh Turbo 22,5W Audiophile",
-   "preco": "R$ 93,87",
-   "preco_antigo": "R$ 149,00",
-   "prova": "★ 4,7 · +10 mil vendidos · Loja oficial",
-   "imagem": "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grxh0rccf19c/b/achapromo-files/o/achapromo/products/mercadolivre/D_Q_NP_2X_659440-MLA106485854865_022026-E.webp"
   }
  ]
 }
