@@ -2,6 +2,18 @@
  "atualizado": "2026-12-20",
  "produtos": [
   {
+   "categoria": "carro-moto",
+   "desconto": "32% OFF",
+   "emoji": "🏍️",
+   "link": "https://meli.la/2DJ3RyC",
+   "loja": "Mercado Livre",
+   "nome": "Disco de Freio Dianteiro + Pastilhas CG Titan/Fan/Cargo 160 2018-2024 (CBS)",
+   "preco": "R$ 67,33",
+   "preco_antigo": "R$ 99,90",
+   "prova": "★ 4,9 · +5 mil vendidos · 1º em Discos de Freios · frete grátis acima de R$ 19 com carrinho",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959088-MLB108748624788_032026-O-disco-freio-dianteiro--pastilha-titan-fan-cg-160-20182024.webp"
+  },
+  {
    "categoria": "ferramentas",
    "desconto": "47% OFF",
    "emoji": "🔧",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 77,34",
    "prova": "★ 4,6 · +1.000 vendidos · Loja oficial",
    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617347-CBT88138371182_072025-E-cadeado-inteligente-desbloqueio-de-impresso-digital-bater.webp"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "25% OFF",
-   "emoji": "📹",
-   "link": "https://s.shopee.com.br/50bOmfIkfK",
-   "loja": "Shopee",
-   "nome": "Câmeras de Segurança Wi-Fi Smart 360° A8/Yoosee/ICSEE/Lâmpada",
-   "preco": "R$ 64,99",
-   "preco_antigo": "",
-   "prova": "+4 mil vendidos",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnuvylzivkg7f5"
   }
  ]
 }
