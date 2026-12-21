@@ -2,6 +2,18 @@
  "atualizado": "2026-12-21",
  "produtos": [
   {
+   "categoria": "carro-moto",
+   "desconto": "16% OFF",
+   "emoji": "🏍️",
+   "link": "https://meli.la/2vbou4t",
+   "loja": "Mercado Livre",
+   "nome": "Bateria Moura 5Ah 12V CG 150/160, Fan, Biz, Bros 160 e XRE 190",
+   "preco": "R$ 168,20",
+   "preco_antigo": "R$ 201,90",
+   "prova": "★ 4,9 · 4.169 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_923761-MLB101686673124_122025-O-bateria-moto-moura-cg-titan-fan-biz-bros-xre-125-150-160-5ah.webp"
+  },
+  {
    "categoria": "casa",
    "desconto": "",
    "emoji": "🚿",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "197 vendas/mês",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lp6pns5l2ylu57"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "38% OFF",
-   "emoji": "🔦",
-   "link": "https://meli.la/2r5YJLi",
-   "loja": "Mercado Livre",
-   "nome": "Lanterna Tática Recarregável T9 Apfer",
-   "preco": "R$ 48,89",
-   "preco_antigo": "R$ 79,00",
-   "prova": "★ 4,7 · +100 mil vendidos · 1º em Lanternas",
-   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_739795-MLA99926922657_112025-V.webp"
   }
  ]
 }
