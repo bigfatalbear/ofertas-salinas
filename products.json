@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "produtos": [
+  {
+   "categoria": "casa",
+   "desconto": "",
+   "emoji": "🚿",
+   "link": "https://meli.la/1eDu6H5",
+   "loja": "Mercado Livre",
+   "nome": "Chuveiro Elétrico Lorenzetti Bella Ducha 4T Ultra Branco (127V ou 220V)",
+   "preco": "R$ 93,58",
+   "preco_antigo": "",
+   "prova": "★ 4,7 · 41.044 opiniões · +100 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616649-MLA111877570806_062026-O.webp"
+  },
   {
    "categoria": "seguranca",
    "desconto": "",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 79,00",
    "prova": "★ 4,7 · +100 mil vendidos · 1º em Lanternas",
    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_739795-MLA99926922657_112025-V.webp"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "",
-   "emoji": "📷",
-   "link": "https://s.shopee.com.br/9AQxk9cTU1",
-   "loja": "Shopee",
-   "nome": "Camera A8 Icsee + Cartao de 128GB Externa FullHD 1080p Prova D'agua Wi-fi Smart",
-   "preco": "R$ 90,00",
-   "preco_antigo": "",
-   "prova": "223 vendas",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lp8eikrqex0yd6"
   }
  ]
 }
