@@ -2,6 +2,18 @@
  "atualizado": "2026-12-21",
  "produtos": [
   {
+   "categoria": "eletronicos",
+   "desconto": "47% OFF",
+   "emoji": "📻",
+   "link": "https://s.shopee.com.br/qm1VUQDe9",
+   "loja": "Shopee",
+   "nome": "Rádio Caixa de Som Bluetooth Recarregável Lanterna Retrô FM/AM USB SD (cor aleatória)",
+   "preco": "R$ 74,90",
+   "preco_antigo": "R$ 140,00",
+   "prova": "★ 4,9 · 10 mil avaliações · 20 mil+ vendidos · frete R$ 1,44 (grátis com cupom a partir de R$ 80)",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820la-mofocxqkow0535"
+  },
+  {
    "categoria": "carro-moto",
    "desconto": "",
    "emoji": "🚗",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "+10 mil vendidos",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m0vvppiabs6v62"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "62% OFF",
-   "emoji": "🛞",
-   "link": "https://meli.la/2t65NtW",
-   "loja": "Mercado Livre",
-   "nome": "Mini Compressor de Ar Digital Portátil USB-C Lumi",
-   "preco": "R$ 75,99",
-   "preco_antigo": "R$ 199,98",
-   "prova": "★ 4,8 · +10 mil vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812857-MLA109586548676_042026-O.webp"
   }
  ]
 }
