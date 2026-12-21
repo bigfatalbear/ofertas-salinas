@@ -3,6 +3,18 @@
  "produtos": [
   {
    "categoria": "carro-moto",
+   "desconto": "",
+   "emoji": "🚗",
+   "link": "https://meli.la/2h638Nx",
+   "loja": "Mercado Livre",
+   "nome": "Pastilha de Freio Dianteira ACDelco Original Onix/Prisma/Joy/Cobalt (jogo com 4)",
+   "preco": "R$ 88,02",
+   "preco_antigo": "",
+   "prova": "★ 4,9 · 471 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_784758-MLB118247072744_102026-O-jogo-pastilha-freio-dianteiro-onix-prisma-20132019-original.webp"
+  },
+  {
+   "categoria": "carro-moto",
    "desconto": "16% OFF",
    "emoji": "🏍️",
    "link": "https://meli.la/2vbou4t",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 199,98",
    "prova": "★ 4,8 · +10 mil vendidos · Loja oficial",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_812857-MLA109586548676_042026-O.webp"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "67% OFF",
-   "emoji": "🧰",
-   "link": "https://s.shopee.com.br/6fjclbbdXr",
-   "loja": "Shopee",
-   "nome": "Kit De Ferramentas 40/46 Peças Jogo De Soquetes Chave Catraca Reversível Com Maleta",
-   "preco": "R$ 29,90",
-   "preco_antigo": "",
-   "prova": "197 vendas/mês",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lp6pns5l2ylu57"
   }
  ]
 }
