@@ -2,6 +2,18 @@
  "atualizado": "2026-12-20",
  "produtos": [
   {
+   "categoria": "seguranca",
+   "desconto": "",
+   "emoji": "📷",
+   "link": "https://s.shopee.com.br/40j1g9TFm0",
+   "loja": "Shopee",
+   "nome": "Kit 2 Câmeras Lâmpada Wi-Fi 360° E27 (uso interno, IP44)",
+   "preco": "R$ 90,25 no Pix",
+   "preco_antigo": "",
+   "prova": "★ 4,8 · 413 avaliações · 839 vendidos · frete grátis com cupom",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mc6q6cve5rjb42"
+  },
+  {
    "categoria": "carro-moto",
    "desconto": "32% OFF",
    "emoji": "🏍️",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "223 vendas",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lp8eikrqex0yd6"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "45% OFF",
-   "emoji": "🔐",
-   "link": "https://meli.la/2XejGk9",
-   "loja": "Mercado Livre",
-   "nome": "Cadeado com Impressão Digital Recarregável Topyhome",
-   "preco": "R$ 42,39",
-   "preco_antigo": "R$ 77,34",
-   "prova": "★ 4,6 · +1.000 vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_617347-CBT88138371182_072025-E-cadeado-inteligente-desbloqueio-de-impresso-digital-bater.webp"
   }
  ]
 }
