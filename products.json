@@ -1,6 +1,18 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "produtos": [
+  {
+   "categoria": "ferramentas",
+   "desconto": "",
+   "emoji": "🔥",
+   "link": "https://meli.la/1jNRuaV",
+   "loja": "Mercado Livre",
+   "nome": "Soprador Térmico Razi 2000W até 550°C (127V ou 220V)",
+   "preco": "R$ 86,12",
+   "preco_antigo": "",
+   "prova": "★ 4,8 · 6.415 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_911404-MLA119957865601_102026-O.webp"
+  },
   {
    "categoria": "eletronicos",
    "desconto": "47% OFF",
@@ -228,18 +240,6 @@
    "preco_antigo": "R$ 54,99",
    "prova": "★ 4,7 · +10 mil vendidos",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_724973-MLA99453103278_112025-F.jpg"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "68% OFF",
-   "emoji": "🪛",
-   "link": "https://s.shopee.com.br/AKcv8Jostb",
-   "loja": "Shopee",
-   "nome": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-   "preco": "R$ 95,99",
-   "preco_antigo": "",
-   "prova": "+10 mil vendidos",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m0vvppiabs6v62"
   }
  ]
 }
