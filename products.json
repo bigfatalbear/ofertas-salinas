@@ -2,6 +2,30 @@
  "atualizado": "2026-12-22",
  "produtos": [
   {
+   "categoria": "casa",
+   "desconto": "11% OFF",
+   "emoji": "☀️",
+   "link": "https://meli.la/2LgYJYj",
+   "loja": "Mercado Livre",
+   "nome": "Kit 4 Luminárias Solares 100 LED com Sensor de Presença",
+   "preco": "R$ 79,20",
+   "preco_antigo": "R$ 88,99",
+   "prova": "★ 4,6 · 570 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_723567-MLB94682275344_102025-O-kit-4-luminaria-solar-100-led-sensor-presenca-prova-dagua.webp"
+  },
+  {
+   "categoria": "carro-moto",
+   "desconto": "15% OFF",
+   "emoji": "🚗",
+   "link": "https://meli.la/1Bn2Rem",
+   "loja": "Mercado Livre",
+   "nome": "Kit 4 Filtros Bosch Originais (Gol, Fox, Voyage, Polo e outros — conferir grade)",
+   "preco": "R$ 118,99",
+   "preco_antigo": "R$ 140,37",
+   "prova": "★ 4,8 · 230 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_976055-MLB115747161172_092026-O-kit-4-filtros-bosch-oleo-ar-cabine-combustivel-original.webp"
+  },
+  {
    "categoria": "carro-moto",
    "desconto": "16% OFF",
    "emoji": "🚗",
@@ -216,30 +240,6 @@
    "preco_antigo": "",
    "prova": "★ 4,9 · 196 vendidos · Loja oficial",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-max6mci85x1r64"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "43% OFF",
-   "emoji": "📏",
-   "link": "https://meli.la/1SNhDum",
-   "loja": "Mercado Livre",
-   "nome": "Trena Laser 40m Recarregável Eletric Teck",
-   "preco": "R$ 96,69",
-   "preco_antigo": "R$ 169,99",
-   "prova": "★ 4,7 · +5 mil vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_693251-MLA112453781702_062026-O.webp"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "68% OFF",
-   "emoji": "🔐",
-   "link": "https://s.shopee.com.br/115GEP16CW",
-   "loja": "Shopee",
-   "nome": "Fechadura Digital RAYKUBE com Senha e App Tuya/Smart Life",
-   "preco": "R$ 159,99",
-   "preco_antigo": "",
-   "prova": "★ 4,8 · 1 mil+ vendidos",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8kil1s7hdype1"
   }
  ]
 }
