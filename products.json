@@ -2,6 +2,18 @@
  "atualizado": "2026-12-22",
  "produtos": [
   {
+   "categoria": "carro-moto",
+   "desconto": "16% OFF",
+   "emoji": "🚗",
+   "link": "https://meli.la/1DQGfwG",
+   "loja": "Mercado Livre",
+   "nome": "Jogo 4 Velas de Ignição NGK Originais Fiat MPI/Fire (Uno, Palio, Siena, Strada, Idea)",
+   "preco": "R$ 78,98",
+   "preco_antigo": "R$ 94,28",
+   "prova": "★ 4,8 · 662 opiniões · +1 mil vendidos · frete grátis com carrinho acima de R$ 19 · não serve Firefly",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_775985-MLB88025608522_072025-O-jogo-velas-ignicao-fiat-uno-strada-palio-siena-idea-original.webp"
+  },
+  {
    "categoria": "ferramentas",
    "desconto": "",
    "emoji": "🔥",
@@ -228,18 +240,6 @@
    "preco_antigo": "",
    "prova": "★ 4,8 · 1 mil+ vendidos",
    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8kil1s7hdype1"
-  },
-  {
-   "categoria": "casa-inteligente",
-   "desconto": "43% OFF",
-   "emoji": "💡",
-   "link": "https://meli.la/2QCwnpo",
-   "loja": "Mercado Livre",
-   "nome": "Lâmpada Inteligente LED 10W RGB Wi-Fi Homefy",
-   "preco": "R$ 30,99",
-   "preco_antigo": "R$ 54,99",
-   "prova": "★ 4,7 · +10 mil vendidos",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_724973-MLA99453103278_112025-F.jpg"
   }
  ]
 }
