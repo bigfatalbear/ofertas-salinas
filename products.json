@@ -2,6 +2,30 @@
  "atualizado": "2026-12-23",
  "produtos": [
   {
+   "categoria": "seguranca",
+   "desconto": "",
+   "emoji": "📷",
+   "link": "https://meli.la/1TMGGuW",
+   "loja": "Mercado Livre",
+   "nome": "Câmera Externa Wi-Fi A8 Branca App iCSee IP66",
+   "preco": "R$ 95,90",
+   "preco_antigo": "",
+   "prova": "★ 4,8 · 3.939 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_877010-MLA114916880733_072026-O.webp"
+  },
+  {
+   "categoria": "carro-moto",
+   "desconto": "5% OFF",
+   "emoji": "🔧",
+   "link": "https://meli.la/1URLZ87",
+   "loja": "Mercado Livre",
+   "nome": "Kit Correia Dentada Continental CT846 + Tensor VW 1.0/1.6 8V",
+   "preco": "R$ 109,89",
+   "preco_antigo": "R$ 115,68",
+   "prova": "★ 4,8 · 3.451 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzgmtcjv4pzp04"
+  },
+  {
    "categoria": "casa",
    "desconto": "57% OFF",
    "emoji": "🔥",
@@ -216,30 +240,6 @@
    "preco_antigo": "",
    "prova": "★ 4,9 · 12 avaliações",
    "imagem": "https://down-br.img.susercontent.com/file/sg-11134301-7ra2m-mbc5j4nyw5lc16"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "50% OFF",
-   "emoji": "🔧",
-   "link": "https://meli.la/1catu7B",
-   "loja": "Mercado Livre",
-   "nome": "Mini Retífica Sem Fio 57 em 1 com Maleta",
-   "preco": "R$ 99,20",
-   "preco_antigo": "R$ 199,99",
-   "prova": "★ 4,8 · +10 mil vendidos · Loja oficial",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_964976-MLA109017642463_032026-O.webp"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "58% OFF",
-   "emoji": "📐",
-   "link": "https://meli.la/2a4CFrG",
-   "loja": "Mercado Livre",
-   "nome": "Nível Laser Verde 2 Linhas GEELE com Tripé e Suporte",
-   "preco": "R$ 99,73",
-   "preco_antigo": "R$ 239,99",
-   "prova": "★ 5,0 · +100 vendidos · MercadoLíder Platinum",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_694905-MLB123190488383_122026-O.webp"
   }
  ]
 }
