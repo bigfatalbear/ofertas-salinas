@@ -2,6 +2,30 @@
  "atualizado": "2026-12-24",
  "produtos": [
   {
+   "categoria": "ferramentas",
+   "desconto": "",
+   "emoji": "🔧",
+   "link": "https://meli.la/1hDv3Q4",
+   "loja": "Mercado Livre",
+   "nome": "Kit Soquetes Sextavados Jumlee 12 Peças Catraca 1/2\" 8 a 24mm Maleta Metálica",
+   "preco": "R$ 72,99",
+   "preco_antigo": "",
+   "prova": "★ 4,9 · 858 opiniões · +5 mil vendidos · Envio Full · frete grátis acima de R$ 19 com carrinho",
+   "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_847578-MLB98297678343_112025-B.jpeg"
+  },
+  {
+   "categoria": "carro-moto",
+   "desconto": "26% OFF",
+   "emoji": "🔧",
+   "link": "https://meli.la/1deg88D",
+   "loja": "Mercado Livre",
+   "nome": "Refil Bomba de Combustível Flex Euro 10128 Sistema Bosch c/ Kit",
+   "preco": "R$ 94,97",
+   "preco_antigo": "R$ 129,90",
+   "prova": "★ 4,8 · 1.654 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_950889-MLB112805077845_062026-O-refil-de-bomba-de-combustivel-flex-euro-para-sistema-bosch.webp"
+  },
+  {
    "categoria": "casa",
    "desconto": "25% OFF",
    "emoji": "🍓",
@@ -216,30 +240,6 @@
    "preco_antigo": "R$ 124,96",
    "prova": "★ 5,0 · +100 vendidos · MAIS VENDIDO · frete grátis acima de R$ 19",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_698664-MLA122303784325_112026-O-kit-embreagem-titan160-bros160-xre190-cg-160-fan-start-cargo.webp"
-  },
-  {
-   "categoria": "carro-moto",
-   "desconto": "",
-   "emoji": "🏍️",
-   "link": "https://meli.la/2yveU5o",
-   "loja": "Mercado Livre",
-   "nome": "Par Amortecedores Traseiros CG Titan/Fan 150 e Titan/Fan/Start 160 até 2024",
-   "preco": "R$ 99,99",
-   "preco_antigo": "",
-   "prova": "★ 4,8 · +50 mil vendidos · frete grátis acima de R$ 19",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_978376-MLB109476901008_042026-O.webp"
-  },
-  {
-   "categoria": "carro-moto",
-   "desconto": "8% OFF",
-   "emoji": "🏍️",
-   "link": "https://meli.la/178qyUU",
-   "loja": "Mercado Livre",
-   "nome": "Kit Relação Riffel Aço 1045 Titan Fan Start 160 — coroa, pinhão e corrente",
-   "preco": "R$ 91,97",
-   "preco_antigo": "R$ 99,99",
-   "prova": "★ 4,9 · +10 mil vendidos · 1º em Kit Transmissão · MAIS VENDIDO",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_735304-MLB115717692189_082026-O-kit-relacao-titan-fan-start-160-riffel-aco-1045-promocao.webp"
   }
  ]
 }
