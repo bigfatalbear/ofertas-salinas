@@ -1,6 +1,54 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "produtos": [
+  {
+   "categoria": "eletronicos",
+   "desconto": "51% OFF",
+   "emoji": "🔋",
+   "link": "https://meli.la/1g3tk5A",
+   "loja": "Mercado Livre",
+   "nome": "Power Bank Audiophile 20.000mAh Turbo 22,5W Display Digital 3 Portas",
+   "preco": "R$ 96,77",
+   "preco_antigo": "R$ 199",
+   "prova": "★ 4,7 · 13.874 opiniões · +50 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_955684-MLA122881419257_122026-O.webp"
+  },
+  {
+   "categoria": "carro-moto",
+   "desconto": "",
+   "emoji": "🔧",
+   "link": "https://meli.la/1oYJ2oi",
+   "loja": "Mercado Livre",
+   "nome": "Bomba D'água Schadek 20089 VW AT/EA111 8V Gol Fox Voyage Saveiro Polo",
+   "preco": "R$ 86,91",
+   "preco_antigo": "",
+   "prova": "★ 4,9 · 2.020 opiniões · +5 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_893507-MLB97579569295_112025-O.webp"
+  },
+  {
+   "categoria": "seguranca",
+   "desconto": "69% OFF",
+   "emoji": "🔦",
+   "link": "https://meli.la/2HtTg2N",
+   "loja": "Mercado Livre",
+   "nome": "Lanterna Tática Recarregável Imalent LED 5 Modos Zoom Bateria Incluída",
+   "preco": "R$ 76,53",
+   "preco_antigo": "R$ 255",
+   "prova": "★ 4,8 · 6.536 opiniões · +10 mil vendidos · loja oficial · frete grátis com carrinho",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_671703-MLB92093309245_092026-F.webp"
+  },
+  {
+   "categoria": "casa",
+   "desconto": "33% OFF",
+   "emoji": "🧹",
+   "link": "https://meli.la/1ppvpNa",
+   "loja": "Mercado Livre",
+   "nome": "Aspirador Portátil Sem Fio Recarregável Carro e Casa c/ Função Sopradora",
+   "preco": "R$ 99,99",
+   "preco_antigo": "R$ 149,99",
+   "prova": "★ 4,6 · 97 opiniões · +1 mil vendidos · MAIS VENDIDO · frete grátis acima de R$ 19",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_602777-MLB121481279121_112026-O-aspirador-portatil-sem-fio-recarregavel-carro-e-casa-forte.webp"
+  },
   {
    "categoria": "ferramentas",
    "desconto": "",
@@ -192,54 +240,6 @@
    "preco_antigo": "",
    "prova": "★ 4,7 · 41.044 opiniões · +100 mil vendidos · frete grátis acima de R$ 19",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_616649-MLA111877570806_062026-O.webp"
-  },
-  {
-   "categoria": "seguranca",
-   "desconto": "",
-   "emoji": "📷",
-   "link": "https://s.shopee.com.br/40j1g9TFm0",
-   "loja": "Shopee",
-   "nome": "Kit 2 Câmeras Lâmpada Wi-Fi 360° E27 (uso interno, IP44)",
-   "preco": "R$ 90,25 no Pix",
-   "preco_antigo": "",
-   "prova": "★ 4,8 · 413 avaliações · 839 vendidos · frete grátis com cupom",
-   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mc6q6cve5rjb42"
-  },
-  {
-   "categoria": "carro-moto",
-   "desconto": "32% OFF",
-   "emoji": "🏍️",
-   "link": "https://meli.la/2DJ3RyC",
-   "loja": "Mercado Livre",
-   "nome": "Disco de Freio Dianteiro + Pastilhas CG Titan/Fan/Cargo 160 2018-2024 (CBS)",
-   "preco": "R$ 67,33",
-   "preco_antigo": "R$ 99,90",
-   "prova": "★ 4,9 · +5 mil vendidos · 1º em Discos de Freios · frete grátis acima de R$ 19 com carrinho",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959088-MLB108748624788_032026-O-disco-freio-dianteiro--pastilha-titan-fan-cg-160-20182024.webp"
-  },
-  {
-   "categoria": "ferramentas",
-   "desconto": "47% OFF",
-   "emoji": "🔧",
-   "link": "https://meli.la/2rfsYMu",
-   "loja": "Mercado Livre",
-   "nome": "Esmerilhadeira Angular Galzer 115mm 780W 11.000 rpm",
-   "preco": "R$ 98,89",
-   "preco_antigo": "R$ 189,90",
-   "prova": "★ 4,6 · +1 mil vendidos · frete grátis acima de R$ 19",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613506-MLA111077031095_042026-O.webp"
-  },
-  {
-   "categoria": "carro-moto",
-   "desconto": "19% OFF",
-   "emoji": "🏍️",
-   "link": "https://meli.la/1AuqFfJ",
-   "loja": "Mercado Livre",
-   "nome": "Kit de Embreagem Nakata Completo CG/Titan/Fan/Start/Cargo 160, Bros 160 e XRE 190",
-   "preco": "R$ 99,97",
-   "preco_antigo": "R$ 124,96",
-   "prova": "★ 5,0 · +100 vendidos · MAIS VENDIDO · frete grátis acima de R$ 19",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_698664-MLA122303784325_112026-O-kit-embreagem-titan160-bros160-xre190-cg-160-fan-start-cargo.webp"
   }
  ]
 }
