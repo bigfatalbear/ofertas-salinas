@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de Ponto — POINT SECURITY</title>
+<meta name="theme-color" content="#0b1220">
+
+<style>
+:root{--bg:#0b1220;--card:#131c2e;--txt:#e8eef7;--mut:#93a4bb;--acc:#22c55e;--warn:#f59e0b;--bad:#ef4444;--line:#22304a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+header{padding:16px}h1{font-size:20px;margin:0}header p{color:var(--mut);margin:4px 0 0;font-size:13px}
+main{max-width:760px;margin:0 auto;padding:0 12px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+label{font-size:13px;color:var(--mut);display:block;margin:8px 0 4px}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:#0e1626;color:var(--txt);font-size:16px}
+.row{display:flex;gap:10px}.row>*{flex:1}
+button{padding:12px 16px;border:0;border-radius:10px;background:var(--acc);color:#04150a;font-weight:700;font-size:15px;cursor:pointer;width:100%;margin-top:12px}
+button.sec{background:#1d2a44;color:var(--txt)}button.small{width:auto;padding:6px 10px;font-size:13px;margin:0}
+.resumo{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.resumo b{font-size:24px;display:block}.resumo span{font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.falta{color:var(--bad);font-weight:700}.just{color:var(--warn)}.aberto{color:var(--warn)}.ok{color:var(--acc)}
+.del{background:none;color:var(--bad);width:auto;padding:2px 6px;margin:0;font-size:13px}
+@media(max-width:520px){.resumo b{font-size:19px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><h1>Controle de Ponto</h1><p>POINT SECURITY · almoço 11:30–13:30 descontado automaticamente</p></header>
+<main>
+  <section class="card">
+    <label>Funcionário</label>
+    <div class="row"><select id="func"></select><button class="sec" id="novoFunc" style="flex:0 0 130px;margin-top:0">+ Novo</button></div>
+    <label>Mês</label><input type="month" id="mes">
+    <label><input type="checkbox" id="sabado" style="width:auto"> Sábado é dia de trabalho</label>
+  </section>
+
+  <section class="card">
+    <b>Registrar batida</b>
+    <div class="row"><div><label>Data</label><input type="date" id="data"></div>
+    <div><label>Hora</label><input type="time" id="hora"></div></div>
+    <button id="registrar">Registrar ponto</button>
+    <button class="sec" id="agora">Bater agora</button>
+  </section>
+
+  <section class="card resumo">
+    <div><b id="total">0h00</b><span>Total de horas no mês</span></div>
+    <div><b id="trabalhados">0</b><span>Dias trabalhados</span></div>
+    <div><b id="faltas" style="color:var(--bad)">0</b><span>Faltas</span></div>
+  </section>
+
+  <section class="card">
+    <b>Horas dia a dia</b>
+    <table><thead><tr><th>Dia</th><th>Batidas</th><th>Horas</th><th></th></tr></thead>
+    <tbody id="dias"></tbody></table>
+  </section>
+</main>
+<script>
+// Cálculo de ponto — POINT SECURITY
+// Regra: almoço 11:30–13:30 descontado só da parte que cai dentro do período trabalhado.
+// Se a pessoa bate saída/entrada no almoço, não há desconto dobrado.
+(function (root) {
+  'use strict';
+  var ALMOCO_INICIO = 11 * 60 + 30; // 11:30
+  var ALMOCO_FIM = 13 * 60 + 30;    // 13:30
+
+  function minutos(hora) { // "HH:MM" -> minutos do dia
+    var p = String(hora).split(':');
+    return (+p[0]) * 60 + (+p[1] || 0);
+  }
+  function formatar(min) {
+    min = Math.max(0, Math.round(min));
+    var h = Math.floor(min / 60), m = min % 60;
+    return h + 'h' + (m ? String(m).padStart(2, '0') : '00');
+  }
+  // batidas: ["07:00","17:00", ...] do mesmo dia, em qualquer ordem.
+  // Pares entrada->saída. Batida ímpar no fim = dia em aberto (não soma o trecho aberto).
+  function calcularDia(batidas) {
+    var t = (batidas || []).map(minutos).sort(function (a, b) { return a - b; });
+    var bruto = 0, desconto = 0, trechos = [];
+    for (var i = 0; i + 1 < t.length; i += 2) {
+      var ini = t[i], fim = t[i + 1];
+      if (fim <= ini) continue;
+      var sobre = Math.max(0, Math.min(fim, ALMOCO_FIM) - Math.max(ini, ALMOCO_INICIO));
+      bruto += fim - ini; desconto += sobre;
+      trechos.push({ entrada: ini, saida: fim, descontoAlmoco: sobre, liquido: fim - ini - sobre });
+    }
+    return {
+      batidas: t.length,
+      brutoMin: bruto,
+      descontoAlmocoMin: desconto,
+      liquidoMin: bruto - desconto,
+      emAberto: t.length % 2 === 1,
+      trechos: trechos
+    };
+  }
+  function diasDoMes(ano, mes) { // mes 1-12 -> ["2026-12-01", ...]
+    var out = [], ultimo = new Date(ano, mes, 0).getDate();
+    for (var d = 1; d <= ultimo; d++) {
+      out.push(ano + '-' + String(mes).padStart(2, '0') + '-' + String(d).padStart(2, '0'));
+    }
+    return out;
+  }
+  function diaSemana(dataISO) { // 0 dom .. 6 sáb, sem fuso
+    var p = dataISO.split('-');
+    return new Date(+p[0], +p[1] - 1, +p[2]).getDay();
+  }
+  // registros: { "2026-12-01": ["07:00","17:00"], ... }
+  // opcoes: { ano, mes, hoje:"2026-12-26", sabadoTrabalha:false, justificadas:{"2026-12-25":true} }
+  // Falta = dia útil esperado (seg–sex, +sáb se marcado), até hoje, sem nenhuma batida e sem justificativa.
+  function calcularMes(registros, opcoes) {
+    registros = registros || {}; opcoes = opcoes || {};
+    var dias = diasDoMes(opcoes.ano, opcoes.mes).map(function (data) {
+      var batidas = registros[data] || [];
+      var calc = calcularDia(batidas);
+      var ds = diaSemana(data);
+      var esperado = ds >= 1 && ds <= 5 || (opcoes.sabadoTrabalha && ds === 6);
+      var justificada = !!(opcoes.justificadas && opcoes.justificadas[data]);
+      var falta = esperado && batidas.length === 0 && !justificada &&
+        (!opcoes.hoje || data <= opcoes.hoje);
+      return {
+        data: data, diaSemana: ds, batidas: batidas.slice().sort(),
+        liquidoMin: calc.liquidoMin, descontoAlmocoMin: calc.descontoAlmocoMin,
+        emAberto: calc.emAberto, esperado: esperado, justificada: justificada, falta: falta
+      };
+    });
+    var totalMin = dias.reduce(function (s, d) { return s + d.liquidoMin; }, 0);
+    var faltas = dias.filter(function (d) { return d.falta; });
+    return {
+      dias: dias,
+      totalMin: totalMin,
+      totalFormatado: formatar(totalMin),
+      diasTrabalhados: dias.filter(function (d) { return d.batidas.length > 0; }).length,
+      faltas: faltas.length,
+      datasFaltas: faltas.map(function (d) { return d.data; }),
+      justificadas: dias.filter(function (d) { return d.justificada; }).length
+    };
+  }
+  var api = { ALMOCO_INICIO: ALMOCO_INICIO, ALMOCO_FIM: ALMOCO_FIM, minutos: minutos,
+    formatar: formatar, calcularDia: calcularDia, calcularMes: calcularMes, diasDoMes: diasDoMes };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.Ponto = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+var KEY='ponto-point-security-v1';
+var db=JSON.parse(localStorage.getItem(KEY)||'{"funcionarios":[],"registros":{},"justificadas":{},"sabado":false}');
+function salvar(){localStorage.setItem(KEY,JSON.stringify(db));}
+function hojeISO(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+var $=function(id){return document.getElementById(id);};
+var DIAS=['dom','seg','ter','qua','qui','sex','sáb'];
+function funcAtual(){return $('func').value;}
+function renderFuncs(sel){
+  $('func').innerHTML=db.funcionarios.map(function(n){return '<option'+(n===sel?' selected':'')+'>'+n.replace(/</g,'&lt;')+'</option>';}).join('')||'<option value="">— cadastre um funcionário —</option>';
+}
+function render(){
+  var f=funcAtual(), ym=$('mes').value||hojeISO().slice(0,7);
+  var ano=+ym.slice(0,4), mes=+ym.slice(5,7);
+  var r=Ponto.calcularMes((db.registros[f]||{}),{ano:ano,mes:mes,hoje:hojeISO(),sabadoTrabalha:$('sabado').checked,justificadas:(db.justificadas[f]||{})});
+  $('total').textContent=r.totalFormatado; $('trabalhados').textContent=r.diasTrabalhados; $('faltas').textContent=r.faltas;
+  $('dias').innerHTML=r.dias.filter(function(d){return d.batidas.length||d.falta||d.justificada;}).map(function(d){
+    var bat=d.batidas.map(function(h,i){return h+'<button class="del" data-del="'+d.data+'|'+i+'" title="apagar batida">×</button>';}).join(' · ')||'—';
+    var horas=d.falta?'<span class="falta">FALTA</span>':d.justificada&&!d.batidas.length?'<span class="just">justificada</span>':
+      '<span class="ok">'+Ponto.formatar(d.liquidoMin)+'</span>'+(d.descontoAlmocoMin?' <small>(−'+Ponto.formatar(d.descontoAlmocoMin)+' almoço)</small>':'')+(d.emAberto?' <span class="aberto">em aberto</span>':'');
+    var acao=d.falta?'<button class="small sec" data-just="'+d.data+'">justificar</button>':
+      d.justificada?'<button class="small sec" data-desjust="'+d.data+'">desfazer</button>':'';
+    return '<tr><td>'+d.data.slice(8,10)+'/'+d.data.slice(5,7)+' '+DIAS[d.diaSemana]+'</td><td>'+bat+'</td><td>'+horas+'</td><td>'+acao+'</td></tr>';
+  }).join('')||'<tr><td colspan="4">Sem registros neste mês.</td></tr>';
+}
+document.addEventListener('click',function(e){
+  var f=funcAtual(); if(!f)return;
+  if(e.target.dataset.del){var p=e.target.dataset.del.split('|');db.registros[f][p[0]].splice(+p[1],1);salvar();render();}
+  if(e.target.dataset.just){(db.justificadas[f]=db.justificadas[f]||{})[e.target.dataset.just]=true;salvar();render();}
+  if(e.target.dataset.desjust){delete db.justificadas[f][e.target.dataset.desjust];salvar();render();}
+});
+$('novoFunc').onclick=function(){var n=prompt('Nome do funcionário:');if(!n||!n.trim())return;n=n.trim();
+  if(db.funcionarios.indexOf(n)<0)db.funcionarios.push(n);db.registros[n]=db.registros[n]||{};salvar();renderFuncs(n);render();};
+function registrar(data,hora){var f=funcAtual();if(!f){alert('Cadastre um funcionário primeiro.');return;}
+  if(!data||!hora){alert('Informe data e hora.');return;}
+  (db.registros[f]=db.registros[f]||{});(db.registros[f][data]=db.registros[f][data]||[]).push(hora);
+  db.registros[f][data].sort();salvar();$('mes').value=data.slice(0,7);render();}
+$('registrar').onclick=function(){registrar($('data').value,$('hora').value);};
+$('agora').onclick=function(){var d=new Date();registrar(hojeISO(),String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'));};
+$('func').onchange=render;$('mes').onchange=render;
+$('sabado').checked=!!db.sabado;$('sabado').onchange=function(){db.sabado=this.checked;salvar();render();};
+$('mes').value=hojeISO().slice(0,7);$('data').value=hojeISO();
+renderFuncs(db.funcionarios[0]);render();
+
+</script>
+</body>
+</html>
