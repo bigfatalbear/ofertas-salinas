@@ -1,6 +1,54 @@
 {
-  "atualizado": "2026-12-26",
+  "atualizado": "2026-12-27",
   "produtos": [
+    {
+      "categoria": "casa",
+      "desconto": "",
+      "emoji": "☕",
+      "link": "https://meli.la/2r2Vtcq",
+      "loja": "Mercado Livre",
+      "nome": "Garrafa Térmica Termolar Lúmina 1 Litro Inox Bomba de Pressão",
+      "preco": "R$ 73,90",
+      "preco_antigo": "",
+      "prova": "★ 4,7 · 22.420 opiniões · +100 mil vendidos · frete grátis com carrinho",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_803378-MLA121654081414_122026-O.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "8% OFF",
+      "emoji": "🏍️",
+      "link": "https://meli.la/2sGm7dU",
+      "loja": "Mercado Livre",
+      "nome": "Kit Relação Riffel Aço 1045 Titan/Fan/Start 150/160 Coroa 43 Pinhão 16 Corrente 428H",
+      "preco": "R$ 91,97",
+      "preco_antigo": "R$ 99,99",
+      "prova": "★ 4,8 · 4.152 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_819803-MLB97400318948_112025-O-kit-relacao-titan-fan-start-150160-riffel-aco-1045-promocao.webp"
+    },
+    {
+      "categoria": "ferramentas",
+      "desconto": "",
+      "emoji": "📐",
+      "link": "https://meli.la/1HGd7RP",
+      "loja": "Mercado Livre",
+      "nome": "Nível Laser Verde Exbom 2 Linhas em Cruz Autonivelante com Suporte Magnético",
+      "preco": "R$ 87,00",
+      "preco_antigo": "",
+      "prova": "★ 4,7 · 1.687 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_820518-MLA87178267107_072025-O.webp"
+    },
+    {
+      "categoria": "seguranca",
+      "desconto": "43% OFF",
+      "emoji": "📷",
+      "link": "https://meli.la/321AbcQ",
+      "loja": "Mercado Livre",
+      "nome": "Câmera Wi-Fi A28B DUOSEG Dupla Lente Visão Noturna Colorida IP66 iCSee",
+      "preco": "R$ 130,73",
+      "preco_antigo": "R$ 229,36",
+      "prova": "★ 4,8 · 3.574 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744022-MLA117281808570_102026-O.webp"
+    },
     {
       "categoria": "casa",
       "desconto": "69% OFF",
@@ -192,54 +240,6 @@
       "preco_antigo": "R$ 116,28",
       "prova": "★ 4,6 · 958 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_952121-MLA99988781709_112025-O.webp"
-    },
-    {
-      "categoria": "casa",
-      "desconto": "11% OFF",
-      "emoji": "☀️",
-      "link": "https://meli.la/2LgYJYj",
-      "loja": "Mercado Livre",
-      "nome": "Kit 4 Luminárias Solares 100 LED com Sensor de Presença",
-      "preco": "R$ 79,20",
-      "preco_antigo": "R$ 88,99",
-      "prova": "★ 4,6 · 570 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_723567-MLB94682275344_102025-O-kit-4-luminaria-solar-100-led-sensor-presenca-prova-dagua.webp"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "15% OFF",
-      "emoji": "🚗",
-      "link": "https://meli.la/1Bn2Rem",
-      "loja": "Mercado Livre",
-      "nome": "Kit 4 Filtros Bosch Originais (Gol, Fox, Voyage, Polo e outros — conferir grade)",
-      "preco": "R$ 118,99",
-      "preco_antigo": "R$ 140,37",
-      "prova": "★ 4,8 · 230 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_976055-MLB115747161172_092026-O-kit-4-filtros-bosch-oleo-ar-cabine-combustivel-original.webp"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "16% OFF",
-      "emoji": "🚗",
-      "link": "https://meli.la/1DQGfwG",
-      "loja": "Mercado Livre",
-      "nome": "Jogo 4 Velas de Ignição NGK Originais Fiat MPI/Fire (Uno, Palio, Siena, Strada, Idea)",
-      "preco": "R$ 78,98",
-      "preco_antigo": "R$ 94,28",
-      "prova": "★ 4,8 · 662 opiniões · +1 mil vendidos · frete grátis com carrinho acima de R$ 19 · não serve Firefly",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_775985-MLB88025608522_072025-O-jogo-velas-ignicao-fiat-uno-strada-palio-siena-idea-original.webp"
-    },
-    {
-      "categoria": "ferramentas",
-      "desconto": "",
-      "emoji": "🔥",
-      "link": "https://meli.la/1jNRuaV",
-      "loja": "Mercado Livre",
-      "nome": "Soprador Térmico Razi 2000W até 550°C (127V ou 220V)",
-      "preco": "R$ 86,12",
-      "preco_antigo": "",
-      "prova": "★ 4,8 · 6.415 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_911404-MLA119957865601_102026-O.webp"
     }
   ]
 }
