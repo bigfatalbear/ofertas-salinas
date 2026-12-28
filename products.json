@@ -1,6 +1,53 @@
 {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-28",
   "produtos": [
+    {
+      "categoria": "seguranca",
+      "desconto": "45% OFF",
+      "emoji": "📷",
+      "link": "https://meli.la/2qHdhaA",
+      "loja": "Mercado Livre",
+      "nome": "Câmera de Segurança Externa Yoosee Wi-Fi Full HD PTZ Visão Noturna IP66",
+      "preco": "R$ 86,03",
+      "preco_antigo": "R$ 156,42",
+      "prova": "★ 4,7 · 2.262 opiniões · +10 mil vendidos · loja oficial · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_781712-MLA89131722950_082025-F.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "33% OFF",
+      "emoji": "🚗",
+      "link": "https://meli.la/2EVhy8H",
+      "loja": "Mercado Livre",
+      "nome": "Pastilhas de freio dianteiras Bosch semimetálicas Celta 2000 a 2015 (ATE/TEVES)",
+      "preco": "R$ 89,99",
+      "preco_antigo": "R$ 136,16",
+      "prova": "★ 4,8 · 175 opiniões · +1 mil vendidos · loja oficial",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_752224-MLB115696937296_092026-O-pastilhas-de-freio-bosch-semimetalicas-originais-carros.webp"
+    },
+    {
+      "categoria": "casa",
+      "desconto": "42% OFF",
+      "emoji": "🍳",
+      "link": "https://meli.la/19h3Uxr",
+      "loja": "Mercado Livre",
+      "nome": "Jogo de panelas Essenza Di Chef 4 peças antiaderente com tampas de vidro",
+      "preco": "R$ 109",
+      "preco_antigo": "R$ 189,90",
+      "prova": "★ 4,5 · 722 opiniões · +1 mil vendidos · loja oficial"
+    },
+    {
+      "categoria": "ferramentas",
+      "desconto": "41% OFF",
+      "emoji": "🔧",
+      "link": "https://meli.la/1mfjg5F",
+      "loja": "Mercado Livre",
+      "nome": "Parafusadeira The Black Tools TB12A 3/8\" Bateria 12V com Carregador",
+      "preco": "R$ 69,90",
+      "preco_antigo": "R$ 119,90",
+      "prova": "★ 4,8 · 94.937 opiniões · +250 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mr6r7mc714hw9e"
+    },
     {
       "categoria": "casa",
       "desconto": "",
@@ -192,54 +239,6 @@
       "preco_antigo": "R$ 139,90",
       "prova": "★ 4,7 · 1.301 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_859999-MLU76394655704_052024-O.webp"
-    },
-    {
-      "categoria": "seguranca",
-      "desconto": "",
-      "emoji": "📷",
-      "link": "https://meli.la/1TMGGuW",
-      "loja": "Mercado Livre",
-      "nome": "Câmera Externa Wi-Fi A8 Branca App iCSee IP66",
-      "preco": "R$ 95,90",
-      "preco_antigo": "",
-      "prova": "★ 4,8 · 3.939 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_877010-MLA114916880733_072026-O.webp"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "5% OFF",
-      "emoji": "🔧",
-      "link": "https://meli.la/1URLZ87",
-      "loja": "Mercado Livre",
-      "nome": "Kit Correia Dentada Continental CT846 + Tensor VW 1.0/1.6 8V",
-      "preco": "R$ 109,89",
-      "preco_antigo": "R$ 115,68",
-      "prova": "★ 4,8 · 3.451 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lzgmtcjv4pzp04"
-    },
-    {
-      "categoria": "casa",
-      "desconto": "57% OFF",
-      "emoji": "🔥",
-      "link": "https://meli.la/2EGqM9Y",
-      "loja": "Mercado Livre",
-      "nome": "Churrasqueira Elétrica Epsilon EPS-3091 Sem Fumaça (127V ou 220V)",
-      "preco": "R$ 98,85",
-      "preco_antigo": "R$ 229,90",
-      "prova": "★ 4,6 · 4.365 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-824gu-mpe5e7x5ul8ue3"
-    },
-    {
-      "categoria": "ferramentas",
-      "desconto": "25% OFF",
-      "emoji": "⚡",
-      "link": "https://meli.la/1aKaqEH",
-      "loja": "Mercado Livre",
-      "nome": "Alicate Amperímetro Digital Hikari HA-3200 1000A CAT II",
-      "preco": "R$ 86,34",
-      "preco_antigo": "R$ 116,28",
-      "prova": "★ 4,6 · 958 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_952121-MLA99988781709_112025-O.webp"
     }
   ]
 }
