@@ -1,6 +1,30 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "produtos": [
+    {
+      "categoria": "ferramentas",
+      "desconto": "15% OFF",
+      "emoji": "🔌",
+      "link": "https://meli.la/2SfpKqn",
+      "loja": "Mercado Livre",
+      "nome": "Kit Multímetro Digital Minipa ET-1002 + 2 conectores Wago",
+      "preco": "R$ 94,33",
+      "preco_antigo": "R$ 111,57",
+      "prova": "★ 4,9 · 7.030 opiniões · +50 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_821614-MLA120870943041_112026-O.webp"
+    },
+    {
+      "categoria": "casa",
+      "desconto": "30% OFF",
+      "emoji": "🌀",
+      "link": "https://meli.la/2S3i7At",
+      "loja": "Mercado Livre",
+      "nome": "Mini ventilador de mesa Basike recarregável 5000 mAh",
+      "preco": "R$ 78,89",
+      "preco_antigo": "R$ 112,76",
+      "prova": "★ 4,8 · 2.146 opiniões · +10 mil vendidos · frete a partir de R$ 5,99",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_879428-MLA123598391265_122026-O.webp"
+    },
     {
       "categoria": "seguranca",
       "desconto": "45% OFF",
@@ -215,30 +239,6 @@
       "preco_antigo": "R$ 129,90",
       "prova": "★ 4,8 · 1.654 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_950889-MLB112805077845_062026-O-refil-de-bomba-de-combustivel-flex-euro-para-sistema-bosch.webp"
-    },
-    {
-      "categoria": "casa",
-      "desconto": "25% OFF",
-      "emoji": "🍓",
-      "link": "https://meli.la/1ftH3rE",
-      "loja": "Mercado Livre",
-      "nome": "Liquidificador Mondial Easy Power L-550-R Vermelho 550W (127V ou 220V)",
-      "preco": "R$ 98,35",
-      "preco_antigo": "R$ 132,99",
-      "prova": "★ 4,8 · 76.204 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://cdn.leroymerlin.com.br/products/liquidificador_mondial_easy_power_vermelho_l_550_r_220_volts_1568335161_afc5_original.jpg"
-    },
-    {
-      "categoria": "eletronicos",
-      "desconto": "35% OFF",
-      "emoji": "🔊",
-      "link": "https://meli.la/33a3GWg",
-      "loja": "Mercado Livre",
-      "nome": "Caixa de Som Bluetooth i2GO Essential Sound GO 10W RMS até 8h",
-      "preco": "R$ 89,99",
-      "preco_antigo": "R$ 139,90",
-      "prova": "★ 4,7 · 1.301 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_859999-MLU76394655704_052024-O.webp"
     }
   ]
 }
