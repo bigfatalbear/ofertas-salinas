@@ -1,6 +1,54 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "produtos": [
+    {
+      "categoria": "casa",
+      "desconto": "10% OFF",
+      "emoji": "🚿",
+      "link": "https://meli.la/1eDu6H5",
+      "loja": "Mercado Livre",
+      "nome": "Chuveiro elétrico Lorenzetti Bella Ducha 4T Ultra branco",
+      "preco": "R$ 93,58",
+      "preco_antigo": "R$ 104,90",
+      "prova": "★ 4,7 · 41.315 opiniões · +100 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_616649-MLA111877570806_062026-O.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "39% OFF",
+      "emoji": "🏍️",
+      "link": "https://meli.la/2RZU3oC",
+      "loja": "Mercado Livre",
+      "nome": "Par de amortecedor traseiro CG Titan 150 2004 a 2008",
+      "preco": "R$ 119,90",
+      "preco_antigo": "R$ 197,65",
+      "prova": "★ 4,7 · 2.568 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_987959-MLB83271421608_042025-O-par-de-amortecedor-cg-titan-150-2004-2005-2006-2007-2008.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "38% OFF",
+      "emoji": "🚗",
+      "link": "https://meli.la/1CrPk9m",
+      "loja": "Mercado Livre",
+      "nome": "Aspirador automotivo WAP Car 12V2 180W cabo 3,7m",
+      "preco": "R$ 92,80",
+      "preco_antigo": "R$ 150,00",
+      "prova": "★ 4,7 · 21.586 opiniões · +50 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_736298-MLU75357969839_032024-O.webp"
+    },
+    {
+      "categoria": "ferramentas",
+      "desconto": "24% OFF",
+      "emoji": "🔧",
+      "link": "https://meli.la/1gkdUPa",
+      "loja": "Mercado Livre",
+      "nome": "Jogo de chaves combinadas Gedore Robust 12 peças",
+      "preco": "R$ 78,95",
+      "preco_antigo": "R$ 104,99",
+      "prova": "★ 4,9 · 7.455 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_836601-MLA99443244142_112025-O.webp"
+    },
     {
       "categoria": "ferramentas",
       "desconto": "15% OFF",
@@ -191,54 +239,6 @@
       "preco_antigo": "",
       "prova": "★ 4,9 · 2.020 opiniões · +5 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_893507-MLB97579569295_112025-O.webp"
-    },
-    {
-      "categoria": "seguranca",
-      "desconto": "69% OFF",
-      "emoji": "🔦",
-      "link": "https://meli.la/2HtTg2N",
-      "loja": "Mercado Livre",
-      "nome": "Lanterna Tática Recarregável Imalent LED 5 Modos Zoom Bateria Incluída",
-      "preco": "R$ 76,53",
-      "preco_antigo": "R$ 255",
-      "prova": "★ 4,8 · 6.536 opiniões · +10 mil vendidos · loja oficial · frete grátis com carrinho",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_671703-MLB92093309245_092026-F.webp"
-    },
-    {
-      "categoria": "casa",
-      "desconto": "33% OFF",
-      "emoji": "🧹",
-      "link": "https://meli.la/1ppvpNa",
-      "loja": "Mercado Livre",
-      "nome": "Aspirador Portátil Sem Fio Recarregável Carro e Casa c/ Função Sopradora",
-      "preco": "R$ 99,99",
-      "preco_antigo": "R$ 149,99",
-      "prova": "★ 4,6 · 97 opiniões · +1 mil vendidos · MAIS VENDIDO · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_602777-MLB121481279121_112026-O-aspirador-portatil-sem-fio-recarregavel-carro-e-casa-forte.webp"
-    },
-    {
-      "categoria": "ferramentas",
-      "desconto": "",
-      "emoji": "🔧",
-      "link": "https://meli.la/1hDv3Q4",
-      "loja": "Mercado Livre",
-      "nome": "Kit Soquetes Sextavados Jumlee 12 Peças Catraca 1/2\" 8 a 24mm Maleta Metálica",
-      "preco": "R$ 72,99",
-      "preco_antigo": "",
-      "prova": "★ 4,9 · 858 opiniões · +5 mil vendidos · Envio Full · frete grátis acima de R$ 19 com carrinho",
-      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_847578-MLB98297678343_112025-B.jpeg"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "26% OFF",
-      "emoji": "🔧",
-      "link": "https://meli.la/1deg88D",
-      "loja": "Mercado Livre",
-      "nome": "Refil Bomba de Combustível Flex Euro 10128 Sistema Bosch c/ Kit",
-      "preco": "R$ 94,97",
-      "preco_antigo": "R$ 129,90",
-      "prova": "★ 4,8 · 1.654 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_950889-MLB112805077845_062026-O-refil-de-bomba-de-combustivel-flex-euro-para-sistema-bosch.webp"
     }
   ]
 }
