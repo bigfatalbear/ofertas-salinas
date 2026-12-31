@@ -1,6 +1,54 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "produtos": [
+    {
+      "categoria": "automacao",
+      "desconto": "5% OFF",
+      "emoji": "🔌",
+      "link": "https://meli.la/26L4iA6",
+      "loja": "Mercado Livre",
+      "nome": "Kit 2 tomadas inteligentes Wi-Fi Qonex 16A bivolt monitor de consumo",
+      "preco": "R$ 94,90",
+      "preco_antigo": "R$ 100,00",
+      "prova": "★ 4,9 · 2.181 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_681103-MLA117032292981_092026-O.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "",
+      "emoji": "🏍️",
+      "link": "https://meli.la/1kHkDPQ",
+      "loja": "Mercado Livre",
+      "nome": "Kit embreagem Cobreq 4 molas CG/Fan/Bros 160 XRE 190",
+      "preco": "R$ 133,90",
+      "preco_antigo": "",
+      "prova": "★ 4,8 · 318 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_736555-MLB74850207129_032024-O-kit-embreagem-4-molas-cg-fan-bros-160-xre-190-todas-cobreq.webp"
+    },
+    {
+      "categoria": "ferramentas",
+      "desconto": "34% OFF",
+      "emoji": "🔌",
+      "link": "https://meli.la/34i7HrK",
+      "loja": "Mercado Livre",
+      "nome": "Alicate decapador de fios Tramontina automático",
+      "preco": "R$ 95,70",
+      "preco_antigo": "R$ 145,00",
+      "prova": "★ 4,8 · 692 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_646887-MLB122970788703_122026-O-alicate-decapador-de-fios-para-eletricista-tramontina.webp"
+    },
+    {
+      "categoria": "casa",
+      "desconto": "34% OFF",
+      "emoji": "💡",
+      "link": "https://meli.la/1V4ufVG",
+      "loja": "Mercado Livre",
+      "nome": "Refletor solar Lumanare 300W nominal IP66 branco-frio",
+      "preco": "R$ 72,59",
+      "preco_antigo": "R$ 109,99",
+      "prova": "★ 4,8 · 229 opiniões · +1 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_848924-MLA116711696434_092026-O.webp"
+    },
     {
       "categoria": "casa",
       "desconto": "10% OFF",
@@ -8,8 +56,8 @@
       "link": "https://meli.la/1eDu6H5",
       "loja": "Mercado Livre",
       "nome": "Chuveiro elétrico Lorenzetti Bella Ducha 4T Ultra branco",
-      "preco": "R$ 89,00",
-      "preco_antigo": "R$ 99,50",
+      "preco": "R$ 93,58",
+      "preco_antigo": "R$ 104,90",
       "prova": "★ 4,7 · 41.315 opiniões · +100 mil vendidos · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_616649-MLA111877570806_062026-O.webp"
     },
@@ -191,54 +239,6 @@
       "preco_antigo": "R$ 149,99",
       "prova": "★ 4,9 · 211 opiniões · +1.000 vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_863145-MLB104009035837_012026-O-par-pivo-suspensao-dianteira-fox-voyage-gol-saveiro.webp"
-    },
-    {
-      "categoria": "seguranca",
-      "desconto": "",
-      "emoji": "🔔",
-      "link": "https://meli.la/2zBdUZL",
-      "loja": "Mercado Livre",
-      "nome": "Campainha Sem Fio Intelbras CIB 101 Preta Alcance Até 100 Metros",
-      "preco": "R$ 71,99",
-      "preco_antigo": "",
-      "prova": "★ 4,9 · 47.183 opiniões · +100 mil vendidos · MAIS VENDIDO · frete a partir de R$ 5,99",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_922668-MLA99939956787_112025-O.webp"
-    },
-    {
-      "categoria": "ferramentas",
-      "desconto": "27% OFF",
-      "emoji": "🚗",
-      "link": "https://meli.la/1akdeDp",
-      "loja": "Mercado Livre",
-      "nome": "Compressor Digital Portátil Multicontrol 150 PSI para Pneus",
-      "preco": "R$ 89,68",
-      "preco_antigo": "R$ 123,91",
-      "prova": "★ 4,7 · 1.464 opiniões · +5 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_943155-MLA123497004829_122026-O.webp"
-    },
-    {
-      "categoria": "eletronicos",
-      "desconto": "51% OFF",
-      "emoji": "🔋",
-      "link": "https://meli.la/1g3tk5A",
-      "loja": "Mercado Livre",
-      "nome": "Power Bank Audiophile 20.000mAh Turbo 22,5W Display Digital 3 Portas",
-      "preco": "R$ 96,77",
-      "preco_antigo": "R$ 199",
-      "prova": "★ 4,7 · 13.874 opiniões · +50 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_955684-MLA122881419257_122026-O.webp"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "",
-      "emoji": "🔧",
-      "link": "https://meli.la/1oYJ2oi",
-      "loja": "Mercado Livre",
-      "nome": "Bomba D'água Schadek 20089 VW AT/EA111 8V Gol Fox Voyage Saveiro Polo",
-      "preco": "R$ 86,91",
-      "preco_antigo": "",
-      "prova": "★ 4,9 · 2.020 opiniões · +5 mil vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_893507-MLB97579569295_112025-O.webp"
     }
   ]
 }
