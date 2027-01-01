@@ -1,6 +1,54 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "produtos": [
+    {
+      "categoria": "seguranca",
+      "desconto": "27% OFF",
+      "emoji": "🔐",
+      "link": "https://meli.la/19EfyvP",
+      "loja": "Mercado Livre",
+      "nome": "Fechadura digital Intelbras FR 101 V só senha (uso interno, porta 2,5–7 cm)",
+      "preco": "R$ 225,25",
+      "preco_antigo": "R$ 309,90",
+      "prova": "★ 4,9 · 17.831 opiniões · +100 mil vendidos · frete grátis p/ Salinas",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_916058-MLA109588424588_042026-F.webp"
+    },
+    {
+      "categoria": "carro-moto",
+      "desconto": "8% OFF",
+      "emoji": "🏍️",
+      "link": "https://meli.la/2uyqhfn",
+      "loja": "Mercado Livre",
+      "nome": "Vela NGK Iridium CPR8EAIX-9 CG 150/160 Bros Biz 125 (confira ano/código)",
+      "preco": "R$ 91,99",
+      "preco_antigo": "R$ 99,99",
+      "prova": "★ 4,9 · 3.260 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_864315-MLB122667836024_122026-O-vela-ngk-iridium-cpr8eaix-9-cg150-titan-fan-bros-150-160-biz.webp"
+    },
+    {
+      "categoria": "eletrônicos",
+      "desconto": "28% OFF",
+      "emoji": "🔊",
+      "link": "https://meli.la/2bdGWv4",
+      "loja": "Mercado Livre",
+      "nome": "Caixa de som Bluetooth Sabala DR-901 10W verde (não é à prova d'água)",
+      "preco": "R$ 99,00",
+      "preco_antigo": "R$ 139,00",
+      "prova": "★ 4,9 · 4.202 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_913986-MLA99458574590_112025-O.webp"
+    },
+    {
+      "categoria": "ferramentas",
+      "desconto": "53% OFF",
+      "emoji": "🛠️",
+      "link": "https://meli.la/11N65Zv",
+      "loja": "Mercado Livre",
+      "nome": "Esmerilhadeira angular 950W 6 velocidades disco 115mm (não é bivolt)",
+      "preco": "R$ 139,00",
+      "preco_antigo": "R$ 300,00",
+      "prova": "★ 4,7 · 1.907 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_858784-MLA112071309313_052026-O.webp"
+    },
     {
       "categoria": "automacao",
       "desconto": "5% OFF",
@@ -191,54 +239,6 @@
       "preco_antigo": "R$ 99,99",
       "prova": "★ 4,8 · 4.152 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_819803-MLB97400318948_112025-O-kit-relacao-titan-fan-start-150160-riffel-aco-1045-promocao.webp"
-    },
-    {
-      "categoria": "ferramentas",
-      "desconto": "",
-      "emoji": "📐",
-      "link": "https://meli.la/1HGd7RP",
-      "loja": "Mercado Livre",
-      "nome": "Nível Laser Verde Exbom 2 Linhas em Cruz Autonivelante com Suporte Magnético",
-      "preco": "R$ 87,00",
-      "preco_antigo": "",
-      "prova": "★ 4,7 · 1.687 opiniões · +5 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_820518-MLA87178267107_072025-O.webp"
-    },
-    {
-      "categoria": "seguranca",
-      "desconto": "43% OFF",
-      "emoji": "📷",
-      "link": "https://meli.la/321AbcQ",
-      "loja": "Mercado Livre",
-      "nome": "Câmera Wi-Fi A28B DUOSEG Dupla Lente Visão Noturna Colorida IP66 iCSee",
-      "preco": "R$ 130,73",
-      "preco_antigo": "R$ 229,36",
-      "prova": "★ 4,8 · 3.574 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744022-MLA117281808570_102026-O.webp"
-    },
-    {
-      "categoria": "casa",
-      "desconto": "69% OFF",
-      "emoji": "💧",
-      "link": "https://meli.la/1N9xShy",
-      "loja": "Mercado Livre",
-      "nome": "Umidificador de Ar WAP Air Flow U2 Aromatizador com Luminária Led 2,3 Litros",
-      "preco": "R$ 109",
-      "preco_antigo": "R$ 353,90",
-      "prova": "★ 4,8 · 7.038 opiniões · +10 mil vendidos · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_965670-MLA114907538113_072026-O.webp"
-    },
-    {
-      "categoria": "carro-moto",
-      "desconto": "48% OFF",
-      "emoji": "🚗",
-      "link": "https://meli.la/2kh7snM",
-      "loja": "Mercado Livre",
-      "nome": "Par Pivô Suspensão Dianteira Volda Fox Voyage Gol Saveiro",
-      "preco": "R$ 77,99",
-      "preco_antigo": "R$ 149,99",
-      "prova": "★ 4,9 · 211 opiniões · +1.000 vendidos · loja oficial · Envio Full · frete grátis acima de R$ 19",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_863145-MLB104009035837_012026-O-par-pivo-suspensao-dianteira-fox-voyage-gol-saveiro.webp"
     }
   ]
 }
