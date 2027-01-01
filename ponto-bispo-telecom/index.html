@@ -83,7 +83,7 @@ async function gerar(){
 }
 
 // --- Sincronização entre aparelhos (Jean bate, Israel vê) ---
-const SYNC={supabaseUrl:'https://axlxkouycgnstvlxlidy.supabase.co',supabaseAnonKey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF4bHhrb3V5Y2duc3R2bHhsaWR5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ1MzM0NzQsImV4cCI6MjExMDEwOTQ3NH0.lKeeNJObHhOkZ_Ivdh8u48Wmju10FKO0-g9pdHPj25Q',tabela:'ponto_bispo'}; // preencher: ver setup-supabase.sql
+const SYNC={supabaseUrl:'https://xdeixtiierhceficmqmq.supabase.co',supabaseAnonKey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhkZWl4dGlpZXJoY2VmaWNtcW1xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg3Nzg2MTcsImV4cCI6MjExNDM1NDYxN30.NKWmaUzukGY-QA6eAynvAZqC1OhA27ZC-uL3LEWJWq8',tabela:'ponto_bispo'}; // preencher: ver setup-supabase.sql
 const syncOk=()=>!!(SYNC.supabaseUrl&&SYNC.supabaseAnonKey);
 const syncHeaders=extra=>Object.assign({'apikey':SYNC.supabaseAnonKey,'Authorization':'Bearer '+SYNC.supabaseAnonKey,'Content-Type':'application/json'},extra||{});
 function mesclar(locais,remotos){const m={};(locais||[]).forEach(r=>m[r.data+'|'+r.tipo]=r);(remotos||[]).forEach(r=>m[r.data+'|'+r.tipo]=r);return Object.values(m).sort((a,b)=>(a.data+a.hora).localeCompare(b.data+b.hora))}
