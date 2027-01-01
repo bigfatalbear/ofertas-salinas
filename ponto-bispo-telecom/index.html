@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ponto — Bispo Telecom</title>
+<meta name="theme-color" content="#0b2a4a">
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#0b2a4a;color:#fff}
+main{max-width:560px;margin:auto;padding:16px}
+.card{background:#123a63;border-radius:16px;padding:16px;margin:12px 0}
+button{background:#f5b301;border:0;border-radius:12px;padding:16px;font-size:18px;font-weight:700;width:100%;margin:6px 0;cursor:pointer}
+button.sec{background:#1d4e7e;color:#fff}
+input,select{width:100%;padding:12px;border-radius:10px;border:0;font-size:16px;margin:6px 0;box-sizing:border-box}
+video,img.foto{width:100%;border-radius:12px}
+table{width:100%;border-collapse:collapse;background:#fff;color:#111;font-size:13px}
+td,th{border:1px solid #999;padding:4px;text-align:center}
+@media print{body{background:#fff}.noprint{display:none}main{max-width:none}}
+</style></head><body><main>
+<h1 class="noprint">🕐 Ponto — Bispo Telecom</h1>
+<div class="card noprint">
+ <p><b>Funcionário:</b> Jean Ramos de Jesus Groria</p>
+ <p id="relogio"></p>
+ <label>Tipo de batida</label>
+ <select id="tipo"><option value="entrada">Entrada (8:00)</option><option value="intervalo">Saída intervalo (12:00)</option><option value="retorno">Retorno intervalo (13:36)</option><option value="saida">Saída (18:00)</option></select>
+ <video id="cam" autoplay playsinline></video>
+ <button class="sec" onclick="abrirCamera()">📷 Abrir câmera (foto obrigatória)</button>
+ <button onclick="bater()">BATER PONTO COM FOTO</button>
+ <p id="msg"></p>
+</div>
+<div class="card noprint">
+ <h2>Painel do Israel</h2>
+ <input id="pin" type="password" inputmode="numeric" placeholder="PIN do painel (primeiro acesso: crie seu PIN)">
+ <button class="sec" onclick="painel()">Entrar no painel</button>
+ <div id="painel" style="display:none">
+  <label>Mês do relatório</label><input id="mes" type="month">
+  <button onclick="gerar()">Gerar relatório mensal</button>
+  <button class="sec" onclick="window.print()">🖨 Imprimir / salvar PDF pra contabilidade</button>
+  <button class="sec" onclick="exportar()">Exportar dados (backup)</button>
+  <button class="sec" onclick="importarCodigo()">Importar código de batidas (outro aparelho)</button>
+  <p id="syncstatus"></p>
+ </div>
+</div>
+<div id="relatorio"></div>
+<p class="noprint" style="opacity:.8">POINT SECURITY • Escala seg–sex 8:00 / 12:00 / 13:36 / 18:00 • Tolerância 10 min • Batida de qualquer lugar, com foto.</p>
+</main>
+<script>
+const ESCALA={entrada:'08:00',intervalo:'12:00',retorno:'13:36',saida:'18:00',toleranciaMin:10};
+const $=id=>document.getElementById(id);
+const regs=()=>JSON.parse(localStorage.getItem('ponto_israel')||'[]');
+const salvar=r=>localStorage.setItem('ponto_israel',JSON.stringify(r));
+setInterval(()=>{$('relogio').textContent=new Date().toLocaleString('pt-BR')},1000);
+async function abrirCamera(){try{$('cam').srcObject=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'}})}catch(e){$('msg').textContent='Permita a câmera para bater com foto.'}}
+function fotoAtual(){const v=$('cam');if(!v.videoWidth)return null;const c=document.createElement('canvas');const w=480;c.width=w;c.height=v.videoHeight*w/v.videoWidth;c.getContext('2d').drawImage(v,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.7)}
+function bater(){
+ const foto=fotoAtual();if(!foto){$('msg').textContent='⚠ Abra a câmera primeiro — a foto é obrigatória.';return}
+ const agora=new Date();const data=agora.toISOString().slice(0,10);
+ const hora=String(agora.getHours()).padStart(2,'0')+':'+String(agora.getMinutes()).padStart(2,'0');
+ const tipo=$('tipo').value;const r=regs();
+ if(r.some(x=>x.data===data&&x.tipo===tipo)){$('msg').textContent='⚠ Essa batida já foi feita hoje.';return}
+ r.push({data,tipo,hora,foto});salvar(r);
+ const registro={data,tipo,hora,foto,sincronizado:false};$('msg').textContent=`✅ ${tipo} registrada às ${hora} com foto. Enviando…`;
+ enviarBatida(registro).then(ok=>{$('msg').textContent=ok?`✅ ${tipo} registrada às ${hora} com foto e enviada ao painel.`:`✅ ${tipo} registrada às ${hora} com foto neste aparelho (envio ao painel pendente, tenta de novo com internet).`});
+}
+function painel(){
+ const pinSalvo=localStorage.getItem('ponto_israel_pin');const pin=$('pin').value;
+ if(!pinSalvo){if(pin.length<4){alert('Crie um PIN de pelo menos 4 números.');return}localStorage.setItem('ponto_israel_pin',pin);alert('PIN criado. Guarde bem, só você acessa o painel.')}
+ else if(pin!==pinSalvo){alert('PIN incorreto.');return}
+ $('painel').style.display='block';$('mes').value=new Date().toISOString().slice(0,7);
+}
+const min=h=>{const[a,b]=h.split(':').map(Number);return a*60+b};
+const fmt=m=>Math.floor(m/60)+'h'+String(Math.round(m%60)).padStart(2,'0');
+async function gerar(){
+ try{const n=await baixarMes($('mes').value);if(n!==null)$('syncstatus').textContent='Sincronizado: '+n+' batida(s) do mês baixadas do servidor.'}catch(e){$('syncstatus').textContent='Sem conexão com o servidor agora — relatório com os dados deste aparelho.'}
+ const mes=$('mes').value;const dias={};
+ regs().filter(r=>r.data.startsWith(mes)).forEach(r=>{(dias[r.data]=dias[r.data]||{})[r.tipo]=r});
+ const[ano,m]=mes.split('-').map(Number);const ultimo=new Date(ano,m,0).getDate();
+ let total=0,faltas=0,html=`<h2>Relatório de ponto — ${mes}</h2><p>Empresa: Bispo Telecom<br>Funcionário: Jean Ramos de Jesus Groria<br>Escala: seg–sex 8:00, 12:00, 13:36, 18:00 (tolerância 10 min)</p><table><tr><th>Data</th><th>Entrada</th><th>Intervalo</th><th>Retorno</th><th>Saída</th><th>Horas</th><th>Foto</th></tr>`;
+ for(let d=1;d<=ultimo;d++){const data=`${mes}-${String(d).padStart(2,'0')}`;const b=dias[data]||{};
+  let mins=0;if(b.entrada&&b.intervalo)mins+=min(b.intervalo.hora)-min(b.entrada.hora);if(b.retorno&&b.saida)mins+=min(b.saida.hora)-min(b.retorno.hora);total+=Math.max(0,mins);
+  const dow=new Date(data+'T12:00:00').getDay();const falta=dow>=1&&dow<=5&&!b.entrada&&data<=new Date().toISOString().slice(0,10);if(falta)faltas++;
+  const foto=b.entrada?`<img class="foto" style="width:48px" src="${b.entrada.foto}">`:'';
+  html+=`<tr><td>${data.split('-').reverse().join('/')}</td><td>${b.entrada?.hora||(falta?'FALTA':'-')}</td><td>${b.intervalo?.hora||'-'}</td><td>${b.retorno?.hora||'-'}</td><td>${b.saida?.hora||'-'}</td><td>${mins?fmt(mins):'-'}</td><td>${foto}</td></tr>`}
+ html+=`</table><p><b>Total do mês: ${fmt(total)}</b> • Faltas (dias úteis sem entrada): ${faltas}</p><p>Assinatura funcionário: ______________________ &nbsp; Assinatura empresa: ______________________</p>`;
+ $('relatorio').innerHTML=html;
+}
+
+// --- Sincronização entre aparelhos (Jean bate, Israel vê) ---
+const SYNC={supabaseUrl:'',supabaseAnonKey:'',tabela:'ponto_bispo'}; // preencher: ver setup-supabase.sql
+const syncOk=()=>!!(SYNC.supabaseUrl&&SYNC.supabaseAnonKey);
+const syncHeaders=extra=>Object.assign({'apikey':SYNC.supabaseAnonKey,'Authorization':'Bearer '+SYNC.supabaseAnonKey,'Content-Type':'application/json'},extra||{});
+function mesclar(locais,remotos){const m={};(locais||[]).forEach(r=>m[r.data+'|'+r.tipo]=r);(remotos||[]).forEach(r=>m[r.data+'|'+r.tipo]=r);return Object.values(m).sort((a,b)=>(a.data+a.hora).localeCompare(b.data+b.hora))}
+async function enviarBatida(r){
+ if(!syncOk())return false;
+ try{const res=await fetch(SYNC.supabaseUrl+'/rest/v1/'+SYNC.tabela+'?on_conflict=data,tipo',{method:'POST',headers:syncHeaders({'Prefer':'resolution=merge-duplicates,return=minimal'}),body:JSON.stringify([{data:r.data,tipo:r.tipo,hora:r.hora,foto:r.foto||null,funcionario:'Jean Ramos de Jesus Groria'}])});
+  if(!res.ok)throw 0; r.sincronizado=true; salvar(regs().map(x=>x.data===r.data&&x.tipo===r.tipo?r:x)); return true}catch(e){return false}
+}
+async function sincronizarPendentes(){for(const r of regs().filter(x=>!x.sincronizado))await enviarBatida(r)}
+async function baixarMes(mes){
+ if(!syncOk())return null;
+ const[ano,m]=mes.split('-').map(Number);const ultimo=new Date(ano,m,0).getDate();
+ const res=await fetch(`${SYNC.supabaseUrl}/rest/v1/${SYNC.tabela}?select=data,tipo,hora,foto&order=data.asc,hora.asc&data=gte.${mes}-01&data=lte.${mes}-${String(ultimo).padStart(2,'0')}`,{headers:syncHeaders()});
+ if(!res.ok)throw new Error('HTTP '+res.status);
+ const remotos=await res.json();const unidos=mesclar(regs(),remotos.map(r=>({...r,sincronizado:true})));salvar(unidos);return remotos.length;
+}
+function importarCodigo(){
+ const codigo=prompt('Cole o código de batidas exportado do outro aparelho:');if(!codigo)return;
+ try{const dados=JSON.parse(decodeURIComponent(escape(atob(codigo.trim()))));if(!Array.isArray(dados))throw 0;
+  salvar(mesclar(regs(),dados));alert('Batidas importadas: '+dados.length+'. Gere o relatório de novo.')}catch(e){alert('Código inválido.')}
+}
+window.addEventListener('online',sincronizarPendentes);
+
+function exportar(){const codigo=btoa(unescape(encodeURIComponent(JSON.stringify(regs()))));prompt('Código de batidas (copie e importe no outro aparelho) ou feche p/ baixar o backup:',codigo);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(regs())],{type:'application/json'}));a.download='ponto-bispo-telecom-backup.json';a.click()}
+</script></body></html>
