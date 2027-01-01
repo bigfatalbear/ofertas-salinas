@@ -3,6 +3,7 @@
 <title>Ponto — Bispo Telecom</title>
 <meta name="theme-color" content="#0b2a4a">
 <link rel="manifest" href="manifest.webmanifest">
+<script>window.__promptInstalar=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__promptInstalar=e;var m=document.getElementById('msgInstalar');if(m)m.textContent='✅ Pronto pra instalar: toque no botão acima e confirme Instalar.'});</script>
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon.svg">
 <meta name="mobile-web-app-capable" content="yes">
@@ -118,14 +119,15 @@ window.addEventListener('online',sincronizarPendentes);
 function exportar(){const codigo=btoa(unescape(encodeURIComponent(JSON.stringify(regs()))));prompt('Código de batidas (copie e importe no outro aparelho) ou feche p/ baixar o backup:',codigo);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(regs())],{type:'application/json'}));a.download='ponto-bispo-telecom-backup.json';a.click()}
 
 // --- PWA: instalar app ---
-let promptInstalar=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptInstalar=e});
+let promptInstalar=window.__promptInstalar||null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptInstalar=e;$('msgInstalar').textContent='✅ Pronto pra instalar: toque no botão acima e confirme Instalar.'});
 window.addEventListener('appinstalled',()=>{const c=$('cardInstalar');if(c)c.style.display='none'});
 async function instalarApp(){
  if(window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone){$('msgInstalar').textContent='✅ App já instalado neste aparelho.';return}
  if(promptInstalar){promptInstalar.prompt();const r=await promptInstalar.userChoice;if(r.outcome==='accepted')$('msgInstalar').textContent='✅ Instalando… o ícone Ponto Bispo vai aparecer na tela inicial.';promptInstalar=null;return}
  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
- $('msgInstalar').textContent=ios?'No iPhone: toque em Compartilhar (quadrado com seta) e depois em "Adicionar à Tela de Início".':'No Android: toque no menu ⋮ do navegador e depois em "Instalar app" ou "Adicionar à tela inicial".';
+ const diag=' (diagnóstico: navegador ainda não liberou a instalação automática — pode ser porque abriu pelo WhatsApp, já instalou antes, ou precisa fechar e abrir o link de novo no Chrome)';
+ $('msgInstalar').innerHTML=ios?'No iPhone (Safari): 1) toque em <b>Compartilhar</b> (quadrado com seta pra cima); 2) role e toque em <b>Adicionar à Tela de Início</b>; 3) toque em <b>Adicionar</b>.'+diag:'No Android (Chrome): 1) se abriu pelo WhatsApp, toque nos <b>⋮</b> e em <b>Abrir no Chrome</b>; 2) no Chrome toque nos <b>⋮</b> (canto superior); 3) toque em <b>Instalar app</b> (ou <b>Adicionar à tela inicial</b>); 4) confirme <b>Instalar</b>. Se não aparecer, feche esta aba, abra o link de novo no Chrome, espere carregar e toque no botão amarelo.'+diag;
 }
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
 </script></body></html>
