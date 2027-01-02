@@ -53,7 +53,7 @@ input:focus,textarea:focus{outline:2px solid #9fd8ff;border-color:var(--blue)}
 .progress{height:14px;background:#e3f0fa;border-radius:99px;overflow:hidden}
 .progress div{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--teal),var(--blue));transition:width .4s}
 main{max-width:1680px;width:96vw;margin:0 auto;padding:26px 18px 10px;display:grid;grid-template-columns:390px minmax(0,1fr);gap:8px 26px;align-items:start}
-#area-aluno{grid-column:1;grid-row:1/span 3;position:sticky;top:76px}
+#area-aluno{grid-column:1;grid-row:1/span 4;position:sticky;top:76px}
 #area-aluno .grid2{grid-template-columns:1fr}
 #aulas,#mural,#continuacao{grid-column:2;min-width:0}
 @media(max-width:980px){main{grid-template-columns:1fr}#area-aluno{grid-column:1;grid-row:auto;position:static}#aulas,#mural,#continuacao{grid-column:1}}
@@ -74,6 +74,26 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin-top:14px;
 .coment b{color:var(--blue2)}
 .note-item{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:#fbfdff}
 .highlight{outline:3px solid var(--amber);outline-offset:3px}
+.conjunto-destaque{background:linear-gradient(135deg,#e9fbf4,#eaf6ff 55%,#fff6e0);border:2px solid #7fd8c9;border-radius:16px;padding:16px;margin:16px 0}
+.conjunto-destaque h3{margin:0 0 6px;font-size:20px}
+#conjunto{grid-column:2;min-width:0;border:2px solid #7fd8c9;background:linear-gradient(180deg,#ffffff,#f4fdf9)}
+.alunos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+.aluno-card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff;box-shadow:0 4px 14px rgba(21,89,184,.06)}
+.aluno-card .avatar{width:46px;height:46px;font-size:21px}
+.aluno-top{display:flex;gap:11px;align-items:center}
+.online{color:#0a7a4b;font-weight:800;font-size:13px}
+.online::before{content:"● ";color:#1f9d63}
+.voce{background:var(--amber);color:#4a2f00;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800}
+.contato-publico{margin-top:9px;background:var(--soft);border-radius:10px;padding:8px 11px;font-weight:700;word-break:break-word}
+.optin{display:flex;gap:11px;align-items:flex-start;background:#fffaf0;border:1.5px solid #f5cf8a;border-radius:14px;padding:13px 14px;margin:14px 0;cursor:pointer}
+.optin input{width:23px;height:23px;accent-color:var(--green);flex:none;margin-top:2px}
+.react-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
+.react-btn{background:var(--soft);border:1.5px solid #cfe7f8;color:var(--blue2);border-radius:999px;padding:6px 13px;font-weight:800;cursor:pointer;font-size:13px}
+.react-btn:hover{background:#d9efff}
+.respostas{margin-left:26px;border-left:3px solid #bfe9dc;padding-left:14px}
+.coment-head{display:flex;gap:9px;align-items:center}
+.coment-head .avatar{width:34px;height:34px;font-size:16px}
+@media(max-width:980px){#conjunto{grid-column:1}}
 footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7;font-size:14px}
 @media(max-width:860px){.hero-in{grid-template-columns:1fr;padding-top:30px}.grid2{grid-template-columns:1fr}.nav a{padding:7px 8px;font-size:13px}.card{padding:19px}}
 </style>
@@ -82,7 +102,7 @@ footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7
 <div class="topbar"><div class="topbar-in">
 <a class="logo" href="#inicio"><span class="logo-mark">📖</span><span>O Temor do Senhor<small>Estudo bíblico · John Bevere</small></span></a>
 <nav class="nav">
-<a href="#area-aluno">Área do aluno</a><a href="#aulas">Aulas</a><a href="#mural">Mural</a>
+<a href="#area-aluno">Área do aluno</a><a href="#conjunto">👥 Estudar em conjunto</a><a href="#aulas">Aulas</a><a href="#mural">Mural</a>
 <a href="https://open.spotify.com/show/4eikCHiPfSt6Y1gK87sIOb" target="_blank" rel="noopener">🎧 Podcast</a>
 <a class="cta" href="#entrar" id="nav-entrar">Entrar</a>
 </nav></div></div>
@@ -93,7 +113,7 @@ footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7
 <h1>O Temor do Senhor</h1>
 <p class="lead">A fundação da vida com Deus. Entre na sua área do aluno, assista aos cortes na minutagem certa, acompanhe seu progresso, faça anotações e troque ideias com os outros alunos.</p>
 <p class="verse-hero">“O temor do Senhor é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus preceitos; o seu louvor permanece para sempre.” — Salmos 111:10</p>
-<div class="badges"><span class="badge">18 aulas</span><span class="badge">3 módulos</span><span class="badge">Vídeo + base bíblica</span><span class="badge">Certificado de jornada no aparelho</span></div>
+<div class="badges"><span class="badge">18 aulas</span><span class="badge">3 módulos</span><span class="badge">Vídeo + base bíblica</span><span class="badge">👥 Estude em conjunto</span><span class="badge">Veja o progresso dos alunos</span></div>
 </div>
 
 <div class="login-card" id="entrar">
@@ -115,8 +135,9 @@ footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7
 <label>WhatsApp ou e-mail *<input name="contato" required placeholder="Ex.: (71) 99999-9999 ou seu e-mail"></label>
 <label>Igreja (opcional)<input name="igreja" placeholder="Nome da sua igreja"></label>
 <label>Cidade (opcional)<input name="cidade" placeholder="Sua cidade"></label>
+<label class="optin"><input type="checkbox" name="mostrar_contato" value="1"><span><b>Mostrar meu WhatsApp/e-mail para outros alunos</b><br><span class="small">Opcional e desligado por padrão. Só aparece no “Estudar em conjunto” se você ativar. Pode desligar a qualquer hora na sua área do aluno.</span></span></label>
 <button class="btn amber full" type="submit">Quero me cadastrar grátis</button>
-<p class="small">Seus dados de contato não ficam expostos na página.</p>
+<p class="small">Seu nome e progresso aparecem para os outros alunos. Seu contato só aparece se você ativar a opção acima.</p>
 </form>
 <p id="auth-msg" aria-live="polite"></p>
 </div>
@@ -146,6 +167,12 @@ footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7
 <div class="progress"><div id="bar"></div></div>
 <p class="meta" id="prog-txt">0 de 18 aulas concluídas.</p>
 <button class="btn" id="btn-continuar2" type="button">▶ Continuar de onde parei</button>
+<div class="conjunto-destaque">
+<h3>👥 Estudar em conjunto</h3>
+<p class="meta" id="conjunto-resumo">Veja quem está estudando com você, acompanhe o progresso dos outros alunos e interaja no mural e nos comentários.</p>
+<a class="btn amber" href="#conjunto">Ver alunos e progresso →</a>
+<label class="optin"><input type="checkbox" id="optin-contato"><span><b>Mostrar meu WhatsApp/e-mail para outros alunos</b><br><span class="small" id="optin-msg">Desligado: só seu nome e progresso ficam visíveis. Ative se quiser que outros alunos falem com você. Pode desligar a qualquer hora.</span></span></label>
+</div>
 <a class="btn sec" href="#mural">💬 Mural dos alunos</a>
 <a class="btn sec" href="feed.xml" target="_blank" rel="noopener">🎧 Podcast (RSS)</a>
 <a class="btn sec" href="https://open.spotify.com/show/4eikCHiPfSt6Y1gK87sIOb" target="_blank" rel="noopener">Ouvir no Spotify</a>
@@ -167,11 +194,25 @@ footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7
 </div>
 </section>
 
+<section class="card" id="conjunto">
+<h2>👥 Estudar em conjunto</h2>
+<p>Você não está estudando sozinho. Veja o <b>progresso dos outros alunos</b>, quem está estudando agora, incentive no mural e responda nos comentários das aulas.</p>
+<p class="meta">🔒 Privacidade: aparecem só <b>nome e progresso</b>. WhatsApp/e-mail só aparece se o próprio aluno ativar a opção na área dele — e ele pode desligar a qualquer hora.</p>
+<div class="stats">
+<div class="stat"><b id="cj-alunos">–</b><span>Alunos no estudo</span></div>
+<div class="stat"><b id="cj-online">–</b><span>Estudando agora</span></div>
+<div class="stat"><b id="cj-media">–</b><span>Progresso médio</span></div>
+</div>
+<div id="alunos-lista" class="alunos-grid"><p class="meta">Carregando alunos…</p></div>
+<p style="margin-top:16px"><a class="btn" href="#mural">💬 Conversar no mural dos alunos</a>
+<button class="btn sec" type="button" id="cj-atualizar">↻ Atualizar lista</button></p>
+</section>
+
 <div id="aulas"></div>
 
 <section class="card" id="mural">
 <h2>💬 Mural dos alunos</h2>
-<p class="meta">Troque ideias com quem está fazendo o estudo.</p>
+<p class="meta">Troque ideias com quem está fazendo o estudo: publique, responda e reaja com 🙏 Amém ou ❤️ Curtir.</p>
 <div id="mural-lista"><p class="meta">Carregando mural…</p></div>
 <form id="form-mural">
 <label>Seu nome<input name="nome" required placeholder="Digite seu nome"></label>
@@ -206,18 +247,153 @@ const notes = JSON.parse(localStorage.getItem("estudo-notes") || "{}");
 let aluno = JSON.parse(localStorage.getItem("estudo-aluno") || "null");
 const MODULOS = {1:"Módulo 1 — A fundação da vida com Deus",2:"Módulo 2 — Um vislumbre da Sua grandeza",3:"Módulo 3 — A glória de Deus"};
 
+async function sbUpsert(table, row){
+  const r = await fetch(SB + "/rest/v1/" + table, {method:"POST",
+    headers:{...H, Prefer:"resolution=merge-duplicates,return=minimal"}, body: JSON.stringify(row)});
+  if(!r.ok) throw new Error(await r.text());
+}
+function minhaChave(){
+  let c = localStorage.getItem("estudo-chave");
+  if(!c){ c = (crypto.randomUUID ? crypto.randomUUID() : "c" + Date.now() + Math.random().toString(36).slice(2));
+    localStorage.setItem("estudo-chave", c); }
+  return c;
+}
+function mostrarContato(){ return localStorage.getItem("estudo-mostrar-contato") === "1"; }
+async function publicarProgresso(){
+  if(!aluno) return;
+  const n = AULAS.filter(a => done[a.id]).length;
+  const prox = AULAS.find(a => !done[a.id]);
+  const mostra = mostrarContato();
+  try{ await sbUpsert("estudo_progresso_publico", {
+    chave: minhaChave(), nome: aluno.nome, aulas_feitas: n, total: AULAS.length,
+    ultima_aula: prox ? prox.titulo : "Concluiu todas as aulas publicadas",
+    mostrar_contato: mostra, contato: mostra ? aluno.contato : null,
+    updated_at: new Date().toISOString()}); }catch(_){}
+}
+async function marcarPresenca(){
+  if(!aluno) return;
+  const prox = AULAS.find(a => !done[a.id]);
+  try{ await sbUpsert("estudo_presenca", {
+    chave: minhaChave(), nome: aluno.nome,
+    aula_atual: prox ? prox.titulo : "Revisando o estudo",
+    updated_at: new Date().toISOString()}); }catch(_){}
+}
+function tempoAtras(iso){
+  if(!iso) return "";
+  const min = Math.floor((Date.now() - new Date(iso).getTime())/60000);
+  if(min < 2) return "agora há pouco";
+  if(min < 60) return "há " + min + " min";
+  const h = Math.floor(min/60);
+  if(h < 24) return "há " + h + (h === 1 ? " hora" : " horas");
+  const d = Math.floor(h/24);
+  return "há " + d + (d === 1 ? " dia" : " dias");
+}
+async function loadConjunto(){
+  const el = document.getElementById("alunos-lista");
+  try{
+    const [rp, rpr] = await Promise.all([
+      fetch(SB + "/rest/v1/estudo_progresso_publico?select=nome,aulas_feitas,total,ultima_aula,mostrar_contato,contato,updated_at&order=aulas_feitas.desc,updated_at.desc", {headers:H}),
+      fetch(SB + "/rest/v1/estudo_presenca?select=nome,aula_atual,updated_at", {headers:H})]);
+    const rows = await rp.json(), pres = await rpr.json();
+    const agora = {};
+    (Array.isArray(pres) ? pres : []).forEach(x => {
+      if(Date.now() - new Date(x.updated_at).getTime() < 3*60000)
+        agora[x.nome.trim().toLowerCase()] = x; });
+    // uma linha por aluno (nome), valendo o maior progresso / mais recente
+    const porNome = {};
+    (Array.isArray(rows) ? rows : []).forEach(r => {
+      const k = r.nome.trim().toLowerCase(), atual = porNome[k];
+      if(!atual || r.aulas_feitas > atual.aulas_feitas ||
+         (r.aulas_feitas === atual.aulas_feitas && r.updated_at > atual.updated_at)) porNome[k] = r; });
+    const lista = Object.values(porNome).sort((a,b) =>
+      b.aulas_feitas - a.aulas_feitas || String(b.updated_at).localeCompare(String(a.updated_at)));
+    const online = lista.filter(r => agora[r.nome.trim().toLowerCase()]).length;
+    const media = lista.length ? Math.round(lista.reduce((s,r) =>
+      s + (r.total ? r.aulas_feitas/r.total*100 : 0), 0)/lista.length) : 0;
+    document.getElementById("cj-alunos").textContent = lista.length;
+    document.getElementById("cj-online").textContent = online;
+    document.getElementById("cj-media").textContent = media + "%";
+    document.getElementById("conjunto-resumo").innerHTML =
+      "<b>" + lista.length + (lista.length === 1 ? " aluno" : " alunos") + "</b> no estudo" +
+      (online ? " · <span class='online'>" + online + " estudando agora</span>" : "") +
+      ". Veja o progresso de cada um e interaja no mural e nos comentários.";
+    el.innerHTML = lista.length ? lista.map(r => {
+      const pct = r.total ? Math.round(r.aulas_feitas/r.total*100) : 0;
+      const presenca = agora[r.nome.trim().toLowerCase()];
+      const eu = aluno && aluno.nome.trim().toLowerCase() === r.nome.trim().toLowerCase();
+      return '<div class="aluno-card"><div class="aluno-top">' +
+        '<div class="avatar">' + esc(r.nome.trim().charAt(0).toUpperCase()) + '</div>' +
+        '<div><b>' + esc(r.nome) + '</b>' + (eu ? ' <span class="voce">VOCÊ</span>' : '') +
+        '<div class="meta">' + r.aulas_feitas + " de " + r.total + " aulas · " + pct + "%</div></div></div>" +
+        '<div class="progress" style="margin:12px 0 8px"><div style="width:' + pct + '%"></div></div>' +
+        (presenca ? '<div class="online">Estudando agora</div><div class="meta">' + esc(presenca.aula_atual || "") + '</div>'
+                  : '<div class="meta">Última atividade ' + tempoAtras(r.updated_at) + '</div>') +
+        (r.ultima_aula ? '<div class="meta">Próxima: ' + esc(r.ultima_aula) + '</div>' : '') +
+        (r.mostrar_contato && r.contato
+          ? '<div class="contato-publico">📲 ' + esc(r.contato) + '</div>' : '') +
+        '</div>'; }).join("")
+      : '<p class="meta">Ainda nenhum aluno na lista. Cadastre-se e seja o primeiro!</p>';
+  }catch(e){ el.innerHTML = '<p class="meta">Lista de alunos indisponível no momento.</p>'; }
+}
 async function sbInsert(table, row){
   const r = await fetch(SB + "/rest/v1/" + table, {method:"POST", headers:{...H, Prefer:"return=minimal"}, body: JSON.stringify(row)});
   if(!r.ok) throw new Error(await r.text());
 }
 async function loadComments(aula, el){
   try{
-    const r = await fetch(SB + "/rest/v1/estudo_comentarios?aula=eq." + aula + "&order=created_at.asc&select=nome,texto,created_at", {headers:H});
+    const r = await fetch(SB + "/rest/v1/estudo_comentarios?aula=eq." + aula +
+      "&order=created_at.asc&select=id,nome,texto,created_at,responde_a", {headers:H});
     const rows = await r.json();
-    el.innerHTML = rows.length ? rows.map(c =>
-      '<div class="coment"><b>' + esc(c.nome) + '</b> <span class="meta">' +
-      new Date(c.created_at).toLocaleDateString("pt-BR") + '</span><br>' + esc(c.texto) + '</div>').join("")
+    let reacoes = [];
+    try{
+      const rr = await fetch(SB + "/rest/v1/estudo_reacoes?select=comentario_id,tipo", {headers:H});
+      reacoes = await rr.json(); if(!Array.isArray(reacoes)) reacoes = [];
+    }catch(_){}
+    const conta = (id,tipo) => reacoes.filter(x => x.comentario_id === id && x.tipo === tipo).length;
+    const filhos = id => rows.filter(c => c.responde_a === id);
+    const render = c =>
+      '<div class="coment"><div class="coment-head"><div class="avatar">' +
+      esc(c.nome.trim().charAt(0).toUpperCase()) + '</div><div><b>' + esc(c.nome) + '</b> ' +
+      '<span class="meta">' + new Date(c.created_at).toLocaleDateString("pt-BR") + '</span></div></div>' +
+      '<div style="margin-top:5px">' + esc(c.texto) + '</div>' +
+      '<div class="react-row">' +
+      '<button type="button" class="react-btn" data-reagir="amem" data-id="' + c.id + '">🙏 Amém' +
+        (conta(c.id,"amem") ? " · " + conta(c.id,"amem") : "") + '</button>' +
+      '<button type="button" class="react-btn" data-reagir="curtir" data-id="' + c.id + '">❤️ Curtir' +
+        (conta(c.id,"curtir") ? " · " + conta(c.id,"curtir") : "") + '</button>' +
+      '<button type="button" class="react-btn" data-responder="' + c.id + '">↩ Responder</button></div>' +
+      '<form data-resposta="' + c.id + '" hidden>' +
+      '<label>Seu nome<input name="nome" required value="' + esc(aluno ? aluno.nome : (localStorage.getItem("estudo-nome-publico") || "")) + '"></label>' +
+      '<label>Resposta<textarea name="texto" required rows="2" placeholder="Responder a ' + esc(c.nome.split(" ")[0]) + '..."></textarea></label>' +
+      '<button class="btn" type="submit">Enviar resposta</button> <span data-rmsg></span></form>' +
+      (filhos(c.id).length ? '<div class="respostas">' + filhos(c.id).map(render).join("") + '</div>' : '') +
+      '</div>';
+    const raizes = rows.filter(c => !c.responde_a);
+    el.innerHTML = raizes.length ? raizes.map(render).join("")
       : '<p class="meta">Ainda sem comentários aqui. Seja o primeiro a compartilhar.</p>';
+    el.querySelectorAll("[data-reagir]").forEach(b => b.onclick = async () => {
+      let nome = aluno ? aluno.nome : localStorage.getItem("estudo-nome-publico");
+      if(!nome){ nome = prompt("Seu nome para reagir:"); if(!nome) return;
+        localStorage.setItem("estudo-nome-publico", nome.trim()); }
+      b.disabled = true;
+      try{ await sbInsert("estudo_reacoes",
+        {comentario_id: b.dataset.id, nome: nome.trim(), chave: minhaChave(), tipo: b.dataset.reagir}); }
+      catch(_){ /* ja reagiu: mantem a contagem */ }
+      loadComments(aula, el);
+    });
+    el.querySelectorAll("[data-responder]").forEach(b => b.onclick = () => {
+      const f = el.querySelector('[data-resposta="' + b.dataset.responder + '"]');
+      f.hidden = !f.hidden; if(!f.hidden) f.querySelector("textarea").focus();
+    });
+    el.querySelectorAll("[data-resposta]").forEach(f => f.onsubmit = async e => {
+      e.preventDefault();
+      const fd = new FormData(e.target), msg = f.querySelector("[data-rmsg]");
+      try{
+        await sbInsert("estudo_comentarios",
+          {aula: aula, nome: fd.get("nome"), texto: fd.get("texto"), responde_a: f.dataset.resposta});
+        loadComments(aula, el);
+      }catch(_){ msg.innerHTML = '<span class="err">Não foi possível responder agora.</span>'; }
+    });
   }catch(e){ el.innerHTML = '<p class="meta">Comentários indisponíveis no momento.</p>'; }
 }
 function progress(){
@@ -253,8 +429,21 @@ function renderAluno(){
     document.getElementById("area-msg").innerHTML = 'Olá, <b>' + esc(aluno.nome.split(" ")[0]) + '</b>! Continue sua jornada de onde parou.';
     document.querySelectorAll('input[name="nome"]').forEach(i => { if(!i.value) i.value = aluno.nome; });
   }
+  const opt = document.getElementById("optin-contato");
+  opt.checked = mostrarContato();
+  document.getElementById("optin-msg").textContent = opt.checked
+    ? "Ligado: seu WhatsApp/e-mail aparece no Estudar em conjunto. Desmarque para esconder na hora."
+    : "Desligado: só seu nome e progresso ficam visíveis. Ative se quiser que outros alunos falem com você. Pode desligar a qualquer hora.";
   progress();
+  if(logado){ publicarProgresso().then(loadConjunto); marcarPresenca(); }
 }
+document.getElementById("optin-contato").onchange = async e => {
+  if(!aluno){ e.target.checked = false;
+    document.getElementById("optin-msg").textContent = "Entre ou crie sua conta acima para usar esta opção.";
+    document.getElementById("entrar").scrollIntoView({behavior:"smooth"}); return; }
+  localStorage.setItem("estudo-mostrar-contato", e.target.checked ? "1" : "0");
+  await publicarProgresso(); renderAluno(); loadConjunto();
+};
 const tabE = document.getElementById("tab-entrar"), tabC = document.getElementById("tab-criar");
 function setTab(criar){
   tabE.classList.toggle("on", !criar); tabC.classList.toggle("on", criar);
@@ -278,6 +467,7 @@ document.getElementById("form-criar").onsubmit = async e => {
     await sbInsert("estudo_alunos", row);
     aluno = {nome: row.nome, contato: row.contato};
     localStorage.setItem("estudo-aluno", JSON.stringify(aluno));
+    localStorage.setItem("estudo-mostrar-contato", f.get("mostrar_contato") ? "1" : "0");
     msg.innerHTML = '<span class="ok">Cadastro feito. Bom estudo, ' + esc(row.nome.split(" ")[0]) + '!</span>';
     renderAluno(); document.getElementById("area-aluno").scrollIntoView({behavior:"smooth"});
   }catch(_){ msg.innerHTML = '<span class="err">Não foi possível cadastrar agora. Tente de novo.</span>'; }
@@ -349,7 +539,8 @@ AULAS.forEach(a => {
     done[a.id] = e.target.checked;
     localStorage.setItem("estudo-done", JSON.stringify(done));
     progress();
-    if(aluno) try{ await sbInsert("estudo_progresso", {contato: aluno.contato, aula: a.id, concluida: e.target.checked, anotacao: notes[a.id] || null}); }catch(_){}
+    if(aluno){ try{ await sbInsert("estudo_progresso", {contato: aluno.contato, aula: a.id, concluida: e.target.checked, anotacao: notes[a.id] || null}); }catch(_){}
+      publicarProgresso().then(loadConjunto); marcarPresenca(); }
   };
   sec.querySelector("[data-note]").onchange = e => {
     notes[a.id] = e.target.value;
@@ -370,6 +561,9 @@ AULAS.forEach(a => {
   };
 });
 renderAluno();
+loadConjunto();
+document.getElementById("cj-atualizar").onclick = () => { marcarPresenca(); loadConjunto(); };
+setInterval(() => { marcarPresenca(); loadConjunto(); }, 60000);
 loadComments("mural", document.getElementById("mural-lista"));
 document.getElementById("form-mural").onsubmit = async e => {
   e.preventDefault();
