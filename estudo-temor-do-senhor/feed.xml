@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Feed corrigido p/ Spotify/Apple: autor + e-mail do dono.
+     Substituir https://bigfatalbear.github.io/ofertas-salinas/estudo-temor-do-senhor pela URL pública da pasta onde feed.xml e capa-podcast.jpg forem hospedados (GitHub Pages), sem barra final. Ex.: https://bigfatalbear.github.io/estudo-biblico-temor-do-senhor/podcast -->
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Estudo Bíblico — O Temor do Senhor</title>
+    <link>https://bigfatalbear.github.io/ofertas-salinas/estudo-temor-do-senhor/</link>
+    <atom:link href="https://bigfatalbear.github.io/ofertas-salinas/estudo-temor-do-senhor/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Estudo bíblico sequencial com explicações, bases bíblicas, aplicação prática e reflexão, acompanhando o ensino de John Bevere (série O Temor do Senhor, canal Irmão-00 no YouTube). Um episódio por parte do estudo.</description>
+    <language>pt-BR</language>
+    <copyright>Fabio Silva dos Anjos / POINT SECURITY</copyright>
+    <managingEditor>fabio110386@gmail.com (Fabio Silva dos Anjos)</managingEditor>
+    <webMaster>fabio110386@gmail.com (Fabio Silva dos Anjos)</webMaster>
+    <itunes:author>Fabio Silva dos Anjos / POINT SECURITY</itunes:author>
+    <itunes:owner>
+      <itunes:name>Fabio Silva dos Anjos</itunes:name>
+      <itunes:email>fabio110386@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Estudo bíblico sequencial: o temor do Senhor como fundação da vida com Deus, com versículos, aplicação e reflexão em cada episódio.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity"/>
+    </itunes:category>
+    <itunes:image href="https://xdeixtiierhceficmqmq.supabase.co/storage/v1/object/public/estudo-podcast/capa-podcast.jpg"/>
+    <image>
+      <url>https://xdeixtiierhceficmqmq.supabase.co/storage/v1/object/public/estudo-podcast/capa-podcast.jpg</url>
+      <title>Estudo Bíblico — O Temor do Senhor</title>
+      <link>https://bigfatalbear.github.io/ofertas-salinas/estudo-temor-do-senhor/</link>
+    </image>
+    <item>
+      <title>O Temor do Senhor — a fundação da vida com Deus</title>
+      <description>Episódio 1 do podcast do estudo bíblico sequencial: o temor do Senhor como fundação, sabedoria e conhecimento de Deus, com bases bíblicas, aplicação prática e reflexão. Estudo de acompanhamento do ensino de John Bevere, série O Temor do Senhor, canal Irmão-00 no YouTube. Cortes da parte 1: fundação 05:45 https://www.youtube.com/watch?v=CMN0wjgbcxI&amp;t=345s | sabedoria 12:35 https://www.youtube.com/watch?v=CMN0wjgbcxI&amp;t=755s | conhecimento 14:00 https://www.youtube.com/watch?v=CMN0wjgbcxI&amp;t=840s | Jesus e Pedro 16:12 https://www.youtube.com/watch?v=CMN0wjgbcxI&amp;t=972s | reverência 23:21 https://www.youtube.com/watch?v=CMN0wjgbcxI&amp;t=1401s</description>
+      <pubDate>Sat, 02 Jan 2027 00:28:00 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1521966081007556/ff9574d5-6a61-4461-b9af-cc24abdfbb32/ep-6b5c1607-7a9f-4c19-9e3d-3e825d88d5fc.mp3" length="8514788" type="audio/mpeg"/>
+      <guid isPermaLink="false">estudo-temor-do-senhor-ep01-2027-01-01</guid>
+      <itunes:author>Fabio Silva dos Anjos / POINT SECURITY</itunes:author>
+      <itunes:duration>530</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://xdeixtiierhceficmqmq.supabase.co/storage/v1/object/public/estudo-podcast/capa-podcast.jpg"/>
+    </item>
+  </channel>
+</rss>
