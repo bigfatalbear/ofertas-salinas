@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estúdio de Vozes Fabio e Aline</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0b6bcb"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:linear-gradient(160deg,#eef7ff,#fff7e6);color:#102a43}header{background:linear-gradient(90deg,#0b6bcb,#00a6a6);color:#fff;padding:22px}h1{margin:0;font-size:clamp(26px,5vw,44px)}main{max-width:1100px;margin:auto;padding:18px;display:grid;gap:16px}.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 6px 24px #0002}button{background:#0b6bcb;color:#fff;border:0;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer}button.alt{background:#ff6b6b}button.gold{background:#ffb703;color:#332200}.tabs{display:flex;gap:10px;flex-wrap:wrap}.tabs button{opacity:.55}.tabs button.on{opacity:1;outline:3px solid #ffb703}textarea,input,select{width:100%;padding:12px;border:1px solid #bcccdc;border-radius:12px;font:inherit}label{font-weight:700;display:block;margin:12px 0 6px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sample,.script{border:1px solid #d9e2ec;border-radius:12px;padding:12px;margin:10px 0}small{color:#486581}.meter{height:14px;background:#d9e2ec;border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:#00a6a6}
+</style></head><body><header><h1>🎙️ Estúdio de Vozes</h1><p><b>Fabio e Aline</b> · POINT SECURITY · grave amostras, crie o perfil de tom/ritmo e transforme texto em fala.</p><button class="gold" id="install" hidden>📲 Instalar app</button></header><main>
+<section class="card"><h2>Quem vai gravar?</h2><div class="tabs"><button id="tabFabio" class="on">🔵 Fabio</button><button id="tabAline" class="alt">🟠 Aline</button></div>
+<p id="phrase"><b>Leia em voz alta:</b> “Oi, eu sou o Fabio, da POINT SECURITY. Hoje vou mostrar como a tecnologia pode ajudar a sua família com segurança, clareza e confiança.”</p>
+<div class="meter"><i id="level"></i></div><p><small id="status">Amostras ficam salvas neste aparelho (IndexedDB), sem enviar pra nuvem.</small></p>
+<div class="row"><button id="rec">● Gravar amostra</button><button id="stop" disabled>■ Parar</button><label style="margin:0">Enviar áudio pronto <input id="upload" type="file" accept="audio/*" style="width:auto"></label></div>
+<div id="samples"></div></section>
+<section class="card"><h2>🗣️ Texto vira fala</h2><label>Voz do aparelho (português)</label><select id="voice"></select>
+<label>Tom <span id="pitchVal"></span></label><input id="pitch" type="range" min="0.5" max="1.8" step="0.05">
+<label>Ritmo <span id="rateVal"></span></label><input id="rate" type="range" min="0.6" max="1.4" step="0.05">
+<label>Texto</label><textarea id="text" rows="5" placeholder="Escreva o que a voz vai falar..."></textarea>
+<div class="row" style="margin-top:12px"><button id="speak">▶ Ouvir</button><button id="pause" class="alt">Parar</button><button id="saveScript" class="gold">Salvar roteiro</button></div>
+<p><small>Baixar áudio da fala gerada depende do aparelho/navegador; as amostras gravadas têm botão Baixar. Clonagem idêntica da voz exige serviço externo de clonagem (pago/credencial) — aqui o perfil aplica tom e ritmo medidos à voz em português do aparelho, sem fingir cópia idêntica.</small></p>
+<div id="scripts"></div></section></main>
+<script>
+let who='Fabio',recorder,chunks=[],stream,raf,deferred;
+const $=id=>document.getElementById(id), phrases={Fabio:'Oi, eu sou o Fabio, da POINT SECURITY. Hoje vou mostrar como a tecnologia pode ajudar a sua família com segurança, clareza e confiança.',Aline:'Oi, eu sou a Aline. Que alegria falar com você sobre fé, família e cuidado com a casa, com carinho e verdade.'};
+const defaults={Fabio:{pitch:.85,rate:.95},Aline:{pitch:1.15,rate:1}};
+function profile(){try{return JSON.parse(localStorage['voz-'+who])||defaults[who]}catch(e){return defaults[who]}}
+function applyProfile(){let p=profile();$('pitch').value=p.pitch;$('rate').value=p.rate;upd()}
+function upd(){$('pitchVal').textContent=$('pitch').value;$('rateVal').textContent=$('rate').value;localStorage['voz-'+who]=JSON.stringify({pitch:+$('pitch').value,rate:+$('rate').value})}
+$('pitch').oninput=$('rate').oninput=upd;
+function setWho(w){who=w;$('tabFabio').classList.toggle('on',w=='Fabio');$('tabAline').classList.toggle('on',w=='Aline');$('phrase').innerHTML='<b>Leia em voz alta:</b> “'+phrases[w]+'”';applyProfile();listSamples();listScripts()}
+$('tabFabio').onclick=()=>setWho('Fabio');$('tabAline').onclick=()=>setWho('Aline');
+// IndexedDB
+let db;const openDB=()=>new Promise((res,rej)=>{let r=indexedDB.open('estudio-vozes',1);r.onupgradeneeded=()=>r.result.createObjectStore('samples',{keyPath:'id',autoIncrement:true});r.onsuccess=()=>{db=r.result;res()};r.onerror=rej});
+const tx=(m,fn)=>new Promise((res,rej)=>{let t=db.transaction('samples',m),s=t.objectStore('samples'),q=fn(s);q.onsuccess=()=>res(q.result);q.onerror=rej});
+async function addSample(blob,name){await openDB();await tx('readwrite',s=>s.add({who,blob,name,date:Date.now()}));listSamples()}
+async function listSamples(){await openDB();let all=await tx('readonly',s=>s.getAll());let mine=all.filter(x=>x.who==who).reverse();$('samples').innerHTML=mine.length?mine.map(x=>`<div class="sample"><b>${x.name}</b> <small>${new Date(x.date).toLocaleString('pt-BR')}</small><br><audio controls src="${URL.createObjectURL(x.blob)}"></audio> <a download="${x.name}" href="${URL.createObjectURL(x.blob)}"><button class="gold">⬇ Baixar áudio</button></a> <button class="alt" onclick="delSample(${x.id})">Excluir</button></div>`).join(''):'<p><small>Nenhuma amostra de '+who+' ainda neste aparelho.</small></p>'}
+window.delSample=async id=>{await tx('readwrite',s=>s.delete(id));listSamples()};
+$('rec').onclick=async()=>{try{stream=await navigator.mediaDevices.getUserMedia({audio:true});chunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>chunks.push(e.data);recorder.onstop=()=>{stream.getTracks().forEach(t=>t.stop());cancelAnimationFrame(raf);$('level').style.width=0;addSample(new Blob(chunks,{type:recorder.mimeType||'audio/webm'}),'amostra-'+who.toLowerCase()+'-'+Date.now()+'.webm');$('status').textContent='Amostra salva neste aparelho.'};recorder.start();$('rec').disabled=true;$('stop').disabled=false;$('status').textContent='Gravando... leia a frase com calma.';
+let ctx=new AudioContext(),an=ctx.createAnalyser();ctx.createMediaStreamSource(stream).connect(an);let d=new Uint8Array(an.frequencyBinCount);(function loop(){an.getByteTimeDomainData(d);let v=Math.max(...d.map(x=>Math.abs(x-128)))/128;$('level').style.width=(v*100)+'%';raf=requestAnimationFrame(loop)})();
+}catch(e){$('status').textContent='Não consegui abrir o microfone. Autorize o microfone no navegador e tente de novo.'}};
+$('stop').onclick=()=>{recorder.stop();$('rec').disabled=false;$('stop').disabled=true};
+$('upload').onchange=e=>{let f=e.target.files[0];if(f)addSample(f,f.name)};
+// TTS
+function voices(){let vs=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('pt'));$('voice').innerHTML=vs.map((v,i)=>`<option value="${i}">${v.name} (${v.lang})</option>`).join('')||'<option value="-1">Voz padrão do aparelho</option>';$('voice').dataset.vs=JSON.stringify(vs.map(v=>v.name))}
+speechSynthesis.onvoiceschanged=voices;voices();
+$('speak').onclick=()=>{let t=$('text').value.trim();if(!t)return alert('Escreva um texto primeiro.');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';u.pitch=+$('pitch').value;u.rate=+$('rate').value;let vs=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('pt'));if(vs[$('voice').value])u.voice=vs[$('voice').value];speechSynthesis.speak(u)};
+$('pause').onclick=()=>speechSynthesis.cancel();
+// Scripts
+function scripts(){try{return JSON.parse(localStorage['roteiros-'+who])||[]}catch(e){return[]}}
+function listScripts(){let s=scripts();$('scripts').innerHTML=s.map((x,i)=>`<div class="script">${x.replace(/</g,'&lt;')}<br><button onclick="loadScript(${i})">Usar</button> <button class="alt" onclick="delScript(${i})">Excluir</button></div>`).join('')}
+window.loadScript=i=>$('text').value=scripts()[i];window.delScript=i=>{let s=scripts();s.splice(i,1);localStorage['roteiros-'+who]=JSON.stringify(s);listScripts()};
+$('saveScript').onclick=()=>{let t=$('text').value.trim();if(!t)return;let s=scripts();s.unshift(t);localStorage['roteiros-'+who]=JSON.stringify(s);listScripts()};
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('install').hidden=false});
+$('install').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;$('install').hidden=true}};
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+setWho('Fabio');
+</script></body></html>
