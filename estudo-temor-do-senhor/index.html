@@ -35,20 +35,21 @@ a{color:var(--gold)}
 <h1>O Temor do Senhor</h1>
 <p class="sub">A fundação da vida com Deus. Aulas em sequência, com o corte do vídeo na minutagem certa, explicação, base bíblica, aplicação e reflexão. Grátis, aberto a qualquer pessoa.</p>
 <p class="verse" style="max-width:640px;margin:18px auto">“O temor do Senhor é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus preceitos; o seu louvor permanece para sempre.” — Salmos 111:10</p>
-<a class="btn" href="#aulas">Começar o estudo</a>
-<a class="btn sec" href="https://bigfatalbear.github.io/ofertas-salinas/estudo-temor-do-senhor/feed.xml" target="_blank" rel="noopener">🎧 Podcast do estudo (RSS)</a>
+<a class="btn" href="#cadastro">✍️ Cadastro do aluno — gratuito</a>
+<a class="btn sec" href="#aulas">Começar o estudo</a>
+<a class="btn sec" href="feed.xml" target="_blank" rel="noopener">🎧 Podcast do estudo (RSS)</a>
 </header>
 <main>
-<section class="card" id="cadastro">
-<h2>Cadastro gratuito</h2>
-<p class="meta">Cadastre-se para acompanhar o estudo. Seus dados de contato não ficam expostos na página.</p>
+<section class="card" id="cadastro" style="border:2px solid var(--gold)">
+<h2>✍️ Cadastro do aluno</h2>
+<p><b>Faça seu cadastro gratuito para participar do estudo</b> e acompanhar seu progresso. Seus dados de contato não ficam expostos na página.</p>
 <form id="form-cadastro">
-<label>Nome *<input name="nome" required autocomplete="name"></label>
-<label>E-mail ou WhatsApp *<input name="contato" required></label>
-<label>Igreja (opcional)<input name="igreja"></label>
-<label>Cidade (opcional)<input name="cidade"></label>
-<button class="btn" type="submit">Quero participar</button>
-<span id="cad-msg"></span>
+<label>Seu nome *<input name="nome" required autocomplete="name" placeholder="Digite seu nome"></label>
+<label>E-mail ou WhatsApp *<input name="contato" required placeholder="Ex.: (71) 99999-9999 ou seu e-mail"></label>
+<label>Igreja (opcional)<input name="igreja" placeholder="Nome da sua igreja"></label>
+<label>Cidade (opcional)<input name="cidade" placeholder="Sua cidade"></label>
+<button class="btn" type="submit" style="width:100%;font-size:17px;padding:14px">Quero me cadastrar</button>
+<p id="cad-msg" aria-live="polite"></p>
 </form>
 </section>
 
@@ -59,6 +60,17 @@ a{color:var(--gold)}
 </section>
 
 <div id="aulas"></div>
+
+<section class="card" id="mural">
+<h2>💬 Mural dos alunos</h2>
+<p class="meta">Troque ideias com quem está fazendo o estudo.</p>
+<div id="mural-lista"><p class="meta">Carregando mural…</p></div>
+<form id="form-mural">
+<label>Seu nome<input name="nome" required placeholder="Digite seu nome"></label>
+<label>Mensagem<textarea name="texto" required rows="2" placeholder="Compartilhe o que Deus falou com você..."></textarea></label>
+<button class="btn" type="submit">Publicar no mural</button> <span id="mural-msg"></span>
+</form>
+</section>
 
 <section class="card">
 <h2>Continuação da série</h2>
@@ -165,6 +177,22 @@ AULAS.forEach(a => {
   };
 });
 progress();
+loadComments("mural", document.getElementById("mural-lista"));
+document.getElementById("form-mural").onsubmit = async e => {
+  e.preventDefault();
+  const f = new FormData(e.target), msg = document.getElementById("mural-msg");
+  try{
+    await sbInsert("estudo_comentarios", {aula: "mural", nome: f.get("nome"), texto: f.get("texto")});
+    e.target.reset(); msg.innerHTML = '<span class="ok">Publicado no mural. Deus abençoe!</span>';
+    loadComments("mural", document.getElementById("mural-lista"));
+  }catch(_){ msg.innerHTML = '<span class="err">Não foi possível publicar agora. Tente de novo.</span>'; }
+};
+if(aluno){
+  document.getElementById("cad-msg").innerHTML =
+    '<span class="ok">✅ Você já está cadastrado neste aparelho como ' + esc(aluno.nome) + '. Bom estudo!</span>';
+  const fm = document.querySelector('#form-mural input[name="nome"]');
+  if(fm) fm.value = aluno.nome;
+}
 
 document.getElementById("form-cadastro").onsubmit = async e => {
   e.preventDefault();
