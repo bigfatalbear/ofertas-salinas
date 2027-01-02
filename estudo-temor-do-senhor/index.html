@@ -3,60 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estudo Bíblico — O Temor do Senhor</title>
-<meta name="description" content="Estudo bíblico sequencial O Temor do Senhor, John Bevere, canal Irmão-00: aulas com vídeo na minutagem, explicação, base bíblica, aplicação e reflexão.">
+<title>Estudo Bíblico — O Temor do Senhor | Área do Aluno</title>
+<meta name="description" content="Curso bíblico sequencial O Temor do Senhor, John Bevere, canal Irmão-00: área do aluno gratuita, 18 aulas com vídeo na minutagem, explicação, base bíblica, aplicação, reflexão, anotações e mural.">
 <style>
-:root{--bg:#0b1e33;--card:#12283f;--gold:#d4a94e;--txt:#f2ead8;--mut:#b9c4cf;--line:#26425e}
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--txt)}
-header{padding:48px 20px 32px;text-align:center;background:linear-gradient(180deg,#071527,#0b1e33)}
-h1{font-size:clamp(28px,6vw,48px);margin:8px 0;color:var(--gold)}
-.sub{color:var(--mut);max-width:720px;margin:0 auto;line-height:1.6}
-main{max-width:880px;margin:0 auto;padding:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
-h2{color:var(--gold);margin-top:0}h3{margin-bottom:6px}
-.meta{color:var(--mut);font-size:14px}
-.verse{border-left:3px solid var(--gold);padding:6px 14px;font-style:italic;color:#e8dcc0}
-.btn{display:inline-block;background:var(--gold);color:#1a1206;font-weight:bold;padding:10px 18px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font-size:15px;margin:6px 6px 6px 0}
-.btn.sec{background:transparent;color:var(--gold);border:1px solid var(--gold)}
-iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;margin-top:12px}
-input,textarea{width:100%;padding:11px;border-radius:9px;border:1px solid var(--line);background:#0d2238;color:var(--txt);margin:6px 0;font-size:15px}
-label{font-size:14px;color:var(--mut)}
-.coment{border-top:1px solid var(--line);padding:10px 0}
-.coment b{color:var(--gold)} .ok{color:#8fd18a} .err{color:#e08a8a}
-footer{text-align:center;color:var(--mut);padding:32px 20px;line-height:1.7;font-size:14px}
-a{color:var(--gold)}
-.progress{height:10px;background:#0d2238;border-radius:6px;overflow:hidden}
-.progress div{height:100%;background:var(--gold);width:0%}
+:root{--blue:#1d6fe0;--blue2:#1559b8;--teal:#0aa39a;--green:#1f9d63;--amber:#f2a81d;--amber2:#d98a06;
+--ink:#16324a;--mut:#57718a;--line:#d9eaf5;--bg:#f2f9ff;--card:#ffffff;--soft:#eaf6ff;--soft2:#e9fbf4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--blue2)}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(21,89,184,.08)}
+.topbar-in{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none}
+.logo-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;font-size:20px;background:linear-gradient(135deg,var(--teal),var(--blue))}
+.logo small{display:block;font-weight:600;color:var(--mut);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.nav a{text-decoration:none;color:var(--ink);font-weight:600;padding:8px 11px;border-radius:9px;font-size:14px}
+.nav a:hover{background:var(--soft)}
+.nav a.cta{background:linear-gradient(135deg,var(--amber),#ffc53d);color:#4a2f00}
+.hero{background:linear-gradient(125deg,#07877f 0%,#0aa39a 28%,#1d6fe0 72%,#2f8cff 100%);color:#fff}
+.hero-in{max-width:1120px;margin:0 auto;padding:44px 18px 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.eyebrow{letter-spacing:.14em;font-size:12px;font-weight:800;text-transform:uppercase;color:#d8fff7}
+h1{font-size:clamp(32px,5.5vw,54px);line-height:1.08;margin:10px 0 12px}
+.hero p.lead{font-size:18px;color:#eaf7ff;max-width:620px;margin:0 0 16px}
+.verse-hero{border-left:4px solid var(--amber);background:rgba(255,255,255,.13);border-radius:0 12px 12px 0;padding:12px 16px;font-family:Georgia,serif;font-style:italic;max-width:620px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.login-card{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 22px 50px rgba(6,55,110,.28)}
+.login-card h2{margin:0 0 4px;font-size:24px}
+.login-card .sub{color:var(--mut);font-size:14px;margin:0 0 16px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:12px;padding:4px;margin-bottom:16px}
+.tabs button{border:0;background:transparent;padding:11px;border-radius:9px;font-weight:800;color:var(--mut);cursor:pointer;font-size:15px}
+.tabs button.on{background:#fff;color:var(--blue2);box-shadow:0 2px 8px rgba(21,89,184,.16)}
+label{display:block;font-size:14px;font-weight:700;color:var(--ink);margin:10px 0 4px}
+input,textarea{width:100%;padding:12px 13px;border-radius:11px;border:1.5px solid var(--line);background:#fbfdff;color:var(--ink);font-size:16px;font-family:inherit}
+input:focus,textarea:focus{outline:2px solid #9fd8ff;border-color:var(--blue)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font-size:15px;margin:8px 6px 0 0;box-shadow:0 6px 16px rgba(29,111,224,.25)}
+.btn:hover{filter:brightness(1.06)}
+.btn.amber{background:linear-gradient(135deg,var(--amber),#ffc53d);color:#4a2f00;box-shadow:0 6px 16px rgba(242,168,29,.35)}
+.btn.sec{background:#fff;color:var(--blue2);border:1.5px solid #bcdcf6;box-shadow:none}
+.btn.full{width:100%;text-align:center;font-size:16px;padding:14px}
+.small{font-size:13px;color:var(--mut)}
+.ok{color:var(--green);font-weight:700}.err{color:#c0392b;font-weight:700}
+.avatar{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:26px;font-weight:800;background:linear-gradient(135deg,var(--green),var(--teal))}
+.aluno-head{display:flex;gap:14px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.stat{background:var(--soft);border-radius:14px;padding:12px;text-align:center}
+.stat b{display:block;font-size:24px;color:var(--blue2)}
+.stat span{font-size:12px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.progress{height:14px;background:#e3f0fa;border-radius:99px;overflow:hidden}
+.progress div{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--teal),var(--blue));transition:width .4s}
+main{max-width:1120px;margin:0 auto;padding:26px 18px 10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 8px 24px rgba(21,89,184,.07)}
+.card h2{margin:0 0 8px;font-size:25px}
+.card h3{margin:18px 0 6px}
+.meta{color:var(--mut);font-size:13px;font-weight:600}
+.chip{display:inline-block;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.chip.m1{background:#e3f0ff;color:var(--blue2)}.chip.m2{background:#e2fbf3;color:#067a5b}.chip.m3{background:#fff2d9;color:#9a6200}
+.mod-head{margin:38px 0 4px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mod-head h2{margin:0;font-size:27px}
+.verse{border-left:4px solid var(--amber);background:#fffaf0;padding:10px 16px;border-radius:0 12px 12px 0;font-family:Georgia,serif;font-style:italic}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;margin-top:14px;background:#000}
+.done-row{display:flex;gap:10px;align-items:center;background:var(--soft2);border:1px solid #c9f0dc;border-radius:12px;padding:12px 14px;margin:16px 0 6px;font-weight:800;cursor:pointer}
+.done-row input{width:22px;height:22px;accent-color:var(--green)}
+.coment{border-top:1px solid var(--line);padding:11px 0}
+.coment b{color:var(--blue2)}
+.note-item{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:#fbfdff}
+.highlight{outline:3px solid var(--amber);outline-offset:3px}
+footer{text-align:center;color:var(--mut);padding:36px 20px 44px;line-height:1.7;font-size:14px}
+@media(max-width:860px){.hero-in{grid-template-columns:1fr;padding-top:30px}.grid2{grid-template-columns:1fr}.nav a{padding:7px 8px;font-size:13px}.card{padding:19px}}
 </style>
 </head>
 <body>
-<header>
-<div class="meta">ESTUDO BÍBLICO SEQUENCIAL · JOHN BEVERE · CANAL IRMÃO-00</div>
+<div class="topbar"><div class="topbar-in">
+<a class="logo" href="#inicio"><span class="logo-mark">📖</span><span>O Temor do Senhor<small>Estudo bíblico · John Bevere</small></span></a>
+<nav class="nav">
+<a href="#area-aluno">Área do aluno</a><a href="#aulas">Aulas</a><a href="#mural">Mural</a>
+<a href="https://open.spotify.com/show/4eikCHiPfSt6Y1gK87sIOb" target="_blank" rel="noopener">🎧 Podcast</a>
+<a class="cta" href="#entrar" id="nav-entrar">Entrar</a>
+</nav></div></div>
+
+<header class="hero" id="inicio"><div class="hero-in">
+<div>
+<div class="eyebrow">Curso bíblico sequencial · gratuito</div>
 <h1>O Temor do Senhor</h1>
-<p class="sub">A fundação da vida com Deus. Aulas em sequência, com o corte do vídeo na minutagem certa, explicação, base bíblica, aplicação e reflexão. Grátis, aberto a qualquer pessoa.</p>
-<p class="verse" style="max-width:640px;margin:18px auto">“O temor do Senhor é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus preceitos; o seu louvor permanece para sempre.” — Salmos 111:10</p>
-<a class="btn" href="#cadastro">✍️ Cadastro do aluno — gratuito</a>
-<a class="btn sec" href="#aulas">Começar o estudo</a>
-<a class="btn sec" href="feed.xml" target="_blank" rel="noopener">🎧 Podcast do estudo (RSS)</a>
-</header>
-<main>
-<section class="card" id="cadastro" style="border:2px solid var(--gold)">
-<h2>✍️ Cadastro do aluno</h2>
-<p><b>Faça seu cadastro gratuito para participar do estudo</b> e acompanhar seu progresso. Seus dados de contato não ficam expostos na página.</p>
-<form id="form-cadastro">
+<p class="lead">A fundação da vida com Deus. Entre na sua área do aluno, assista aos cortes na minutagem certa, acompanhe seu progresso, faça anotações e troque ideias com os outros alunos.</p>
+<p class="verse-hero">“O temor do Senhor é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus preceitos; o seu louvor permanece para sempre.” — Salmos 111:10</p>
+<div class="badges"><span class="badge">18 aulas</span><span class="badge">3 módulos</span><span class="badge">Vídeo + base bíblica</span><span class="badge">Certificado de jornada no aparelho</span></div>
+</div>
+
+<div class="login-card" id="entrar">
+<div id="auth-box">
+<h2>🎓 Espaço do aluno</h2>
+<p class="sub">Entre com seu nome e WhatsApp ou e-mail. Sem senha complicada: seu acesso fica salvo neste aparelho.</p>
+<div class="tabs">
+<button type="button" id="tab-entrar" class="on">Entrar</button>
+<button type="button" id="tab-criar">Criar conta grátis</button>
+</div>
+<form id="form-entrar">
+<label>Seu nome<input name="nome" required autocomplete="name" placeholder="Digite seu nome"></label>
+<label>WhatsApp ou e-mail<input name="contato" required placeholder="Ex.: (71) 99999-9999"></label>
+<button class="btn full" type="submit">Entrar na área do aluno →</button>
+<p class="small">Já fez cadastro antes? É só entrar com o mesmo nome e contato.</p>
+</form>
+<form id="form-criar" hidden>
 <label>Seu nome *<input name="nome" required autocomplete="name" placeholder="Digite seu nome"></label>
-<label>E-mail ou WhatsApp *<input name="contato" required placeholder="Ex.: (71) 99999-9999 ou seu e-mail"></label>
+<label>WhatsApp ou e-mail *<input name="contato" required placeholder="Ex.: (71) 99999-9999 ou seu e-mail"></label>
 <label>Igreja (opcional)<input name="igreja" placeholder="Nome da sua igreja"></label>
 <label>Cidade (opcional)<input name="cidade" placeholder="Sua cidade"></label>
-<button class="btn" type="submit" style="width:100%;font-size:17px;padding:14px">Quero me cadastrar</button>
-<p id="cad-msg" aria-live="polite"></p>
+<button class="btn amber full" type="submit">Quero me cadastrar grátis</button>
+<p class="small">Seus dados de contato não ficam expostos na página.</p>
 </form>
-</section>
+<p id="auth-msg" aria-live="polite"></p>
+</div>
+<div id="aluno-box" hidden>
+<div class="aluno-head"><div class="avatar" id="aluno-inicial">A</div>
+<div><div class="meta">BEM-VINDO(A) DE VOLTA</div><h2 id="aluno-nome" style="margin:0"></h2>
+<div class="small" id="aluno-contato"></div></div></div>
+<div class="stats">
+<div class="stat"><b id="stat-feitas">0</b><span>Aulas feitas</span></div>
+<div class="stat"><b id="stat-faltam">18</b><span>Restantes</span></div>
+<div class="stat"><b id="stat-pct">0%</b><span>Progresso</span></div>
+</div>
+<div class="progress"><div id="bar-hero"></div></div>
+<button class="btn amber full" id="btn-continuar" type="button">▶ Continuar de onde parei</button>
+<div style="text-align:center;margin-top:10px">
+<a href="#area-aluno" class="small" style="font-weight:800">Minha área do aluno</a> ·
+<button type="button" id="btn-sair" class="small" style="background:none;border:0;color:#c0392b;font-weight:800;cursor:pointer">Sair / trocar de aluno</button>
+</div>
+</div>
+</div>
+</div></header>
 
-<section class="card">
-<h2>Seu progresso</h2>
+<main>
+<section class="card" id="area-aluno">
+<h2>🎓 Área do aluno</h2>
+<p class="meta" id="area-msg">Entre ou crie sua conta gratuita acima para acompanhar sua jornada. Seu progresso e anotações ficam salvos neste aparelho.</p>
 <div class="progress"><div id="bar"></div></div>
-<p class="meta" id="prog-txt">0 de 12 aulas concluídas neste aparelho.</p>
+<p class="meta" id="prog-txt">0 de 18 aulas concluídas.</p>
+<button class="btn" id="btn-continuar2" type="button">▶ Continuar de onde parei</button>
+<a class="btn sec" href="#mural">💬 Mural dos alunos</a>
+<a class="btn sec" href="feed.xml" target="_blank" rel="noopener">🎧 Podcast (RSS)</a>
+<a class="btn sec" href="https://open.spotify.com/show/4eikCHiPfSt6Y1gK87sIOb" target="_blank" rel="noopener">Ouvir no Spotify</a>
+<div class="grid2">
+<div>
+<h3>📝 Minhas anotações</h3>
+<div id="minhas-notas"><p class="meta">Suas anotações das aulas aparecem aqui.</p></div>
+</div>
+<div>
+<h3>✍️ Meu estudo próprio</h3>
+<p class="meta">Monte seu próprio estudo a partir do que Deus falou com você. Fica salvo neste aparelho.</p>
+<form id="form-proprio">
+<label>Título<input name="titulo" required placeholder="Ex.: O que aprendi sobre reverência"></label>
+<label>Texto<textarea name="texto" required rows="3" placeholder="Escreva seu estudo, versículos e aplicação..."></textarea></label>
+<button class="btn" type="submit">Salvar meu estudo</button>
+</form>
+<div id="meus-estudos"></div>
+</div>
+</div>
 </section>
 
 <div id="aulas"></div>
@@ -74,12 +178,11 @@ a{color:var(--gold)}
 
 <section class="card">
 <h2>Continuação da série</h2>
-<p>Parte 03/08 · <a href="https://www.youtube.com/watch?v=GwCeF4MqgZg" target="_blank" rel="noopener">assistir no YouTube</a><br>
-Parte 04/08 · <a href="https://www.youtube.com/watch?v=bhitnQxld3o" target="_blank" rel="noopener">assistir no YouTube</a><br>
+<p>Parte 04/08 · <a href="https://www.youtube.com/watch?v=bhitnQxld3o" target="_blank" rel="noopener">assistir no YouTube</a><br>
 Parte 05/08 · <a href="https://www.youtube.com/watch?v=WdYECSfwOHQ" target="_blank" rel="noopener">assistir no YouTube</a><br>
 Parte 06/08 · <a href="https://www.youtube.com/watch?v=QRAQJPUE_WI" target="_blank" rel="noopener">assistir no YouTube</a><br>
 Parte 08/08 · <a href="https://www.youtube.com/watch?v=dabVG-p5V5s" target="_blank" rel="noopener">assistir no YouTube</a></p>
-<p class="meta">A parte 07 consta no canal apenas em inglês. Novas aulas deste estudo são publicadas em sequência. Outras séries de John Bevere no canal Irmão-00: A Isca de Satanás, A Recompensa da Honra, Movido pela Eternidade e O Espírito Santo.</p>
+<p class="meta">A parte 07 consta no canal apenas em inglês. Novas aulas deste estudo são publicadas em sequência, uma parte por dia. Outras séries de John Bevere no canal Irmão-00: A Isca de Satanás, A Recompensa da Honra, Movido pela Eternidade e O Espírito Santo.</p>
 </section>
 </main>
 <footer>
@@ -89,20 +192,16 @@ Este estudo é um roteiro de acompanhamento com explicações e bases bíblicas;
 POINT SECURITY · Salinas da Margarida — BA
 </footer>
 <script>
-const AULAS = [{"id": "m1-a1", "modulo": 1, "rotulo": "Corte 1", "titulo": "O temor é a fundação (Isaías 33:5-6)", "video": "CMN0wjgbcxI", "start": 345, "minutagem": "05:45 – 07:10", "explicacao": "Bevere conta que descobriu que o temor do Senhor não é um tema secundário: é a fundação da caminhada com Deus. Isaías diz que o Senhor é a firme fundação nos nossos tempos e que o temor do Senhor é a chave desse tesouro de salvação, sabedoria e conhecimento. Casa grande sem fundação cai na tempestade; casa modesta sobre a rocha permanece.", "baseRef": "Isaías 33:5-6", "baseTexto": "O Senhor é exaltado, pois habita nas alturas; encheu Sião de juízo e de justiça. E haverá estabilidade nos teus tempos, abundância de salvação, sabedoria e conhecimento; o temor do Senhor será o seu tesouro.", "aplicacao": "Antes de pedir mais bênção, pergunte: minha vida está construída sobre o temor do Senhor ou só sobre aparência religiosa?", "reflexao": "O que a tempestade revelou sobre a minha fundação?"}, {"id": "m1-a2", "modulo": 1, "rotulo": "Corte 2", "titulo": "O temor abre a sabedoria (Salmos 111:10; Provérbios 9:10)", "video": "CMN0wjgbcxI", "start": 755, "minutagem": "12:35 – 13:55", "explicacao": "O segundo item do \"tesouro\" de Deus que o temor destranca é a sabedoria. Salmos 111:10 e Provérbios 9:10 dizem a mesma coisa: o temor do Senhor é o **princípio** — a chave, o ponto de partida — da sabedoria. Quem não teme a Deus pode até ter inteligência, mas a sabedoria dele é terrena, como Tiago alerta.", "baseRef": "Provérbios 9:10", "baseTexto": "O temor do Senhor é o princípio da sabedoria, e o conhecimento do Santo é o entendimento.", "aplicacao": "Decisão difícil? Comece perguntando o que honra a Deus, não só o que parece vantagem.", "reflexao": "Minhas decisões recentes nasceram do temor ou da pressa?"}, {"id": "m1-a3", "modulo": 1, "rotulo": "Corte 3", "titulo": "O temor abre o conhecimento de Deus (Provérbios 1:7; 2:5)", "video": "CMN0wjgbcxI", "start": 840, "minutagem": "14:00 – 15:10", "explicacao": "O terceiro item é o conhecimento — não conhecimento científico ou de negócios, mas o **conhecimento de Deus**: conhecer a Deus intimamente e passar a ver as coisas como Ele vê, a mente de Cristo. Provérbios 2:5 promete que quem entende o temor do Senhor encontra esse conhecimento.", "baseRef": "Provérbios 2:5", "baseTexto": "Então entenderás o temor do Senhor e acharás o conhecimento de Deus.", "aplicacao": "Intimidade com Deus não nasce de informação sobre Deus, nasce de reverência a Deus.", "reflexao": "Eu conheço Deus de ouvir falar ou de andar com Ele?"}, {"id": "m1-a4", "modulo": 1, "rotulo": "Corte 4", "titulo": "Não é só Velho Testamento: Jesus e Pedro ensinaram (Lucas 12:4-5; 1 Pedro 2:17)", "video": "CMN0wjgbcxI", "start": 972, "minutagem": "16:12 – 18:15", "explicacao": "Um pastor corrigiu Bevere dizendo que temor era coisa do Velho Testamento. Ele foi à Bíblia e achou Jesus mandando temer a Deus (Lucas 12:4-5) e Pedro escrevendo aos crentes: \"temei a Deus, honrai o rei\" (1 Pedro 2:17). Temor, amor e honra andam juntos: não dá para amar de verdade quem a gente não conhece, e o temor é o princípio de conhecer a Deus intimamente.", "baseRef": "Lucas 12:4-5", "baseTexto": "Digo-vos, amigos meus: não temais os que matam o corpo e depois disso nada mais podem fazer. Mas eu vos mostrarei a quem deveis temer: temei aquele que, depois de matar, tem poder para lançar no inferno; sim, vos digo, a esse temei.", "aplicacao": "Temor do Senhor não é religião antiga; é ensino de Jesus para os discípulos de hoje.", "reflexao": "Eu trato Deus com a reverência que Jesus ensinou?"}, {"id": "m1-a5", "modulo": 1, "rotulo": "Corte 5", "titulo": "O que o temor realmente é: reverência e tremor santo (Filipenses 2:12; Hebreus 12:28)", "video": "CMN0wjgbcxI", "start": 1401, "minutagem": "23:21 – 25:06", "explicacao": "A palavra grega é *phobos*: reverência e respeito, sim, mas com um elemento a mais — tremor santo diante da majestade de Deus. Paulo manda desenvolver a salvação \"com temor e tremor\" (Filipenses 2:12) e Hebreus manda servir a Deus \"com reverência e temor santo\" (Hebreus 12:28). Não é pavor de castigo; é o peso santo de quem sabe diante de quem está.", "baseRef": "Hebreus 12:28", "baseTexto": "Por isso, recebendo um reino que não pode ser abalado, retenhamos a graça, pela qual sirvamos a Deus agradavelmente, com reverência e temor santo.", "aplicacao": "Sirva a Deus com alegria, mas nunca com leviandade.", "reflexao": "Minha adoração tem reverência ou só costume?"}, {"id": "m1-a6", "modulo": 1, "rotulo": "Fechamento", "titulo": "A boa vida começa no temor (Salmos 111:10)", "video": "CMN0wjgbcxI", "start": 1923, "minutagem": "32:03 – 32:19", "explicacao": "Bevere fecha a primeira sessão com a frase que resume a série: a boa vida começa no temor a Deus. Quer a boa vida? Abrace o temor do Senhor.", "baseRef": "", "baseTexto": "", "aplicacao": "Leia Salmos 111 inteiro, Provérbios 1 e 2, e anote uma decisão prática que você vai tomar por temor a Deus.", "reflexao": "O que você entendeu que o temor do Senhor é — e o que ele não é?"}, {"id": "m2-a1", "modulo": 2, "rotulo": "Corte 1", "titulo": "Presença sem honra: o culto no Brasil (Levítico 10:3)", "video": "ImSBtpnUcHk", "start": 270, "minutagem": "04:30 – 06:10", "explicacao": "Bevere conta a primeira vez que pregou no Brasil: auditório lotado, mas gente entrando e saindo, sussurrando, mexendo nas bolsas durante o culto — a presença de Deus não era honrada. Ele confrontou a igreja: se Pelé entrasse ali, todos parariam; o Espírito Santo recebia menos respeito que um jogador de futebol. Deus decretou em Levítico 10:3 que será santificado nos que se aproximam dEle. Sem temor reverente, a presença de Deus não se manifesta — Jesus ensinou os discípulos a orar começando por \"santificado seja o teu nome\".", "baseRef": "Levítico 10:3", "baseTexto": "Então disse Moisés a Arão: Isto é o que o Senhor falou, dizendo: Serei santificado naqueles que se chegarem a mim, e serei glorificado diante de todo o povo.", "aplicacao": "Como você entra na presença de Deus: com reverência ou com distração? Honra-se a presença antes de senti-la.", "reflexao": "Meu comportamento no culto e na oração honra quem Deus é?"}, {"id": "m2-a2", "modulo": 2, "rotulo": "Corte 2", "titulo": "Seu temor é limitado pela sua visão de Deus (Salmos 89:6-7)", "video": "ImSBtpnUcHk", "start": 691, "minutagem": "11:31 – 13:35", "explicacao": "Depois do arrependimento daquela igreja, a presença de Deus se manifestou de forma tão forte que, na manhã seguinte, era fácil perceber Deus no ambiente. Bevere perguntou o porquê, e a resposta está em Salmos 89:6-7: não há ninguém como Deus, temido na assembleia dos santos. A frase central da sessão: **o seu temor do Senhor é limitado pelo seu entendimento da grandeza de Deus**. Como no Parque dos Dinossauros: ninguém teme o dinossauro da tela; o temor aparece quando a grandeza se torna real diante dos olhos.", "baseRef": "Salmos 89:6-7", "baseTexto": "Pois quem no céu se pode igualar ao Senhor? Quem entre os filhos dos poderosos pode ser semelhante ao Senhor? Deus é muito tremendo na assembleia dos santos, e para ser reverenciado por todos os que o cercam.", "aplicacao": "Temor fraco geralmente é visão pequena de Deus. Alimente a visão antes de cobrar o sentimento.", "reflexao": "O Deus que eu imagino é grande o bastante para ser temido?"}, {"id": "m2-a3", "modulo": 2, "rotulo": "Corte 3", "titulo": "Moisés pediu para ver a glória (Êxodo 33:18; Salmos 145:3)", "video": "ImSBtpnUcHk", "start": 810, "minutagem": "13:30 – 15:10", "explicacao": "Moisés viu pragas, mar se abrir e maná cair, mas não se contentou: \"mostra-me a tua glória\" (Êxodo 33:18). Ele sabia que conhecer a grandeza de Deus mantém o homem no lugar de temor reverente. Por isso o salmista manda cantar louvores **com entendimento** (Salmos 47:7): entender a grandeza dEle. E Salmos 145:3 resume: grande é o Senhor, muito digno de ser louvado, e a Sua grandeza é insondável — não cabe na nossa mente, mas deve ser contemplada.", "baseRef": "Êxodo 33:18", "baseTexto": "Então ele disse: Rogo-te que me mostres a tua glória.", "aplicacao": "Não se contente com o que Deus faz; peça para conhecer quem Ele é.", "reflexao": "Eu busco as bênçãos de Deus ou o Deus das bênçãos?"}, {"id": "m2-a4", "modulo": 2, "rotulo": "Corte 4", "titulo": "Quem vê Deus de perto cai aos Seus pés (Jó 42:5-6; Isaías 6:5; Apocalipse 1:17)", "video": "ImSBtpnUcHk", "start": 986, "minutagem": "16:26 – 18:45", "explicacao": "Jó era o homem mais piedoso da sua geração, mas quando Deus lhe apareceu no redemoinho, ele disse: \"eu te conhecia só de ouvir, mas agora os meus olhos te veem; por isso me abomino e me arrependo no pó e na cinza\" (Jó 42:5-6). Isaías pregava santidade e denunciava o pecado dos outros, mas ao ver o Senhor no trono gritou \"ai de mim\" (Isaías 6:5). João, o discípulo que recostava a cabeça no peito de Jesus, ao vê-Lo em glória em Patmos caiu como morto aos Seus pés (Apocalipse 1:17). Intimidade não elimina reverência: quem vê a grandeza, se prostra.", "baseRef": "Jó 42:5-6", "baseTexto": "Com o ouvir dos meus ouvidos ouvi, mas agora te veem os meus olhos. Por isso me abomino e me arrependo no pó e na cinza.", "aplicacao": "Arrependimento profundo nasce de ver Deus, não só de ouvir falar dEle.", "reflexao": "Minha intimidade com Deus ainda tem reverência, ou virou familiaridade sem temor?"}, {"id": "m2-a5", "modulo": 2, "rotulo": "Corte 5", "titulo": "Dois caminhos para contemplar a glória (2 Coríntios 4:6; Salmos 19:1-2)", "video": "ImSBtpnUcHk", "start": 1257, "minutagem": "20:57 – 22:30", "explicacao": "A Bíblia mostra duas formas de conhecer a glória de Deus. Primeira: **no espírito** — Deus fez resplandecer a luz nos nossos corações para conhecermos a Sua glória na face de Cristo (2 Coríntios 4:6). Segunda:", "baseRef": "Salmos 19:1-2", "baseTexto": "Os céus declaram a glória de Deus e o firmamento anuncia a obra das suas mãos. Um dia faz declaração a outro dia, e uma noite mostra sabedoria a outra noite.", "aplicacao": "Olhe para o céu, para o mar e para a criação como quem lê uma declaração da grandeza de Deus — e responda com reverência.", "reflexao": "A criação me leva a adorar o Criador ou só a admirar a obra?"}, {"id": "m2-a6", "modulo": 2, "rotulo": "Fechamento", "titulo": "Quem é o homem, para que te lembres dele? (Salmos 8:3-4)", "video": "ImSBtpnUcHk", "start": 1903, "minutagem": "31:43 – 33:09", "explicacao": "Depois de mostrar a imensidão do universo, Bevere fecha com a pergunta do salmista: diante de céus, lua e estrelas, \"que é o homem, para que te lembres dele?\" (Salmos 8:3-4). O Deus imenso se importa com o homem pequenino — é por isso que a Bíblia manda temê-Lo e honrá-Lo. Temor e gratidão andam juntos: Ele é grande demais para ser tratado com leviandade, e bom demais para ser ignorado.", "baseRef": "Salmos 8:3-4", "baseTexto": "Quando vejo os teus céus, obra dos teus dedos, a lua e as estrelas que preparaste; que é o homem mortal para que te lembres dele? E o filho do homem, para que o visites?", "aplicacao": "Leia Salmos 8, 19, 89 e 145. Separe um momento para contemplar a criação (céu, mar, natureza) e orar reconhecendo a grandeza de Deus antes de apresentar pedidos.", "reflexao": "O que mudou na sua visão de Deus depois desta sessão — e o que isso muda no seu temor?"}];
+const AULAS = [{"id": "m1-a1", "modulo": 1, "rotulo": "Corte 1", "titulo": "O temor é a fundação (Isaías 33:5-6)", "video": "CMN0wjgbcxI", "start": 345, "minutagem": "05:45 – 07:10", "explicacao": "Bevere conta que descobriu que o temor do Senhor não é um tema secundário: é a fundação da caminhada com Deus. Isaías diz que o Senhor é a firme fundação nos nossos tempos e que o temor do Senhor é a chave desse tesouro de salvação, sabedoria e conhecimento. Casa grande sem fundação cai na tempestade; casa modesta sobre a rocha permanece.", "baseRef": "Isaías 33:5-6", "baseTexto": "O Senhor é exaltado, pois habita nas alturas; encheu Sião de juízo e de justiça. E haverá estabilidade nos teus tempos, abundância de salvação, sabedoria e conhecimento; o temor do Senhor será o seu tesouro.", "aplicacao": "Antes de pedir mais bênção, pergunte: minha vida está construída sobre o temor do Senhor ou só sobre aparência religiosa?", "reflexao": "O que a tempestade revelou sobre a minha fundação?"}, {"id": "m1-a2", "modulo": 1, "rotulo": "Corte 2", "titulo": "O temor abre a sabedoria (Salmos 111:10; Provérbios 9:10)", "video": "CMN0wjgbcxI", "start": 755, "minutagem": "12:35 – 13:55", "explicacao": "O segundo item do \"tesouro\" de Deus que o temor destranca é a sabedoria. Salmos 111:10 e Provérbios 9:10 dizem a mesma coisa: o temor do Senhor é o **princípio** — a chave, o ponto de partida — da sabedoria. Quem não teme a Deus pode até ter inteligência, mas a sabedoria dele é terrena, como Tiago alerta.", "baseRef": "Provérbios 9:10", "baseTexto": "O temor do Senhor é o princípio da sabedoria, e o conhecimento do Santo é o entendimento.", "aplicacao": "Decisão difícil? Comece perguntando o que honra a Deus, não só o que parece vantagem.", "reflexao": "Minhas decisões recentes nasceram do temor ou da pressa?"}, {"id": "m1-a3", "modulo": 1, "rotulo": "Corte 3", "titulo": "O temor abre o conhecimento de Deus (Provérbios 1:7; 2:5)", "video": "CMN0wjgbcxI", "start": 840, "minutagem": "14:00 – 15:10", "explicacao": "O terceiro item é o conhecimento — não conhecimento científico ou de negócios, mas o **conhecimento de Deus**: conhecer a Deus intimamente e passar a ver as coisas como Ele vê, a mente de Cristo. Provérbios 2:5 promete que quem entende o temor do Senhor encontra esse conhecimento.", "baseRef": "Provérbios 2:5", "baseTexto": "Então entenderás o temor do Senhor e acharás o conhecimento de Deus.", "aplicacao": "Intimidade com Deus não nasce de informação sobre Deus, nasce de reverência a Deus.", "reflexao": "Eu conheço Deus de ouvir falar ou de andar com Ele?"}, {"id": "m1-a4", "modulo": 1, "rotulo": "Corte 4", "titulo": "Não é só Velho Testamento: Jesus e Pedro ensinaram (Lucas 12:4-5; 1 Pedro 2:17)", "video": "CMN0wjgbcxI", "start": 972, "minutagem": "16:12 – 18:15", "explicacao": "Um pastor corrigiu Bevere dizendo que temor era coisa do Velho Testamento. Ele foi à Bíblia e achou Jesus mandando temer a Deus (Lucas 12:4-5) e Pedro escrevendo aos crentes: \"temei a Deus, honrai o rei\" (1 Pedro 2:17). Temor, amor e honra andam juntos: não dá para amar de verdade quem a gente não conhece, e o temor é o princípio de conhecer a Deus intimamente.", "baseRef": "Lucas 12:4-5", "baseTexto": "Digo-vos, amigos meus: não temais os que matam o corpo e depois disso nada mais podem fazer. Mas eu vos mostrarei a quem deveis temer: temei aquele que, depois de matar, tem poder para lançar no inferno; sim, vos digo, a esse temei.", "aplicacao": "Temor do Senhor não é religião antiga; é ensino de Jesus para os discípulos de hoje.", "reflexao": "Eu trato Deus com a reverência que Jesus ensinou?"}, {"id": "m1-a5", "modulo": 1, "rotulo": "Corte 5", "titulo": "O que o temor realmente é: reverência e tremor santo (Filipenses 2:12; Hebreus 12:28)", "video": "CMN0wjgbcxI", "start": 1401, "minutagem": "23:21 – 25:06", "explicacao": "A palavra grega é *phobos*: reverência e respeito, sim, mas com um elemento a mais — tremor santo diante da majestade de Deus. Paulo manda desenvolver a salvação \"com temor e tremor\" (Filipenses 2:12) e Hebreus manda servir a Deus \"com reverência e temor santo\" (Hebreus 12:28). Não é pavor de castigo; é o peso santo de quem sabe diante de quem está.", "baseRef": "Hebreus 12:28", "baseTexto": "Por isso, recebendo um reino que não pode ser abalado, retenhamos a graça, pela qual sirvamos a Deus agradavelmente, com reverência e temor santo.", "aplicacao": "Sirva a Deus com alegria, mas nunca com leviandade.", "reflexao": "Minha adoração tem reverência ou só costume?"}, {"id": "m1-a6", "modulo": 1, "rotulo": "Fechamento", "titulo": "A boa vida começa no temor (Salmos 111:10)", "video": "CMN0wjgbcxI", "start": 1923, "minutagem": "32:03 – 32:19", "explicacao": "Bevere fecha a primeira sessão com a frase que resume a série: a boa vida começa no temor a Deus. Quer a boa vida? Abrace o temor do Senhor.", "baseRef": "", "baseTexto": "", "aplicacao": "Leia Salmos 111 inteiro, Provérbios 1 e 2, e anote uma decisão prática que você vai tomar por temor a Deus.", "reflexao": "O que você entendeu que o temor do Senhor é — e o que ele não é?"}, {"id": "m2-a1", "modulo": 2, "rotulo": "Corte 1", "titulo": "Presença sem honra: o culto no Brasil (Levítico 10:3)", "video": "ImSBtpnUcHk", "start": 270, "minutagem": "04:30 – 06:10", "explicacao": "Bevere conta a primeira vez que pregou no Brasil: auditório lotado, mas gente entrando e saindo, sussurrando, mexendo nas bolsas durante o culto — a presença de Deus não era honrada. Ele confrontou a igreja: se Pelé entrasse ali, todos parariam; o Espírito Santo recebia menos respeito que um jogador de futebol. Deus decretou em Levítico 10:3 que será santificado nos que se aproximam dEle. Sem temor reverente, a presença de Deus não se manifesta — Jesus ensinou os discípulos a orar começando por \"santificado seja o teu nome\".", "baseRef": "Levítico 10:3", "baseTexto": "Então disse Moisés a Arão: Isto é o que o Senhor falou, dizendo: Serei santificado naqueles que se chegarem a mim, e serei glorificado diante de todo o povo.", "aplicacao": "Como você entra na presença de Deus: com reverência ou com distração? Honra-se a presença antes de senti-la.", "reflexao": "Meu comportamento no culto e na oração honra quem Deus é?"}, {"id": "m2-a2", "modulo": 2, "rotulo": "Corte 2", "titulo": "Seu temor é limitado pela sua visão de Deus (Salmos 89:6-7)", "video": "ImSBtpnUcHk", "start": 691, "minutagem": "11:31 – 13:35", "explicacao": "Depois do arrependimento daquela igreja, a presença de Deus se manifestou de forma tão forte que, na manhã seguinte, era fácil perceber Deus no ambiente. Bevere perguntou o porquê, e a resposta está em Salmos 89:6-7: não há ninguém como Deus, temido na assembleia dos santos. A frase central da sessão: **o seu temor do Senhor é limitado pelo seu entendimento da grandeza de Deus**. Como no Parque dos Dinossauros: ninguém teme o dinossauro da tela; o temor aparece quando a grandeza se torna real diante dos olhos.", "baseRef": "Salmos 89:6-7", "baseTexto": "Pois quem no céu se pode igualar ao Senhor? Quem entre os filhos dos poderosos pode ser semelhante ao Senhor? Deus é muito tremendo na assembleia dos santos, e para ser reverenciado por todos os que o cercam.", "aplicacao": "Temor fraco geralmente é visão pequena de Deus. Alimente a visão antes de cobrar o sentimento.", "reflexao": "O Deus que eu imagino é grande o bastante para ser temido?"}, {"id": "m2-a3", "modulo": 2, "rotulo": "Corte 3", "titulo": "Moisés pediu para ver a glória (Êxodo 33:18; Salmos 145:3)", "video": "ImSBtpnUcHk", "start": 810, "minutagem": "13:30 – 15:10", "explicacao": "Moisés viu pragas, mar se abrir e maná cair, mas não se contentou: \"mostra-me a tua glória\" (Êxodo 33:18). Ele sabia que conhecer a grandeza de Deus mantém o homem no lugar de temor reverente. Por isso o salmista manda cantar louvores **com entendimento** (Salmos 47:7): entender a grandeza dEle. E Salmos 145:3 resume: grande é o Senhor, muito digno de ser louvado, e a Sua grandeza é insondável — não cabe na nossa mente, mas deve ser contemplada.", "baseRef": "Êxodo 33:18", "baseTexto": "Então ele disse: Rogo-te que me mostres a tua glória.", "aplicacao": "Não se contente com o que Deus faz; peça para conhecer quem Ele é.", "reflexao": "Eu busco as bênçãos de Deus ou o Deus das bênçãos?"}, {"id": "m2-a4", "modulo": 2, "rotulo": "Corte 4", "titulo": "Quem vê Deus de perto cai aos Seus pés (Jó 42:5-6; Isaías 6:5; Apocalipse 1:17)", "video": "ImSBtpnUcHk", "start": 986, "minutagem": "16:26 – 18:45", "explicacao": "Jó era o homem mais piedoso da sua geração, mas quando Deus lhe apareceu no redemoinho, ele disse: \"eu te conhecia só de ouvir, mas agora os meus olhos te veem; por isso me abomino e me arrependo no pó e na cinza\" (Jó 42:5-6). Isaías pregava santidade e denunciava o pecado dos outros, mas ao ver o Senhor no trono gritou \"ai de mim\" (Isaías 6:5). João, o discípulo que recostava a cabeça no peito de Jesus, ao vê-Lo em glória em Patmos caiu como morto aos Seus pés (Apocalipse 1:17). Intimidade não elimina reverência: quem vê a grandeza, se prostra.", "baseRef": "Jó 42:5-6", "baseTexto": "Com o ouvir dos meus ouvidos ouvi, mas agora te veem os meus olhos. Por isso me abomino e me arrependo no pó e na cinza.", "aplicacao": "Arrependimento profundo nasce de ver Deus, não só de ouvir falar dEle.", "reflexao": "Minha intimidade com Deus ainda tem reverência, ou virou familiaridade sem temor?"}, {"id": "m2-a5", "modulo": 2, "rotulo": "Corte 5", "titulo": "Dois caminhos para contemplar a glória (2 Coríntios 4:6; Salmos 19:1-2)", "video": "ImSBtpnUcHk", "start": 1257, "minutagem": "20:57 – 22:30", "explicacao": "A Bíblia mostra duas formas de conhecer a glória de Deus. Primeira: **no espírito** — Deus fez resplandecer a luz nos nossos corações para conhecermos a Sua glória na face de Cristo (2 Coríntios 4:6). Segunda:", "baseRef": "Salmos 19:1-2", "baseTexto": "Os céus declaram a glória de Deus e o firmamento anuncia a obra das suas mãos. Um dia faz declaração a outro dia, e uma noite mostra sabedoria a outra noite.", "aplicacao": "Olhe para o céu, para o mar e para a criação como quem lê uma declaração da grandeza de Deus — e responda com reverência.", "reflexao": "A criação me leva a adorar o Criador ou só a admirar a obra?"}, {"id": "m2-a6", "modulo": 2, "rotulo": "Fechamento", "titulo": "Quem é o homem, para que te lembres dele? (Salmos 8:3-4)", "video": "ImSBtpnUcHk", "start": 1903, "minutagem": "31:43 – 33:09", "explicacao": "Depois de mostrar a imensidão do universo, Bevere fecha com a pergunta do salmista: diante de céus, lua e estrelas, \"que é o homem, para que te lembres dele?\" (Salmos 8:3-4). O Deus imenso se importa com o homem pequenino — é por isso que a Bíblia manda temê-Lo e honrá-Lo. Temor e gratidão andam juntos: Ele é grande demais para ser tratado com leviandade, e bom demais para ser ignorado.", "baseRef": "Salmos 8:3-4", "baseTexto": "Quando vejo os teus céus, obra dos teus dedos, a lua e as estrelas que preparaste; que é o homem mortal para que te lembres dele? E o filho do homem, para que o visites?", "aplicacao": "Leia Salmos 8, 19, 89 e 145. Separe um momento para contemplar a criação (céu, mar, natureza) e orar reconhecendo a grandeza de Deus antes de apresentar pedidos.", "reflexao": "O que mudou na sua visão de Deus depois desta sessão — e o que isso muda no seu temor?"}, {"id": "m3-a1", "modulo": 3, "rotulo": "Corte 1", "titulo": "O Rei que veio sem comitiva e não foi reconhecido (João 1:10-11)", "video": "GwCeF4MqgZg", "start": 92, "minutagem": "01:32 – 05:00", "explicacao": "Bevere imagina o homem mais importante da maior nação do mundo — cientista, projetista, atleta e governante — visitando uma nação menor, que ele mesmo beneficiou, mas vestido como homem comum, sem comitiva nem vestes reais. Seria tratado como qualquer um, talvez até com rudeza. Foi o que aconteceu com Jesus: o mundo foi feito por Ele, mas o mundo não O conheceu; veio para os seus, e os seus não O receberam (João 1:10-11). Quem não reconhece quem Deus é, não O honra como Deus merece.", "baseRef": "João 1:10-11", "baseTexto": "Estava no mundo, e o mundo foi feito por ele, e o mundo não o conheceu. Veio para o que era seu, e os seus não o receberam.", "aplicacao": "A falta de honra a Deus começa na falta de reconhecimento de quem Ele é. Antes de pedir, reconheça.", "reflexao": "Eu trato Jesus como Rei ou como um visitante comum na minha rotina?"}, {"id": "m3-a2", "modulo": 3, "rotulo": "Corte 2", "titulo": "Temor ensinado por mandamentos de homens (Isaías 29:13)", "video": "GwCeF4MqgZg", "start": 300, "minutagem": "05:00 – 08:00", "explicacao": "Deus deu a razão pela boca de Isaías: o povo O honrava com os lábios, mas o coração estava longe, e o temor era só mandamento de homens aprendido por repetição, sem consideração pelo significado (Isaías 29:13). Eles reduziram a grandeza do Senhor ao nível do homem e serviam a um Deus feito à imagem deles. Foi a mesma rota de Adão, que ouviu a serpente dizer \"vocês serão como Deus\" (Gênesis 3:5), e de Lúcifer, que quis ser como o Altíssimo. A frase central: **a raiz de toda desobediência e de todo pecado é a falta do temor do Senhor**.", "baseRef": "Isaías 29:13", "baseTexto": "Pois que este povo se aproxima de mim, e com a sua boca e com os seus lábios me honra, mas o seu coração se afasta para longe de mim, e o seu temor para comigo consiste só em mandamentos de homens, em que foi instruído.", "aplicacao": "Religião de repetição, sem coração, encolhe Deus. Temor verdadeiro nasce de conhecer quem Ele é, não de decorar regras de homens.", "reflexao": "Meu temor a Deus é de coração ou só de costume aprendido?"}, {"id": "m3-a3", "modulo": 3, "rotulo": "Corte 3", "titulo": "\"Não temais\": medo de Deus x temor do Senhor (Êxodo 20:20)", "video": "GwCeF4MqgZg", "start": 540, "minutagem": "09:00 – 11:30", "explicacao": "Moisés teve um vislumbre da grandeza de Deus na sarça ardente e nunca quis voltar ao Egito. Por isso conduziu o povo ao monte: Deus queria revelar a Sua glória antes de entregar a promessa — promessa sem o Deus da promessa vira idolatria. Quando Deus desceu ao monte, o povo fugiu de medo, e Moisés disse: \"Não temais; porque Deus veio para vos provar e para que o seu temor esteja diante de vós, a fim de que não pequeis\" (Êxodo 20:20). Medo de Deus afasta e foge; o temor do Senhor aproxima e guarda do pecado. Quem teme a Deus ama estar perto dEle — e é liberto do medo dos homens.", "baseRef": "Êxodo 20:20", "baseTexto": "E disse Moisés ao povo: Não temais; porque Deus veio para vos provar e para que o seu temor esteja diante de vós, a fim de que não pequeis.", "aplicacao": "Não fuja de Deus como quem tem pavor; aproxime-se com reverência. O temor santo é proteção contra o pecado.", "reflexao": "Diante da glória de Deus, eu fujo ou me aproximo com reverência?"}, {"id": "m3-a4", "modulo": 3, "rotulo": "Corte 4", "titulo": "O bezerro de ouro: glória reduzida a imagem familiar (Êxodo 32:4-5; Romanos 1:23)", "video": "GwCeF4MqgZg", "start": 720, "minutagem": "12:00 – 19:52", "explicacao": "Enquanto Moisés estava no monte, Arão fez o bezerro de ouro e o povo declarou: \"Este é o teu Deus, ó Israel, que te tirou da terra do Egito\" (Êxodo 32:4); Arão ainda anunciou \"festa ao Senhor\" (Êxodo 32:5). Eles não negaram que o Senhor os libertou — reduziram a imagem dEle a algo familiar da sociedade onde viveram por séculos. Paulo diz que o mesmo acontece hoje: mudaram a glória do Deus incorruptível em semelhança da imagem de homem corruptível (Romanos 1:23). Hoje não adoramos bezerro; reduzimos Deus à nossa imagem — um \"amigo\" que só entende, nunca corrige e dá tudo o que queremos. Jesus chamou os discípulos de amigos com uma condição: \"se fizerdes o que eu vos mando\" (João 15:14).", "baseRef": "Romanos 1:23", "baseTexto": "E mudaram a glória do Deus incorruptível em semelhança da imagem de homem corruptível, e de aves, e de quadrúpedes, e de répteis.", "aplicacao": "Cuidado com o Deus feito sob medida para o nosso conforto. Ele é amigo de quem O obedece e treme diante da Sua palavra.", "reflexao": "O Deus que eu sirvo é o Deus da Bíblia ou um Deus feito à minha imagem?"}, {"id": "m3-a5", "modulo": 3, "rotulo": "Corte 5", "titulo": "Primeira forma de reduzir Deus: agir como se Ele não visse (Ezequiel 8:12; Hebreus 4:13)", "video": "GwCeF4MqgZg", "start": 1192, "minutagem": "19:52 – 29:57", "explicacao": "A primeira forma de reduzir Deus ao nosso nível é agir como se Ele não visse nossas ações, palavras e atitudes. Os líderes de Israel diziam no coração: \"O Senhor não nos vê\" (Ezequiel 8:12) — como escondemos intenções de homens, acharam que podiam esconder de Deus. Mas Hebreus 4:13 diz que nada está encoberto diante dEle: tudo está nu e patente aos Seus olhos. Jesus advertiu que ninguém esconde o verdadeiro eu para sempre (Lucas 12:2-5). E Paulo lembra que todos compareceremos diante do tribunal de Cristo (2 Coríntios 5:10) — por isso, conhecendo o temor do Senhor, o alvo é agradá-Lo (2 Coríntios 5:9,11). Quem teme a Deus não precisa de máscara: leva o que está errado a Ele e deixa a graça corrigir.", "baseRef": "Hebreus 4:13", "baseTexto": "E não há criatura alguma encoberta diante dele; antes, todas as coisas estão nuas e patentes aos olhos daquele com quem temos de tratar.", "aplicacao": "Viva consciente de que Deus vê tudo — motivos, intenções, palavras e atos. Isso guarda a boca, os olhos e as escolhas.", "reflexao": "Se eu cresse de verdade que nada se esconde de Deus, o que mudaria hoje nas minhas palavras e atitudes?"}, {"id": "m3-a6", "modulo": 3, "rotulo": "Fechamento", "titulo": "Segunda forma: presumir que Deus é como nós (Salmos 50:16-22)", "video": "GwCeF4MqgZg", "start": 1797, "minutagem": "29:57 – 34:04", "explicacao": "A segunda forma é presumir que Deus é semelhante a nós: \"Deus é meu amigo, Ele entende meu coração\" — usado como justificativa para desobedecer. No Salmo 50, Deus confronta quem cita Suas leis como se fossem grandes amigos, mas recusa correção e trata Suas palavras como lixo. E revela o engano: \"Estas coisas tens feito, e eu me calei; pensavas que eu era tal como tu\" (Salmos 50:21). O silêncio de Deus não é aprovação. As únicas pessoas que Deus chama de amigas são as que tremem diante da Sua palavra e obedecem rápido, custe o que custar. Deseje o temor do Senhor: foi o deleite de Jesus, que seja também o seu.", "baseRef": "Salmos 50:21", "baseTexto": "Estas coisas tens feito, e eu me calei; pensavas que eu era tal como tu; mas eu te arguirei, e as porei por ordem diante dos teus olhos.", "aplicacao": "Leia João 1, Êxodo 20 e 32, Romanos 1 e Salmos 50. Examine onde você pode ter reduzido Deus à sua imagem — agindo como se Ele não visse, ou presumindo que Ele é como você — e arrependa-se com reverência.", "reflexao": "Em qual das duas formas você mais corre risco de reduzir a glória de Deus — e o que vai mudar nesta semana?"}];
 const SB = "https://xdeixtiierhceficmqmq.supabase.co";
 const ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhkZWl4dGlpZXJoY2VmaWNtcW1xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg3Nzg2MTcsImV4cCI6MjExNDM1NDYxN30.NKWmaUzukGY-QA6eAynvAZqC1OhA27ZC-uL3LEWJWq8";
 const H = {apikey: ANON, Authorization: "Bearer " + ANON, "Content-Type": "application/json"};
 const esc = s => (s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const done = JSON.parse(localStorage.getItem("estudo-done") || "{}");
 const notes = JSON.parse(localStorage.getItem("estudo-notes") || "{}");
-const aluno = JSON.parse(localStorage.getItem("estudo-aluno") || "null");
+let aluno = JSON.parse(localStorage.getItem("estudo-aluno") || "null");
+const MODULOS = {1:"Módulo 1 — A fundação da vida com Deus",2:"Módulo 2 — Um vislumbre da Sua grandeza",3:"Módulo 3 — A glória de Deus"};
 
-function progress(){
-  const n = AULAS.filter(a => done[a.id]).length;
-  document.getElementById("bar").style.width = (n/AULAS.length*100) + "%";
-  document.getElementById("prog-txt").textContent = n + " de " + AULAS.length + " aulas concluídas neste aparelho.";
-}
 async function sbInsert(table, row){
   const r = await fetch(SB + "/rest/v1/" + table, {method:"POST", headers:{...H, Prefer:"return=minimal"}, body: JSON.stringify(row)});
   if(!r.ok) throw new Error(await r.text());
@@ -114,25 +213,113 @@ async function loadComments(aula, el){
     el.innerHTML = rows.length ? rows.map(c =>
       '<div class="coment"><b>' + esc(c.nome) + '</b> <span class="meta">' +
       new Date(c.created_at).toLocaleDateString("pt-BR") + '</span><br>' + esc(c.texto) + '</div>').join("")
-      : '<p class="meta">Ainda sem comentários nesta aula. Seja o primeiro a compartilhar.</p>';
+      : '<p class="meta">Ainda sem comentários aqui. Seja o primeiro a compartilhar.</p>';
   }catch(e){ el.innerHTML = '<p class="meta">Comentários indisponíveis no momento.</p>'; }
 }
+function progress(){
+  const n = AULAS.filter(a => done[a.id]).length;
+  const pct = Math.round(n/AULAS.length*100);
+  document.getElementById("bar").style.width = pct + "%";
+  document.getElementById("bar-hero").style.width = pct + "%";
+  document.getElementById("prog-txt").textContent = n + " de " + AULAS.length + " aulas concluídas neste aparelho (" + pct + "%).";
+  document.getElementById("stat-feitas").textContent = n;
+  document.getElementById("stat-faltam").textContent = AULAS.length - n;
+  document.getElementById("stat-pct").textContent = pct + "%";
+  const notas = AULAS.filter(a => (notes[a.id]||"").trim());
+  document.getElementById("minhas-notas").innerHTML = notas.length
+    ? notas.map(a => '<div class="note-item"><a href="#' + a.id + '"><b>' + esc(a.titulo) + '</b></a><br>' + esc(notes[a.id]) + '</div>').join("")
+    : '<p class="meta">Suas anotações das aulas aparecem aqui.</p>';
+}
+function continuar(){
+  const prox = AULAS.find(a => !done[a.id]);
+  if(!prox){ document.getElementById("area-msg").innerHTML = '<span class="ok">🏆 Parabéns! Você concluiu todas as ' + AULAS.length + ' aulas publicadas. A próxima parte sai em sequência.</span>'; document.getElementById("area-aluno").scrollIntoView({behavior:"smooth"}); return; }
+  const el = document.getElementById(prox.id);
+  el.scrollIntoView({behavior:"smooth", block:"start"});
+  el.classList.add("highlight"); setTimeout(() => el.classList.remove("highlight"), 2600);
+}
+function renderAluno(){
+  const logado = !!aluno;
+  document.getElementById("auth-box").hidden = logado;
+  document.getElementById("aluno-box").hidden = !logado;
+  document.getElementById("nav-entrar").textContent = logado ? "Olá, " + aluno.nome.split(" ")[0] : "Entrar";
+  if(logado){
+    document.getElementById("aluno-inicial").textContent = aluno.nome.trim().charAt(0).toUpperCase();
+    document.getElementById("aluno-nome").textContent = aluno.nome;
+    document.getElementById("aluno-contato").textContent = aluno.contato;
+    document.getElementById("area-msg").innerHTML = 'Olá, <b>' + esc(aluno.nome.split(" ")[0]) + '</b>! Continue sua jornada de onde parou.';
+    document.querySelectorAll('input[name="nome"]').forEach(i => { if(!i.value) i.value = aluno.nome; });
+  }
+  progress();
+}
+const tabE = document.getElementById("tab-entrar"), tabC = document.getElementById("tab-criar");
+function setTab(criar){
+  tabE.classList.toggle("on", !criar); tabC.classList.toggle("on", criar);
+  document.getElementById("form-entrar").hidden = criar;
+  document.getElementById("form-criar").hidden = !criar;
+}
+tabE.onclick = () => setTab(false); tabC.onclick = () => setTab(true);
+document.getElementById("form-entrar").onsubmit = e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  aluno = {nome: f.get("nome").trim(), contato: f.get("contato").trim()};
+  localStorage.setItem("estudo-aluno", JSON.stringify(aluno));
+  renderAluno(); document.getElementById("area-aluno").scrollIntoView({behavior:"smooth"});
+};
+document.getElementById("form-criar").onsubmit = async e => {
+  e.preventDefault();
+  const f = new FormData(e.target), msg = document.getElementById("auth-msg");
+  const row = {nome: f.get("nome").trim(), contato: f.get("contato").trim(), igreja: f.get("igreja") || null, cidade: f.get("cidade") || null};
+  msg.textContent = "Cadastrando…";
+  try{
+    await sbInsert("estudo_alunos", row);
+    aluno = {nome: row.nome, contato: row.contato};
+    localStorage.setItem("estudo-aluno", JSON.stringify(aluno));
+    msg.innerHTML = '<span class="ok">Cadastro feito. Bom estudo, ' + esc(row.nome.split(" ")[0]) + '!</span>';
+    renderAluno(); document.getElementById("area-aluno").scrollIntoView({behavior:"smooth"});
+  }catch(_){ msg.innerHTML = '<span class="err">Não foi possível cadastrar agora. Tente de novo.</span>'; }
+};
+document.getElementById("btn-sair").onclick = () => {
+  aluno = null; localStorage.removeItem("estudo-aluno"); renderAluno();
+  document.getElementById("entrar").scrollIntoView({behavior:"smooth"});
+};
+document.getElementById("btn-continuar").onclick = continuar;
+document.getElementById("btn-continuar2").onclick = continuar;
+
+const proprios = JSON.parse(localStorage.getItem("estudo-proprios") || "[]");
+function renderProprios(){
+  document.getElementById("meus-estudos").innerHTML = proprios.length
+    ? proprios.map((p,i) => '<div class="note-item"><b>' + esc(p.titulo) + '</b><br>' + esc(p.texto) +
+      '<br><button type="button" data-del="' + i + '" class="small" style="background:none;border:0;color:#c0392b;font-weight:800;cursor:pointer;padding:0">Excluir</button></div>').join("")
+    : '<p class="meta">Nenhum estudo próprio ainda.</p>';
+  document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => {
+    proprios.splice(+b.dataset.del, 1);
+    localStorage.setItem("estudo-proprios", JSON.stringify(proprios)); renderProprios();
+  });
+}
+document.getElementById("form-proprio").onsubmit = e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  proprios.unshift({titulo: f.get("titulo"), texto: f.get("texto")});
+  localStorage.setItem("estudo-proprios", JSON.stringify(proprios));
+  e.target.reset(); renderProprios();
+};
+renderProprios();
 
 const wrap = document.getElementById("aulas");
 let lastMod = 0;
 AULAS.forEach(a => {
   if(a.modulo !== lastMod){
     lastMod = a.modulo;
-    const h = document.createElement("h2");
-    h.style.margin = "34px 0 0";
-    h.textContent = a.modulo === 1 ? "Módulo 1 — A fundação da vida com Deus" : "Módulo 2 — Um vislumbre da Sua grandeza";
+    const h = document.createElement("div");
+    h.className = "mod-head";
+    h.innerHTML = '<span class="chip m' + a.modulo + '">Parte 0' + a.modulo + '/08</span><h2>' + MODULOS[a.modulo] + '</h2>';
     wrap.appendChild(h);
   }
   const sec = document.createElement("section");
   sec.className = "card"; sec.id = a.id;
   sec.innerHTML =
-    '<div class="meta">Módulo ' + a.modulo + ' · ' + esc(a.rotulo) + ' · ' + esc(a.minutagem) + '</div>' +
-    '<h3>' + esc(a.titulo) + '</h3>' +
+    '<span class="chip m' + a.modulo + '">' + esc(a.rotulo) + '</span> <span class="meta">' + esc(a.minutagem) + '</span>' +
+    '<h3 style="font-size:21px">' + esc(a.titulo) + '</h3>' +
     '<button class="btn" data-play>▶ Assistir o corte</button>' +
     '<a class="btn sec" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=' + a.video + '&t=' + a.start + 's">Assistir no YouTube · ' + esc(a.minutagem.split("–")[0].trim()) + '</a>' +
     '<div data-player></div>' +
@@ -140,9 +327,9 @@ AULAS.forEach(a => {
     (a.baseTexto ? '<p class="verse">“' + esc(a.baseTexto) + '” — ' + esc(a.baseRef) + '</p>' : '') +
     (a.aplicacao ? '<p><b>Aplicação:</b> ' + esc(a.aplicacao) + '</p>' : '') +
     (a.reflexao ? '<p><b>Reflexão:</b> ' + esc(a.reflexao) + '</p>' : '') +
-    '<label><input type="checkbox" data-done style="width:auto" ' + (done[a.id] ? "checked" : "") + '> Concluí esta aula</label>' +
+    '<label class="done-row"><input type="checkbox" data-done ' + (done[a.id] ? "checked" : "") + '> Concluí esta aula</label>' +
     '<label>Minha anotação<textarea data-note rows="2" placeholder="O que Deus falou comigo nesta aula...">' + esc(notes[a.id] || "") + '</textarea></label>' +
-    '<h3>Trocar ideias</h3><div data-comments><p class="meta">Carregando comentários…</p></div>' +
+    '<h3>💬 Trocar ideias</h3><div data-comments><p class="meta">Carregando comentários…</p></div>' +
     '<form data-comment><label>Seu nome<input name="nome" required value="' + esc(aluno ? aluno.nome : "") + '"></label>' +
     '<label>Comentário<textarea name="texto" required rows="2"></textarea></label>' +
     '<button class="btn" type="submit">Comentar</button> <span data-msg></span></form>';
@@ -163,6 +350,7 @@ AULAS.forEach(a => {
   sec.querySelector("[data-note]").onchange = e => {
     notes[a.id] = e.target.value;
     localStorage.setItem("estudo-notes", JSON.stringify(notes));
+    progress();
   };
   const cEl = sec.querySelector("[data-comments]");
   loadComments(a.id, cEl);
@@ -171,39 +359,23 @@ AULAS.forEach(a => {
     const f = new FormData(e.target), msg = sec.querySelector("[data-msg]");
     try{
       await sbInsert("estudo_comentarios", {aula: a.id, nome: f.get("nome"), texto: f.get("texto")});
-      e.target.reset(); msg.innerHTML = '<span class="ok">Comentário publicado. Deus abençoe!</span>';
+      e.target.querySelector('textarea[name="texto"]').value = "";
+      msg.innerHTML = '<span class="ok">Comentário publicado. Deus abençoe!</span>';
       loadComments(a.id, cEl);
     }catch(_){ msg.innerHTML = '<span class="err">Não foi possível comentar agora. Tente de novo.</span>'; }
   };
 });
-progress();
+renderAluno();
 loadComments("mural", document.getElementById("mural-lista"));
 document.getElementById("form-mural").onsubmit = async e => {
   e.preventDefault();
   const f = new FormData(e.target), msg = document.getElementById("mural-msg");
   try{
     await sbInsert("estudo_comentarios", {aula: "mural", nome: f.get("nome"), texto: f.get("texto")});
-    e.target.reset(); msg.innerHTML = '<span class="ok">Publicado no mural. Deus abençoe!</span>';
+    e.target.querySelector('textarea[name="texto"]').value = "";
+    msg.innerHTML = '<span class="ok">Publicado no mural. Deus abençoe!</span>';
     loadComments("mural", document.getElementById("mural-lista"));
   }catch(_){ msg.innerHTML = '<span class="err">Não foi possível publicar agora. Tente de novo.</span>'; }
-};
-if(aluno){
-  document.getElementById("cad-msg").innerHTML =
-    '<span class="ok">✅ Você já está cadastrado neste aparelho como ' + esc(aluno.nome) + '. Bom estudo!</span>';
-  const fm = document.querySelector('#form-mural input[name="nome"]');
-  if(fm) fm.value = aluno.nome;
-}
-
-document.getElementById("form-cadastro").onsubmit = async e => {
-  e.preventDefault();
-  const f = new FormData(e.target), msg = document.getElementById("cad-msg");
-  const row = {nome: f.get("nome"), contato: f.get("contato"), igreja: f.get("igreja") || null, cidade: f.get("cidade") || null};
-  try{
-    await sbInsert("estudo_alunos", row);
-    localStorage.setItem("estudo-aluno", JSON.stringify({nome: row.nome, contato: row.contato}));
-    msg.innerHTML = '<span class="ok">Cadastro feito. Bom estudo, ' + esc(row.nome.split(" ")[0]) + '!</span>';
-    e.target.reset();
-  }catch(_){ msg.innerHTML = '<span class="err">Não foi possível cadastrar agora. Tente de novo.</span>'; }
 };
 </script>
 </body>
